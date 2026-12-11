@@ -2,8 +2,7 @@
 
 ## Contents
 
-### 0. 
-- [About This Manual](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html))</sub>
+### 0. [About This Manual](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html))</sub>
   - [Additional References](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-AdditionalReferences))</sub>
   - [Reporting Problems or Errors in Manuals](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-ReportingProblemsorErrorsinManuals))</sub>
   - [Customer Support](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-CustomerSupport))</sub>
