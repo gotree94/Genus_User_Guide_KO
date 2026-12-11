@@ -1,8 +1,5 @@
 # Genus Design Information Hierarchy (Genus 설계 정보 계층)
 
-> 원본: `Genus_Design_Information_Hierarchy.html` 및 하위 페이지  
-> 문서: Genus User Guide / Product Version 23.1
-
 Design Information Hierarchy는 설계 데이터(객체/속성)를 담는 Genus 내부 데이터베이스 구조입니다. Genus 세션이 시작되면 기본 계층이 메모리에 자동 생성되며, 라이브러리/설계를 로드하고 elaborate하기 전에는 최상위 디렉터리가 비어 있습니다. 라이브러리 로드 및 설계 로드/정교화(elaboration) 후 계층이 확장됩니다.
 
 **그림 2.1: Design Information Hierarchy**
@@ -15,7 +12,9 @@ Design Information Hierarchy는 설계 데이터(객체/속성)를 담는 Genus 
 - [Finding Information in the Design Information Hierarchy](#설계-정보-계층에서-정보-찾기)
 - [Saving the Design Information Hierarchy](#설계-정보-계층-저장)
 
+<br><br>
 ---
+[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
 
 ## Setting the Current Design (현재 설계 설정)
 
