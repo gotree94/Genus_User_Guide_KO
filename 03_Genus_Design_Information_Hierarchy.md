@@ -16,7 +16,7 @@ Genus 세션이 시작되면 기본 계층이 메모리에 자동 생성되며, 
 
 <br><br>
 ---
-[TOC](#-2.Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
+[TOC](#2genus-design-information-hierarchy-genus-설계-정보-계층)
 
 ## Setting the Current Design (현재 설계 설정)
 
@@ -52,7 +52,7 @@ genus:root: 3> set_db [get_db design:top_level_design .modules *FSH] .dont_touch
 
 <br><br>
 ---
-[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
+[TOC](#2genus-design-information-hierarchy-genus-설계-정보-계층)
 
 ## Specifying Hierarchy Names (계층 이름 지정)
 
@@ -69,7 +69,7 @@ genus:root: 1> set_db gen_module_prefix name_prefix
 
 <br><br>
 ---
-[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
+[TOC](#2genus-design-information-hierarchy-genus-설계-정보-계층)
 
 ## 설계 정보 계층 설명
 
@@ -291,7 +291,7 @@ is_macro  bool  ...
 
 <br><br>
 ---
-[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
+[TOC](#2genus-design-information-hierarchy-genus-설계-정보-계층)
 
 ## 설계 정보 계층의 객체 조작
 
@@ -348,7 +348,7 @@ foreach sub_des $all_subdes {
 
 <br><br>
 ---
-[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
+[TOC](#2genus-design-information-hierarchy-genus-설계-정보-계층)
 
 ## 설계 정보 계층에서 정보 찾기
 
@@ -460,7 +460,7 @@ get_db lib_pin:typical/ADDFX1/Q .function
 
 <br><br>
 ---
-[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
+[TOC](#2genus-design-information-hierarchy-genus-설계-정보-계층)
 
 ## 설계 정보 계층 저장
 
@@ -495,7 +495,7 @@ proc vdir_save {args} {
 
 <br><br>
 ---
-[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
+[TOC](#2genus-design-information-hierarchy-genus-설계-정보-계층)
 
 ## 실습 체크 포인트 (교육용)
 - `vcd/vls/vpwd`로 Design Information Hierarchy 탐색
