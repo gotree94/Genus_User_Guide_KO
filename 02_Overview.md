@@ -261,7 +261,7 @@ genus:root: 11> set_output_delay 1.0 -clock foo [get_ports boo*]
 genus:root: 12>help set_clock_latency
 ```
 
-<br><br><br><br><br><br>
+<br><br>
 ---
 
 ## Help 받기 (Getting Help)
