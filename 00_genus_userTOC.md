@@ -4,169 +4,170 @@
 > 제품: Genus / 버전 23.1 (November 2024)  
 > UI: Stylus Common UI (CUI)
 
-이 문서는 `genus_user.xml` / `genus_userTOC.html` 기준 목차를 한글 교육용으로 정리한 인덱스입니다.
-링크는 원본 HTML(로컬 원본 경로)을 가리키며, 번역본이 있는 항목은 `→ 번역:`으로 표시합니다.
+이 문서는 `genus_user.xml` / `genus_userTOC.html` 기준 목차입니다.
+- 번역본이 있는 항목은 **번역 Markdown**으로 링크됩니다.
+- 아직 번역되지 않은 항목은 원본 HTML로 링크됩니다.
 
-- [About This Manual](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html)  → 번역: [01_About_This_Manual.md](01_About_This_Manual.md)
-  - [Additional References](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-AdditionalReferences)
-  - [Reporting Problems or Errors in Manuals](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-ReportingProblemsorErrorsinManuals)
-  - [Customer Support](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-CustomerSupport)
-    - [Cadence Online Support](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-CadenceOnlineSupport)
-    - [Other Support Offerings](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-OtherSupportOfferings)
-  - [Supported User Interfaces](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-SupportedUserInterfaces)
-  - [Messages](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-Messages)
-  - [Man Pages](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-ManPages)
-  - [Command-Line Help](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-Command-LineHelp)
-    - [Getting the Syntax for a Command](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-GettingtheSyntaxforaCommand)
-    - [Getting Attribute Help](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-GettingAttributeHelp)
-    - [Searching For Commands When You Are Unsure of the Name](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-SearchingForCommandsWhenYouAreUnsureoftheName)
-  - [Documentation Conventions](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-DocumentationConventions)
-    - [Text Command Syntax](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-TextCommandSyntax)
-- [Overview](../cadence-doc/GENUS231-doc/doc/genus_user/Overview.html)  → 번역: [02_Overview.md](02_Overview.md)
-  - [Installing the Genus Software](../cadence-doc/GENUS231-doc/doc/genus_user/Installing_the_Genus_Software.html)
-  - [Licensing](../cadence-doc/GENUS231-doc/doc/genus_user/Licensing.html)
-  - [Getting Started with Genus](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html)
-      - [The CDN_SYNTH_ROOT Variable](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html#GettingStartedwithGenus-TheCDN_SYNTH_ROOTVariable)
-      - [Using the Initialization File](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html#GettingStartedwithGenus-UsingtheInitializationFile)
-      - [Invoking Genus](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html#GettingStartedwithGenus-InvokingGenus)
-      - [Customizing the Log File and Command File Names](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html#GettingStartedwithGenus-CustomizingtheLogFileandCommandFileNames)
-      - [Setting Information Level and Messages](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html#GettingStartedwithGenus-SettingInformationLevelandMessages)
-  - [Working in the Genus Shell](../cadence-doc/GENUS231-doc/doc/genus_user/Working_in_the_Genus_Shell.html)
-    - [Navigation](../cadence-doc/GENUS231-doc/doc/genus_user/Working_in_the_Genus_Shell.html#WorkingintheGenusShell-Navigation)
-      - [Objects and Attributes](../cadence-doc/GENUS231-doc/doc/genus_user/Working_in_the_Genus_Shell.html#WorkingintheGenusShell-ObjectsandAttributes)
-      - [Output Redirection](../cadence-doc/GENUS231-doc/doc/genus_user/Working_in_the_Genus_Shell.html#WorkingintheGenusShell-OutputRedirection)
-      - [Scripting](../cadence-doc/GENUS231-doc/doc/genus_user/Working_in_the_Genus_Shell.html#WorkingintheGenusShell-Scripting)
-      - [Using SDC Commands](../cadence-doc/GENUS231-doc/doc/genus_user/Working_in_the_Genus_Shell.html#WorkingintheGenusShell-UsingSDCCommands)
-  - [Getting Help](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Help.html)
-      - [Getting Help on a Command or an Attribute](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Help.html#GettingHelp-GettingHelponaCommandoranAttribute)
-      - [Getting Help on an Attribute](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Help.html#GettingHelp-GettingHelponanAttribute)
-      - [Genus Messages: Errors, Warnings, and Information](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Help.html#GettingHelp-GenusMessages:Errors,Warnings,andInformation)
-  - [Tips and Shortcuts](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html)
-      - [Accessing UNIX Environment Variables from Genus](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-AccessingUNIXEnvironmentVariablesfromGenus)
-      - [Working with Tcl in Genus](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-WorkingwithTclinGenus)
-      - [Using Command Abbreviations](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-UsingCommandAbbreviations)
-      - [Using Tab Completion](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-UsingTabCompletion)
-      - [Using Wildcards](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-UsingWildcards)
-      - [Using the Command Line Editor](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-UsingtheCommandLineEditor)
-- [Genus Design Information Hierarchy](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html)  → 번역: [03_Genus_Design_Information_Hierarchy.md](03_Genus_Design_Information_Hierarchy.md)
-  - [Setting the Current Design](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html#GenusDesignInformationHierarchy-SettingtheCurrentDesign)
-  - [Specifying Hierarchy Names](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html#GenusDesignInformationHierarchy-SpecifyingHierarchyNames)
-  - [Describing the Design Information Hierarchy](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html)
-    - [Working in the Top-Level (root) Directory](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-WorkingintheTop-Level(root)DirectoryWorkingintheTop-Level(root)Directory)
-    - [Working in the designs Directory](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-WorkinginthedesignsDirectoryWorkinginthedesignsDirectory)
-    - [Working in the Library Directory](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-WorkingintheLibraryDirectoryWorkingintheLibraryDirectory)
-    - [Working in the hdl_libraries Directory](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-Workinginthehdl_librariesDirectoryWorkinginthehdl_librariesDirectory)
-    - [Working in the obj_types Directory](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-Workingintheobj_typesDirectoryWorkingintheobj_typesDirectory)
-  - [Manipulating Objects in the Design Information Hierarchy](../cadence-doc/GENUS231-doc/doc/genus_user/Manipulating_Objects_in_the_Design_Information_Hierarchy.html)
-      - [Ungrouping Modules During and After Elaboration](../cadence-doc/GENUS231-doc/doc/genus_user/Manipulating_Objects_in_the_Design_Information_Hierarchy.html#ManipulatingObjectsintheDesignInformationHierarchy-UngroupingModulesDuringandAfterElaboration)
-  - [Finding Information in the Design Information Hierarchy](../cadence-doc/GENUS231-doc/doc/genus_user/Finding_Information_in_the_Design_Information_Hierarchy.html)
-      - [Using the vcd Command to Navigate the Design Information Hierarchy](../cadence-doc/GENUS231-doc/doc/genus_user/Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-UsingthevcdCommandtoNavigatetheDesignInformationHierarchy)
-      - [Using the vls Command to List Directory Objects and Attributes](../cadence-doc/GENUS231-doc/doc/genus_user/Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-UsingthevlsCommandtoListDirectoryObjectsandAttributes)
-      - [Using the get_db Command to Search for Information](../cadence-doc/GENUS231-doc/doc/genus_user/Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-Usingtheget_dbCommandtoSearchforInformation)
-      - [Navigating a Sample Design](../cadence-doc/GENUS231-doc/doc/genus_user/Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-NavigatingaSampleDesign)
-  - [Saving the Design Information Hierarchy](../cadence-doc/GENUS231-doc/doc/genus_user/Saving_the_Design_Information_Hierarchy.html)
-- [Using the Libraries](../cadence-doc/GENUS231-doc/doc/genus_user/Using_the_Libraries.html)  → 번역: [04_Using_the_Libraries.md](04_Using_the_Libraries.md)
-  - [Specifying Explicit Search Paths](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Explicit_Search_Paths.html)
-  - [Specifying Implicit Search Paths](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Implicit_Search_Paths.html)
-  - [Specifying Settings that Influence Handling of Library Cells](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Settings_that_Influence_Handling_of_Library_Cells.html)
-  - [Setting the Target Technology Library](../cadence-doc/GENUS231-doc/doc/genus_user/Setting_the_Target_Technology_Library.html)
-  - [Preventing the Use of Specific Library Cells](../cadence-doc/GENUS231-doc/doc/genus_user/Preventing_the_Use_of_Specific_Library_Cells.html)
-  - [Forcing the Use of Specific Library Cells](../cadence-doc/GENUS231-doc/doc/genus_user/Forcing_the_Use_of_Specific_Library_Cells.html)
-  - [Working with Liberty Format Technology Libraries](../cadence-doc/GENUS231-doc/doc/genus_user/Working_with_Liberty_Format_Technology_Libraries.html)
-  - [Using Voltage Scaling](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Voltage_Scaling.html)
-  - [Library Scaling in Multi-Mode Multi-Corner (MMMC) Flow](../cadence-doc/GENUS231-doc/doc/genus_user/Library_Scaling_in_Multi-Mode_Multi-Corner__MMMC__Flow.html)
-  - [Troubleshooting](../cadence-doc/GENUS231-doc/doc/genus_user/Troubleshooting.html)
-      - [Cells Identified as Unusable](../cadence-doc/GENUS231-doc/doc/genus_user/Troubleshooting.html#Troubleshooting-CellsIdentifiedasUnusable)
-      - [Cells Identified as Timing Models](../cadence-doc/GENUS231-doc/doc/genus_user/Troubleshooting.html#Troubleshooting-CellsIdentifiedasTimingModels)
-- [Loading Files](../cadence-doc/GENUS231-doc/doc/genus_user/Loading_Files.html)  → 번역: [05_Loading_Files.md](05_Loading_Files.md)
-  - [Updating Scripts through Patching](../cadence-doc/GENUS231-doc/doc/genus_user/Updating_Scripts_through_Patching.html)
-  - [Running Scripts](../cadence-doc/GENUS231-doc/doc/genus_user/Running_Scripts.html)
-  - [Reading HDL Files](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_HDL_Files.html)
-  - [Reading Verilog Files](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_Verilog_Files.html)
-  - [Reading VHDL Files](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_VHDL_Files.html)
-  - [Reading Designs with Mixed Verilog and VHDL Files](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_Designs_with_Mixed_Verilog_and_VHDL_Files.html)
-  - [Reading and Elaborating a Structural Netlist Design](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_and_Elaborating_a_Structural_Netlist_Design.html)
-  - [Reading a Partially Structural Design](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_a_Partially_Structural_Design.html)
-  - [Keeping Track of Loaded HDL Files](../cadence-doc/GENUS231-doc/doc/genus_user/Keeping_Track_of_Loaded_HDL_Files.html)
-  - [Importing the Floorplan](../cadence-doc/GENUS231-doc/doc/genus_user/Importing_the_Floorplan.html)
-- [Elaborating the Design](../cadence-doc/GENUS231-doc/doc/genus_user/Elaborating_the_Design.html)  → 번역: [06_Elaborating_the_Design.md](06_Elaborating_the_Design.md)
-  - [Performing Elaboration](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Elaboration.html)
-  - [Specifying Top-Level Parameters or Generic Values](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Top-Level_Parameters_or_Generic_Values.html)
-  - [Specifying HDL Library Search Paths](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_HDL_Library_Search_Paths.html)
-  - [Elaborating a Specified Module or Entity](../cadence-doc/GENUS231-doc/doc/genus_user/Elaborating_a_Specified_Module_or_Entity.html)
-  - [Naming Individual Bits of Array and Record Ports and Registers](../cadence-doc/GENUS231-doc/doc/genus_user/Naming_Individual_Bits_of_Array_and_Record_Ports_and_Registers.html)
-  - [Naming Individual Bits of Multi-Bit Wires](../cadence-doc/GENUS231-doc/doc/genus_user/Naming_Individual_Bits_of_Multi-Bit_Wires.html)
-  - [Naming Parameterized Modules](../cadence-doc/GENUS231-doc/doc/genus_user/Naming_Parameterized_Modules.html)
-  - [Keeping Track of the RTL Source Code](../cadence-doc/GENUS231-doc/doc/genus_user/Keeping_Track_of_the_RTL_Source_Code.html)
-  - [Grouping an Extra Level of Design Hierarchy](../cadence-doc/GENUS231-doc/doc/genus_user/Grouping_an_Extra_Level_of_Design_Hierarchy.html)
-- [Applying Constraints](../cadence-doc/GENUS231-doc/doc/genus_user/Applying_Constraints.html)  → 번역: [07_Applying_Constraints.md](07_Applying_Constraints.md)
-  - [Importing and Exporting SDC](../cadence-doc/GENUS231-doc/doc/genus_user/Importing_and_Exporting_SDC.html)
-  - [Applying Timing Constraints](../cadence-doc/GENUS231-doc/doc/genus_user/Applying_Timing_Constraints.html)
-  - [Importing Physical Information](../cadence-doc/GENUS231-doc/doc/genus_user/Importing_Physical_Information.html)
-  - [Applying Design Rule Constraints](../cadence-doc/GENUS231-doc/doc/genus_user/Applying_Design_Rule_Constraints.html)
-  - [Creating Ideal Objects](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Ideal_Objects.html)
-- [Defining Optimization Settings](../cadence-doc/GENUS231-doc/doc/genus_user/Defining_Optimization_Settings.html)  → 번역: [08_Defining_Optimization_Settings.md](08_Defining_Optimization_Settings.md)
-  - [Preserving Instances and Modules](../cadence-doc/GENUS231-doc/doc/genus_user/Preserving_Instances_and_Modules.html)
-  - [Grouping and Ungrouping Objects](../cadence-doc/GENUS231-doc/doc/genus_user/Grouping_and_Ungrouping_Objects.html)
-      - [Grouping](../cadence-doc/GENUS231-doc/doc/genus_user/Grouping_and_Ungrouping_Objects.html#GroupingandUngroupingObjects-Grouping)
-      - [Ungrouping](../cadence-doc/GENUS231-doc/doc/genus_user/Grouping_and_Ungrouping_Objects.html#GroupingandUngroupingObjects-Ungrouping)
-  - [Setting Boundary Optimization](../cadence-doc/GENUS231-doc/doc/genus_user/Setting_Boundary_Optimization.html)
-  - [Mapping to Complex Sequential Cells](../cadence-doc/GENUS231-doc/doc/genus_user/Mapping_to_Complex_Sequential_Cells.html)
-  - [Deleting Unused Sequential Instances](../cadence-doc/GENUS231-doc/doc/genus_user/Deleting_Unused_Sequential_Instances.html)
-  - [Controlling Merging of Combinational Hierarchical Instances](../cadence-doc/GENUS231-doc/doc/genus_user/Controlling_Merging_of_Combinational_Hierarchical_Instances.html)
-  - [Making DRC the Highest Priority](../cadence-doc/GENUS231-doc/doc/genus_user/Making_DRC_the_Highest_Priority.html)
-  - [Creating Hard Regions](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Hard_Regions.html)
-      - [Deleting Buffers and Inverters Driven by Hard Regions](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Hard_Regions.html#CreatingHardRegions-DeletingBuffersandInvertersDrivenbyHardRegions)
-      - [Preventing Boundary Optimization through Hard Regions](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Hard_Regions.html#CreatingHardRegions-PreventingBoundaryOptimizationthroughHardRegions)
-- [Reducing Runtime Using Super-Threading](../cadence-doc/GENUS231-doc/doc/genus_user/Reducing_Runtime_Using_Super-Threading.html)  → 번역: [09_Reducing_Runtime_Using_Super-Threading.md](09_Reducing_Runtime_Using_Super-Threading.md)
-  - [Licensing and CPU Usage](../cadence-doc/GENUS231-doc/doc/genus_user/Licensing_and_CPU_Usage.html)
-  - [Using Super-Threading on Local Host](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Super-Threading_on_Local_Host.html)
-  - [Using Super-Threading on Remote Shell](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Super-Threading_on_Remote_Shell.html)
-  - [Using Super-Threading on Platform Load Sharing Facility (LSF)](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Super-Threading_on_Platform_Load_Sharing_Facility__LSF_.html)
-  - [Using Super-Threading on Sun Grid Engine (SGE)](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Super-Threading_on_Sun_Grid_Engine__SGE_.html)
-- [Performing Synthesis](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html)  → 번역: [10_Performing_Synthesis.md](10_Performing_Synthesis.md)
-  - [RTL Optimization](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html#PerformingSynthesis-RTLOptimization)
-  - [Global Focus Mapping](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html#PerformingSynthesis-GlobalFocusMapping)
-  - [Global Incremental Optimization](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html#PerformingSynthesis-GlobalIncrementalOptimization)
-  - [Incremental Optimization (IOPT)](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html#PerformingSynthesis-IncrementalOptimization(IOPT))
-  - [Synthesizing your Design](../cadence-doc/GENUS231-doc/doc/genus_user/Synthesizing_your_Design.html)
-      - [Synthesizing Submodules](../cadence-doc/GENUS231-doc/doc/genus_user/Synthesizing_your_Design.html#SynthesizingyourDesign-SynthesizingSubmodules)
-      - [Synthesizing Unresolved References](../cadence-doc/GENUS231-doc/doc/genus_user/Synthesizing_your_Design.html#SynthesizingyourDesign-SynthesizingUnresolvedReferences)
-      - [Re-synthesizing with a New Library (Technology Translation)](../cadence-doc/GENUS231-doc/doc/genus_user/Synthesizing_your_Design.html#SynthesizingyourDesign-Re-synthesizingwithaNewLibrary(TechnologyTranslation))
-  - [Setting Effort Levels](../cadence-doc/GENUS231-doc/doc/genus_user/Setting_Effort_Levels.html)
-  - [Generic Gates in a Generic Netlist](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html)
-      - [Generic Flop](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericFlop)
-      - [Generic Latch](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericLatch)
-      - [Generic Mux](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericMux)
-      - [Generic Dont-Care](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericDont-Care)
-      - [Writing the Generic Netlist](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-WritingtheGenericNetlist)
-- [Clock Mapping Flow](../cadence-doc/GENUS231-doc/doc/genus_user/Clock_Mapping_Flow.html)  → 번역: [11_Clock_Mapping_Flow.md](11_Clock_Mapping_Flow.md)
-  - [Clock Mapping Flow](../cadence-doc/GENUS231-doc/doc/genus_user/Clock_Mapping_Flow.html#ClockMappingFlow-ClockMappingFlow)
-  - [Flow Example](../cadence-doc/GENUS231-doc/doc/genus_user/Clock_Mapping_Flow.html#ClockMappingFlow-FlowExample)
-- [Retiming the Design](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_the_Design.html)  → 번역: [12_Retiming_the_Design.md](12_Retiming_the_Design.md)
-  - [Retiming for Timing](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_the_Design.html#RetimingtheDesign-RetimingforTiming)
-  - [Retiming for Area](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_the_Design.html#RetimingtheDesign-RetimingforArea)
-  - [Retiming Using the Automatic Top-Down Retiming Flow](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_Using_the_Automatic_Top-Down_Retiming_Flow.html)
-  - [Manual Retiming (Block-Level Retiming)](../cadence-doc/GENUS231-doc/doc/genus_user/Manual_Retiming__Block-Level_Retiming_.html)
-  - [Incorporating Design for Test (DFT) and Low Power Features](../cadence-doc/GENUS231-doc/doc/genus_user/Incorporating_Design_for_Test__DFT__and_Low_Power_Features.html)
-  - [Localizing Retiming Optimizations to Particular modules](../cadence-doc/GENUS231-doc/doc/genus_user/Localizing_Retiming_Optimizations_to_Particular_modules.html)
-  - [Controlling Retiming Optimization](../cadence-doc/GENUS231-doc/doc/genus_user/Controlling_Retiming_Optimization.html)
-  - [Retiming Registers with Asynchronous Set and Reset Signals](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_Registers_with_Asynchronous_Set_and_Reset_Signals.html)
-  - [Identifying Retimed Logic](../cadence-doc/GENUS231-doc/doc/genus_user/Identifying_Retimed_Logic.html)
-  - [Retiming Multiple Clock Designs](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_Multiple_Clock_Designs.html)
-- [Performing Functional Verification](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Functional_Verification.html)  → 번역: [13_Performing_Functional_Verification.md](13_Performing_Functional_Verification.md)
-  - [Writing Out dofiles for Formal Verification](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Functional_Verification.html#PerformingFunctionalVerification-WritingOutdofilesforFormalVerification)
-- [Generating Reports](../cadence-doc/GENUS231-doc/doc/genus_user/Generating_Reports.html)  → 번역: [14_Generating_Reports.md](14_Generating_Reports.md)
-  - [Generating Timing Reports](../cadence-doc/GENUS231-doc/doc/genus_user/Generating_Timing_Reports.html)
-  - [Generating Area Reports](../cadence-doc/GENUS231-doc/doc/genus_user/Generating_Area_Reports.html)
-  - [Summarizing Messages](../cadence-doc/GENUS231-doc/doc/genus_user/Summarizing_Messages.html)
-  - [Redirecting Reports](../cadence-doc/GENUS231-doc/doc/genus_user/Redirecting_Reports.html)
+- [About This Manual](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html))</sub>
+  - [Additional References](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-AdditionalReferences))</sub>
+  - [Reporting Problems or Errors in Manuals](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-ReportingProblemsorErrorsinManuals))</sub>
+  - [Customer Support](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-CustomerSupport))</sub>
+    - [Cadence Online Support](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-CadenceOnlineSupport))</sub>
+    - [Other Support Offerings](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-OtherSupportOfferings))</sub>
+  - [Supported User Interfaces](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-SupportedUserInterfaces))</sub>
+  - [Messages](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-Messages))</sub>
+  - [Man Pages](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-ManPages))</sub>
+  - [Command-Line Help](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-Command-LineHelp))</sub>
+    - [Getting the Syntax for a Command](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-GettingtheSyntaxforaCommand))</sub>
+    - [Getting Attribute Help](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-GettingAttributeHelp))</sub>
+    - [Searching For Commands When You Are Unsure of the Name](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-SearchingForCommandsWhenYouAreUnsureoftheName))</sub>
+  - [Documentation Conventions](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-DocumentationConventions))</sub>
+    - [Text Command Syntax](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-TextCommandSyntax))</sub>
+- [Overview](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Overview.html))</sub>
+  - [Installing the Genus Software](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Installing_the_Genus_Software.html))</sub>
+  - [Licensing](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Licensing.html))</sub>
+  - [Getting Started with Genus](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html))</sub>
+      - [The CDN_SYNTH_ROOT Variable](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html#GettingStartedwithGenus-TheCDN_SYNTH_ROOTVariable))</sub>
+      - [Using the Initialization File](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html#GettingStartedwithGenus-UsingtheInitializationFile))</sub>
+      - [Invoking Genus](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html#GettingStartedwithGenus-InvokingGenus))</sub>
+      - [Customizing the Log File and Command File Names](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html#GettingStartedwithGenus-CustomizingtheLogFileandCommandFileNames))</sub>
+      - [Setting Information Level and Messages](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html#GettingStartedwithGenus-SettingInformationLevelandMessages))</sub>
+  - [Working in the Genus Shell](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Working_in_the_Genus_Shell.html))</sub>
+    - [Navigation](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Working_in_the_Genus_Shell.html#WorkingintheGenusShell-Navigation))</sub>
+      - [Objects and Attributes](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Working_in_the_Genus_Shell.html#WorkingintheGenusShell-ObjectsandAttributes))</sub>
+      - [Output Redirection](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Working_in_the_Genus_Shell.html#WorkingintheGenusShell-OutputRedirection))</sub>
+      - [Scripting](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Working_in_the_Genus_Shell.html#WorkingintheGenusShell-Scripting))</sub>
+      - [Using SDC Commands](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Working_in_the_Genus_Shell.html#WorkingintheGenusShell-UsingSDCCommands))</sub>
+  - [Getting Help](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Help.html))</sub>
+      - [Getting Help on a Command or an Attribute](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Help.html#GettingHelp-GettingHelponaCommandoranAttribute))</sub>
+      - [Getting Help on an Attribute](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Help.html#GettingHelp-GettingHelponanAttribute))</sub>
+      - [Genus Messages: Errors, Warnings, and Information](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Help.html#GettingHelp-GenusMessages:Errors,Warnings,andInformation))</sub>
+  - [Tips and Shortcuts](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html))</sub>
+      - [Accessing UNIX Environment Variables from Genus](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-AccessingUNIXEnvironmentVariablesfromGenus))</sub>
+      - [Working with Tcl in Genus](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-WorkingwithTclinGenus))</sub>
+      - [Using Command Abbreviations](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-UsingCommandAbbreviations))</sub>
+      - [Using Tab Completion](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-UsingTabCompletion))</sub>
+      - [Using Wildcards](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-UsingWildcards))</sub>
+      - [Using the Command Line Editor](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-UsingtheCommandLineEditor))</sub>
+- [Genus Design Information Hierarchy](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html))</sub>
+  - [Setting the Current Design](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html#GenusDesignInformationHierarchy-SettingtheCurrentDesign))</sub>
+  - [Specifying Hierarchy Names](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html#GenusDesignInformationHierarchy-SpecifyingHierarchyNames))</sub>
+  - [Describing the Design Information Hierarchy](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html))</sub>
+    - [Working in the Top-Level (root) Directory](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-WorkingintheTop-Level(root)DirectoryWorkingintheTop-Level(root)Directory))</sub>
+    - [Working in the designs Directory](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-WorkinginthedesignsDirectoryWorkinginthedesignsDirectory))</sub>
+    - [Working in the Library Directory](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-WorkingintheLibraryDirectoryWorkingintheLibraryDirectory))</sub>
+    - [Working in the hdl_libraries Directory](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-Workinginthehdl_librariesDirectoryWorkinginthehdl_librariesDirectory))</sub>
+    - [Working in the obj_types Directory](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-Workingintheobj_typesDirectoryWorkingintheobj_typesDirectory))</sub>
+  - [Manipulating Objects in the Design Information Hierarchy](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Manipulating_Objects_in_the_Design_Information_Hierarchy.html))</sub>
+      - [Ungrouping Modules During and After Elaboration](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Manipulating_Objects_in_the_Design_Information_Hierarchy.html#ManipulatingObjectsintheDesignInformationHierarchy-UngroupingModulesDuringandAfterElaboration))</sub>
+  - [Finding Information in the Design Information Hierarchy](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Finding_Information_in_the_Design_Information_Hierarchy.html))</sub>
+      - [Using the vcd Command to Navigate the Design Information Hierarchy](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-UsingthevcdCommandtoNavigatetheDesignInformationHierarchy))</sub>
+      - [Using the vls Command to List Directory Objects and Attributes](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-UsingthevlsCommandtoListDirectoryObjectsandAttributes))</sub>
+      - [Using the get_db Command to Search for Information](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-Usingtheget_dbCommandtoSearchforInformation))</sub>
+      - [Navigating a Sample Design](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-NavigatingaSampleDesign))</sub>
+  - [Saving the Design Information Hierarchy](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Saving_the_Design_Information_Hierarchy.html))</sub>
+- [Using the Libraries](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_the_Libraries.html))</sub>
+  - [Specifying Explicit Search Paths](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Explicit_Search_Paths.html))</sub>
+  - [Specifying Implicit Search Paths](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Implicit_Search_Paths.html))</sub>
+  - [Specifying Settings that Influence Handling of Library Cells](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Settings_that_Influence_Handling_of_Library_Cells.html))</sub>
+  - [Setting the Target Technology Library](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Setting_the_Target_Technology_Library.html))</sub>
+  - [Preventing the Use of Specific Library Cells](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Preventing_the_Use_of_Specific_Library_Cells.html))</sub>
+  - [Forcing the Use of Specific Library Cells](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Forcing_the_Use_of_Specific_Library_Cells.html))</sub>
+  - [Working with Liberty Format Technology Libraries](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Working_with_Liberty_Format_Technology_Libraries.html))</sub>
+  - [Using Voltage Scaling](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Voltage_Scaling.html))</sub>
+  - [Library Scaling in Multi-Mode Multi-Corner (MMMC) Flow](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Library_Scaling_in_Multi-Mode_Multi-Corner__MMMC__Flow.html))</sub>
+  - [Troubleshooting](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Troubleshooting.html))</sub>
+      - [Cells Identified as Unusable](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Troubleshooting.html#Troubleshooting-CellsIdentifiedasUnusable))</sub>
+      - [Cells Identified as Timing Models](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Troubleshooting.html#Troubleshooting-CellsIdentifiedasTimingModels))</sub>
+- [Loading Files](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Loading_Files.html))</sub>
+  - [Updating Scripts through Patching](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Updating_Scripts_through_Patching.html))</sub>
+  - [Running Scripts](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Running_Scripts.html))</sub>
+  - [Reading HDL Files](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_HDL_Files.html))</sub>
+  - [Reading Verilog Files](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_Verilog_Files.html))</sub>
+  - [Reading VHDL Files](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_VHDL_Files.html))</sub>
+  - [Reading Designs with Mixed Verilog and VHDL Files](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_Designs_with_Mixed_Verilog_and_VHDL_Files.html))</sub>
+  - [Reading and Elaborating a Structural Netlist Design](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_and_Elaborating_a_Structural_Netlist_Design.html))</sub>
+  - [Reading a Partially Structural Design](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_a_Partially_Structural_Design.html))</sub>
+  - [Keeping Track of Loaded HDL Files](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Keeping_Track_of_Loaded_HDL_Files.html))</sub>
+  - [Importing the Floorplan](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Importing_the_Floorplan.html))</sub>
+- [Elaborating the Design](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Elaborating_the_Design.html))</sub>
+  - [Performing Elaboration](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Elaboration.html))</sub>
+  - [Specifying Top-Level Parameters or Generic Values](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Top-Level_Parameters_or_Generic_Values.html))</sub>
+  - [Specifying HDL Library Search Paths](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_HDL_Library_Search_Paths.html))</sub>
+  - [Elaborating a Specified Module or Entity](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Elaborating_a_Specified_Module_or_Entity.html))</sub>
+  - [Naming Individual Bits of Array and Record Ports and Registers](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Naming_Individual_Bits_of_Array_and_Record_Ports_and_Registers.html))</sub>
+  - [Naming Individual Bits of Multi-Bit Wires](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Naming_Individual_Bits_of_Multi-Bit_Wires.html))</sub>
+  - [Naming Parameterized Modules](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Naming_Parameterized_Modules.html))</sub>
+  - [Keeping Track of the RTL Source Code](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Keeping_Track_of_the_RTL_Source_Code.html))</sub>
+  - [Grouping an Extra Level of Design Hierarchy](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Grouping_an_Extra_Level_of_Design_Hierarchy.html))</sub>
+- [Applying Constraints](07_Applying_Constraints.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Applying_Constraints.html))</sub>
+  - [Importing and Exporting SDC](07_Applying_Constraints.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Importing_and_Exporting_SDC.html))</sub>
+  - [Applying Timing Constraints](07_Applying_Constraints.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Applying_Timing_Constraints.html))</sub>
+  - [Importing Physical Information](07_Applying_Constraints.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Importing_Physical_Information.html))</sub>
+  - [Applying Design Rule Constraints](07_Applying_Constraints.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Applying_Design_Rule_Constraints.html))</sub>
+  - [Creating Ideal Objects](07_Applying_Constraints.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Ideal_Objects.html))</sub>
+- [Defining Optimization Settings](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Defining_Optimization_Settings.html))</sub>
+  - [Preserving Instances and Modules](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Preserving_Instances_and_Modules.html))</sub>
+  - [Grouping and Ungrouping Objects](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Grouping_and_Ungrouping_Objects.html))</sub>
+      - [Grouping](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Grouping_and_Ungrouping_Objects.html#GroupingandUngroupingObjects-Grouping))</sub>
+      - [Ungrouping](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Grouping_and_Ungrouping_Objects.html#GroupingandUngroupingObjects-Ungrouping))</sub>
+  - [Setting Boundary Optimization](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Setting_Boundary_Optimization.html))</sub>
+  - [Mapping to Complex Sequential Cells](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Mapping_to_Complex_Sequential_Cells.html))</sub>
+  - [Deleting Unused Sequential Instances](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Deleting_Unused_Sequential_Instances.html))</sub>
+  - [Controlling Merging of Combinational Hierarchical Instances](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Controlling_Merging_of_Combinational_Hierarchical_Instances.html))</sub>
+  - [Making DRC the Highest Priority](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Making_DRC_the_Highest_Priority.html))</sub>
+  - [Creating Hard Regions](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Hard_Regions.html))</sub>
+      - [Deleting Buffers and Inverters Driven by Hard Regions](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Hard_Regions.html#CreatingHardRegions-DeletingBuffersandInvertersDrivenbyHardRegions))</sub>
+      - [Preventing Boundary Optimization through Hard Regions](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Hard_Regions.html#CreatingHardRegions-PreventingBoundaryOptimizationthroughHardRegions))</sub>
+- [Reducing Runtime Using Super-Threading](09_Reducing_Runtime_Using_Super-Threading.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Reducing_Runtime_Using_Super-Threading.html))</sub>
+  - [Licensing and CPU Usage](09_Reducing_Runtime_Using_Super-Threading.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Licensing_and_CPU_Usage.html))</sub>
+  - [Using Super-Threading on Local Host](09_Reducing_Runtime_Using_Super-Threading.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Super-Threading_on_Local_Host.html))</sub>
+  - [Using Super-Threading on Remote Shell](09_Reducing_Runtime_Using_Super-Threading.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Super-Threading_on_Remote_Shell.html))</sub>
+  - [Using Super-Threading on Platform Load Sharing Facility (LSF)](09_Reducing_Runtime_Using_Super-Threading.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Super-Threading_on_Platform_Load_Sharing_Facility__LSF_.html))</sub>
+  - [Using Super-Threading on Sun Grid Engine (SGE)](09_Reducing_Runtime_Using_Super-Threading.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Super-Threading_on_Sun_Grid_Engine__SGE_.html))</sub>
+- [Performing Synthesis](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html))</sub>
+  - [RTL Optimization](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html#PerformingSynthesis-RTLOptimization))</sub>
+  - [Global Focus Mapping](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html#PerformingSynthesis-GlobalFocusMapping))</sub>
+  - [Global Incremental Optimization](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html#PerformingSynthesis-GlobalIncrementalOptimization))</sub>
+  - [Incremental Optimization (IOPT)](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html#PerformingSynthesis-IncrementalOptimization(IOPT)))</sub>
+  - [Synthesizing your Design](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Synthesizing_your_Design.html))</sub>
+      - [Synthesizing Submodules](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Synthesizing_your_Design.html#SynthesizingyourDesign-SynthesizingSubmodules))</sub>
+      - [Synthesizing Unresolved References](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Synthesizing_your_Design.html#SynthesizingyourDesign-SynthesizingUnresolvedReferences))</sub>
+      - [Re-synthesizing with a New Library (Technology Translation)](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Synthesizing_your_Design.html#SynthesizingyourDesign-Re-synthesizingwithaNewLibrary(TechnologyTranslation)))</sub>
+  - [Setting Effort Levels](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Setting_Effort_Levels.html))</sub>
+  - [Generic Gates in a Generic Netlist](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html))</sub>
+      - [Generic Flop](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericFlop))</sub>
+      - [Generic Latch](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericLatch))</sub>
+      - [Generic Mux](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericMux))</sub>
+      - [Generic Dont-Care](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericDont-Care))</sub>
+      - [Writing the Generic Netlist](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-WritingtheGenericNetlist))</sub>
+- [Clock Mapping Flow](11_Clock_Mapping_Flow.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Clock_Mapping_Flow.html))</sub>
+  - [Clock Mapping Flow](11_Clock_Mapping_Flow.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Clock_Mapping_Flow.html#ClockMappingFlow-ClockMappingFlow))</sub>
+  - [Flow Example](11_Clock_Mapping_Flow.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Clock_Mapping_Flow.html#ClockMappingFlow-FlowExample))</sub>
+- [Retiming the Design](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_the_Design.html))</sub>
+  - [Retiming for Timing](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_the_Design.html#RetimingtheDesign-RetimingforTiming))</sub>
+  - [Retiming for Area](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_the_Design.html#RetimingtheDesign-RetimingforArea))</sub>
+  - [Retiming Using the Automatic Top-Down Retiming Flow](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_Using_the_Automatic_Top-Down_Retiming_Flow.html))</sub>
+  - [Manual Retiming (Block-Level Retiming)](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Manual_Retiming__Block-Level_Retiming_.html))</sub>
+  - [Incorporating Design for Test (DFT) and Low Power Features](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Incorporating_Design_for_Test__DFT__and_Low_Power_Features.html))</sub>
+  - [Localizing Retiming Optimizations to Particular modules](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Localizing_Retiming_Optimizations_to_Particular_modules.html))</sub>
+  - [Controlling Retiming Optimization](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Controlling_Retiming_Optimization.html))</sub>
+  - [Retiming Registers with Asynchronous Set and Reset Signals](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_Registers_with_Asynchronous_Set_and_Reset_Signals.html))</sub>
+  - [Identifying Retimed Logic](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Identifying_Retimed_Logic.html))</sub>
+  - [Retiming Multiple Clock Designs](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_Multiple_Clock_Designs.html))</sub>
+- [Performing Functional Verification](13_Performing_Functional_Verification.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Functional_Verification.html))</sub>
+  - [Writing Out dofiles for Formal Verification](13_Performing_Functional_Verification.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Functional_Verification.html#PerformingFunctionalVerification-WritingOutdofilesforFormalVerification))</sub>
+- [Generating Reports](14_Generating_Reports.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generating_Reports.html))</sub>
+  - [Generating Timing Reports](14_Generating_Reports.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generating_Timing_Reports.html))</sub>
+  - [Generating Area Reports](14_Generating_Reports.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generating_Area_Reports.html))</sub>
+  - [Summarizing Messages](14_Generating_Reports.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Summarizing_Messages.html))</sub>
+  - [Redirecting Reports](14_Generating_Reports.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Redirecting_Reports.html))</sub>
   - [Customizing the report_* Commands](../cadence-doc/GENUS231-doc/doc/genus_user/Customizing_the_report_*_Commands.html)
-  - [Stylus Common UI Metric](../cadence-doc/GENUS231-doc/doc/genus_user/Stylus_Common_UI_Metric.html)
-- [Using the Genus Database](../cadence-doc/GENUS231-doc/doc/genus_user/Using_the_Genus_Database.html)  → 번역: [15_Using_the_Genus_Database.md](15_Using_the_Genus_Database.md)
-  - [Saving the Netlist and Setup](../cadence-doc/GENUS231-doc/doc/genus_user/Saving_the_Netlist_and_Setup.html)
-  - [Restoring the Netlist and Setup](../cadence-doc/GENUS231-doc/doc/genus_user/Restoring_the_Netlist_and_Setup.html)
-  - [Splitting the Database](../cadence-doc/GENUS231-doc/doc/genus_user/Splitting_the_Database.html)
+  - [Stylus Common UI Metric](14_Generating_Reports.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Stylus_Common_UI_Metric.html))</sub>
+- [Using the Genus Database](15_Using_the_Genus_Database.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_the_Genus_Database.html))</sub>
+  - [Saving the Netlist and Setup](15_Using_the_Genus_Database.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Saving_the_Netlist_and_Setup.html))</sub>
+  - [Restoring the Netlist and Setup](15_Using_the_Genus_Database.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Restoring_the_Netlist_and_Setup.html))</sub>
+  - [Splitting the Database](15_Using_the_Genus_Database.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Splitting_the_Database.html))</sub>
 - [Interfacing to Place and Route](../cadence-doc/GENUS231-doc/doc/genus_user/Interfacing_to_Place_and_Route.html)
   - [Preparing the Netlist for Place-and-Route or Third-Party Tools](../cadence-doc/GENUS231-doc/doc/genus_user/Preparing_the_Netlist_for_Place-and-Route_or_Third-Party_Tools.html)
       - [Changing Names](../cadence-doc/GENUS231-doc/doc/genus_user/Preparing_the_Netlist_for_Place-and-Route_or_Third-Party_Tools.html#PreparingtheNetlistforPlaceandRouteorThirdPartyTools-ChangingNames)
