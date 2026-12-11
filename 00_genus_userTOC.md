@@ -4,9 +4,10 @@
 > 제품: Genus / 버전 23.1 (November 2024)  
 > UI: Stylus Common UI (CUI)
 
-이 문서는 `genus_user.xml` / `genus_userTOC.html` 기준으로 목차를 한글 중심으로 정리한 교육용 인덱스입니다. 링크는 원본 HTML을 가리킵니다(로컬 원본 경로 기준).
+이 문서는 `genus_user.xml` / `genus_userTOC.html` 기준 목차를 한글 교육용으로 정리한 인덱스입니다.
+링크는 원본 HTML(로컬 원본 경로)을 가리키며, 번역본이 있는 항목은 `→ 번역:`으로 표시합니다.
 
-- [About This Manual](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html)  → 번역: [About This Manual](01_About_This_Manual.md)
+- [About This Manual](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html)  → 번역: [01_About_This_Manual.md](01_About_This_Manual.md)
   - [Additional References](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-AdditionalReferences)
   - [Reporting Problems or Errors in Manuals](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-ReportingProblemsorErrorsinManuals)
   - [Customer Support](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-CustomerSupport)
@@ -21,7 +22,7 @@
     - [Searching For Commands When You Are Unsure of the Name](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-SearchingForCommandsWhenYouAreUnsureoftheName)
   - [Documentation Conventions](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-DocumentationConventions)
     - [Text Command Syntax](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-TextCommandSyntax)
-- [Overview](../cadence-doc/GENUS231-doc/doc/genus_user/Overview.html)
+- [Overview](../cadence-doc/GENUS231-doc/doc/genus_user/Overview.html)  → 번역: [02_Overview.md](02_Overview.md)
   - [Installing the Genus Software](../cadence-doc/GENUS231-doc/doc/genus_user/Installing_the_Genus_Software.html)
   - [Licensing](../cadence-doc/GENUS231-doc/doc/genus_user/Licensing.html)
   - [Getting Started with Genus](../cadence-doc/GENUS231-doc/doc/genus_user/Getting_Started_with_Genus.html)
@@ -47,7 +48,7 @@
       - [Using Tab Completion](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-UsingTabCompletion)
       - [Using Wildcards](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-UsingWildcards)
       - [Using the Command Line Editor](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-UsingtheCommandLineEditor)
-- [Genus Design Information Hierarchy](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html)
+- [Genus Design Information Hierarchy](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html)  → 번역: [03_Genus_Design_Information_Hierarchy.md](03_Genus_Design_Information_Hierarchy.md)
   - [Setting the Current Design](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html#GenusDesignInformationHierarchy-SettingtheCurrentDesign)
   - [Specifying Hierarchy Names](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html#GenusDesignInformationHierarchy-SpecifyingHierarchyNames)
   - [Describing the Design Information Hierarchy](../cadence-doc/GENUS231-doc/doc/genus_user/Describing_the_Design_Information_Hierarchy.html)
@@ -64,7 +65,7 @@
       - [Using the get_db Command to Search for Information](../cadence-doc/GENUS231-doc/doc/genus_user/Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-Usingtheget_dbCommandtoSearchforInformation)
       - [Navigating a Sample Design](../cadence-doc/GENUS231-doc/doc/genus_user/Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-NavigatingaSampleDesign)
   - [Saving the Design Information Hierarchy](../cadence-doc/GENUS231-doc/doc/genus_user/Saving_the_Design_Information_Hierarchy.html)
-- [Using the Libraries](../cadence-doc/GENUS231-doc/doc/genus_user/Using_the_Libraries.html)
+- [Using the Libraries](../cadence-doc/GENUS231-doc/doc/genus_user/Using_the_Libraries.html)  → 번역: [04_Using_the_Libraries.md](04_Using_the_Libraries.md)
   - [Specifying Explicit Search Paths](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Explicit_Search_Paths.html)
   - [Specifying Implicit Search Paths](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Implicit_Search_Paths.html)
   - [Specifying Settings that Influence Handling of Library Cells](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Settings_that_Influence_Handling_of_Library_Cells.html)
