@@ -101,6 +101,26 @@ genus [-abort_on_error] [-batch] [-del_scale 10]
 - `-version`: 실행 파일을 띄우지 않고 버전 번호만 반환
 - `-wait <integer>`: 라이선스 큐 대기 타임아웃(분). 기본 10분(600초)
 
+| 옵션 | 설명 | 비고 / 세부 사항 |
+|---|---|---|
+| `-abort_on_error` | 스크립트 오류 발생 시 Genus 종료 | — |
+| `-batch` | `-files`로 지정한 스크립트 처리 후 종료 | — |
+| `-del_scale 10` | 5 kHz ~ 500 kHz 범위의 저주파 클록 설계 지원 활성화 | — |
+| `-disable_user_startup` | 설치 디렉터리의 master `genus.tcl`만 읽음 | 홈/현재 디렉터리의 초기화 파일은 읽지 않음 |
+| `-execute <command>` | `-files`보다 먼저 실행할 명령/Tcl 코드 지정 | — |
+| `-files <file_list>` | 실행할 스크립트(명령 파일) 지정 | 여러 개 지정 시 따옴표로 묶음 |
+| `-legacy_gui` | 레거시 GUI로 시작 | `gui_show` 실행 시 기존 Genus GUI 호출 |
+| `-legacy_ui` | 레거시 UI로 시작 | 대부분의 Legacy Genus 명령/속성 인식 |
+| `-lic_stack <integer>` | VDI(Virtuoso Digital Implementation)용 라이선스 스택 수 지정 | 최대 2개 / 용량 한도 100K instances까지 확장 / 동일 서버 필요 |
+| `-lic_startup <string>` | 시작 시 사용할 라이선스 지정 | 불가하면 시작 실패. 복수 지정 시 앞에서부터 사용 가능한 라이선스 탐색<br>**기본 검색 순서:** `Genus_Synthesis` → `Virtuoso_Digital_Implem` → `Virtuoso_Digital_Implem_XL`<br>지정한 라이선스가 모두 없으면 timeout까지 순환 시도<br>**예:** `genus -lic_startup Genus_Synthesis -lic_startup Virtuoso_Digital_Implem_XL -wait 2` |
+| `-lic_startup_options <string>` | 시작 시 옵션 라이선스 체크아웃 | **예:** `Genus_Low_power_Opt`, `Genus_Physical_Opt`, `Vdixl_Capacity_Opt`, `Joules_RTL_Power`<br>DFT 라이선스도 지정 가능(복수 지정 시 quoted string 사용) |
+| `-log <prefix>` | 로그/명령 파일 이름 또는 접두사 지정 | **인자 2개**(`"a b"`) → 확장자 없이 파일명으로 사용<br>**인자 1개** → 접두사로 사용 (`test` → `test.log`, `test.cmd`)<br>**미지정 시 기본값:** `genus.log`, `genus.cmd`<br>기존 `.log`가 있으면 번호가 붙음 (`-overwrite`로 덮어쓰기 가능)<br>`/dev/null`로 파일 생성을 막을 수 있음 |
+| `-no_gui` | GUI 비활성화로 시작 | 해당 세션에서는 `gui_show`로 GUI 실행 불가 |
+| `-overwrite` | 기본/지정 로그 파일 덮어쓰기 허용 | — |
+| `-version` | 실행 파일을 띄우지 않고 버전 번호만 반환 | — |
+| `-wait <integer>` | 라이선스 큐 대기 타임아웃(분) | 기본 10분(600초) |
+
+
 ### Customizing the Log File and Command File Names
 
 기본적으로 Genus는 `genus.log`, `genus.cmd`를 생성합니다.
