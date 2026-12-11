@@ -7,6 +7,10 @@ Genus는 기존 Cadence 솔루션을 보완하며, 나노미터 스케일 설계
 Genus는 프로세서, 그래픽, 네트워킹 애플리케이션용 설계를 지원합니다.  <br>
 전역 관점의 합성으로 런타임을 희생하지 않으면서도 빠른 타이밍 클로저를 달성할 수 있으며, 높은 처리 용량으로 제약 정의와 스크립팅을 단순화해 생산성을 높입니다.
 
+
+---
+
+
 ## 하위 문서
 - [Installing the Genus Software](#installing-the-genus-software-genus-소프트웨어-설치)
 - [Licensing](#licensing-라이선싱)
@@ -15,6 +19,8 @@ Genus는 프로세서, 그래픽, 네트워킹 애플리케이션용 설계를 �
 - [Getting Help](#help-받기-getting-help)
 - [Tips and Shortcuts](#팁-및-단축키-tips-and-shortcuts)
 
+
+
 ---
 
 ## Installing the Genus Software (Genus 소프트웨어 설치)
@@ -22,6 +28,10 @@ Genus는 프로세서, 그래픽, 네트워킹 애플리케이션용 설계를 �
 Genus 설치 방법의 자세한 내용은 Genus 소프트웨어와 함께 제공되는 온라인 *Cadence Installation Guide*를 참조하십시오.
 
 공식 릴리스를 기다리지 않고 특정 이슈를 수정하기 위해 패치로 Genus 소프트웨어를 업데이트하려면 [Updating Scripts through Patching](../cadence-doc/GENUS231-doc/doc/genus_user/Updating_Scripts_through_Patching.html) 문서를 참조하십시오.
+
+
+
+---
 
 ## Licensing (라이선싱)
 
@@ -33,6 +43,8 @@ Genus에는 추가로 "License Time-out" 기능이 있습니다.
 - 라이선스 서버는 추가로 `TIMEOUT` 초(최소 3600초) 동안 대기한 후 세션에서 라이선스를 회수하여 라이선스 풀로 반환합니다.
 - 이후 세션으로 돌아오려면 라이선스가 다시 사용 가능해질 때까지 기다려야 할 수 있습니다.
 - 단, 이 타임아웃은 options file에 `TIMEOUT` 항목이 추가된 경우에만 발생합니다. `TIMEOUT` 항목이 없으면 비활성 상태에서도 라이선스가 반환되지 않습니다.
+
+---
 
 ## Getting Started with Genus (Genus 시작하기)
 
@@ -152,6 +164,10 @@ genus:root: 6> set_db information_level value
 - `value`: 0(최소) ~ 9(최대), 권장값 `6`
 - 분석/디버깅 시에는 `9` 권장
 
+
+
+---
+
 ## Working in the Genus Shell (Genus 셸에서-작업하기)
 
 ### Navigation
@@ -245,6 +261,10 @@ genus:root: 11> set_output_delay 1.0 -clock foo [get_ports boo*]
 ```tcl
 genus:root: 12>help set_clock_latency
 ```
+
+
+
+---
 
 ## Help 받기 (Getting Help)
 
@@ -424,7 +444,14 @@ Num  Sev    Id                      Message Text
                  be used to determine the type of an object.
 ```
 
-# 팁 및 단축키 (Tips and Shortcuts)
+
+
+
+
+
+---
+
+## 팁 및 단축키 (Tips and Shortcuts)
 
 **Genus User Guide**
 Product Version 23.1, November 2024
