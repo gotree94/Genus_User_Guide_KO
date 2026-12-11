@@ -11,18 +11,6 @@ Genus 세션이 시작되면 기본 계층이 메모리에 자동 생성되며, 
 
 ![](attachments/537085214/537085215.gif)
 
-<br><br><br>
-
-## 하위 문서
-- [Describing the Design Information Hierarchy](#설계-정보-계층-설명)
-- [Manipulating Objects in the Design Information Hierarchy](#설계-정보-계층의-객체-조작)
-- [Finding Information in the Design Information Hierarchy](#설계-정보-계층에서-정보-찾기)
-- [Saving the Design Information Hierarchy](#설계-정보-계층-저장)
-
-<br><br>
----
-[TOC](#2genus-design-information-hierarchy-genus-설계-정보-계층)
-
 ## Setting the Current Design (현재 설계 설정)
 
 모든 Genus 작업은 현재 설계(current design)에 대해서만 수행됩니다. 최상위 설계가 하나만 있다면 Genus가 이를 자동으로 현재 설계로 취급합니다. 최상위 설계가 둘 이상이라면 현재 설계를 지정해야 합니다.
@@ -52,10 +40,6 @@ genus:root: 3> set_db [get_db modules *FSH] .dont_touch true
 genus:root: 3> set_db [get_db design:top_level_design .modules *FSH] .dont_touch true
 ```
 
-<br><br>
----
-[TOC](#2genus-design-information-hierarchy-genus-설계-정보-계층)
-
 ## Specifying Hierarchy Names (계층 이름 지정)
 
 Genus가 내부적으로 생성하는 모듈(산술 연산, 논리, 레지스터 파일 모듈 등)에 대해 암시적으로 생성하는 계층 이름을 제어할 수 있습니다.
@@ -70,9 +54,18 @@ Genus는 지정된 `gen_module_prefix`를 내부적으로 생성되는 모든 �
 
 **이 명령은 HDL 파일을 읽기 전에 반드시 사용해야 합니다.**
 
+<br><br><br>
+
+## 하위 문서
+- [Describing the Design Information Hierarchy](#설계-정보-계층-설명)
+- [Manipulating Objects in the Design Information Hierarchy](#설계-정보-계층의-객체-조작)
+- [Finding Information in the Design Information Hierarchy](#설계-정보-계층에서-정보-찾기)
+- [Saving the Design Information Hierarchy](#설계-정보-계층-저장)
+
 <br><br>
 ---
 [TOC](#2genus-design-information-hierarchy-genus-설계-정보-계층)
+
 
 ## 설계 정보 계층 설명
 
