@@ -1,4 +1,4 @@
-# 13. Generating Reports (리포트 생성)
+# 13.Generating Reports (리포트 생성)
 
 > 원본: `Generating_Reports.html` 및 하위 페이지  
 > 문서: Genus User Guide / Product Version 23.1
