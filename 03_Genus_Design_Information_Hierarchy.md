@@ -187,8 +187,6 @@ genus:root: 1> vcd designs
 
 `designs` 디렉터리의 각 설계에는 다음의 하위 디렉터리가 포함됩니다.
 
-<a id="constants-directory"></a>
-
 #### `constants`
 
 각 계층 수준에는 그 계층 수준 내의 다른 개체(예: `logic0`, `logic1` 핀)에만 연결할 수 있는 전용 논리 상수(logic constant)가 있습니다. `logic0`과 `logic1` 핀은 디렉터리에 표시되므로 이들에 연결하거나 연결 해제할 수 있습니다. 이들은 `constants` 디렉터리에 있으며 각각 `1`과 `0`이라고 불립니다. 다음 예는 `add`라는 이름의 설계에서 최상위 `logic1` 핀이 어떻게 나타나는지 보여 줍니다.
@@ -203,21 +201,15 @@ constant:add/1
 constant:add/add_b/0
 ```
 
-<a id="dft-directory"></a>
-
 #### `dft`
 
 **Design for Test(DFT)** — 설계에 대한 DFT 관련 모든 정보를 포함합니다.
 
 자세한 내용은 **설계 정보 계층의 DFT 정보** 를 참조하십시오.
 
-<a id="hinsts-instances"></a>
-
 #### `hinsts`, `insts`
 
 `hinsts`는 Verilog 인스턴스화에 해당합니다. 인스턴스에는 네 가지 종류가 있습니다.
-
-<a id="instantiated-modules"></a>
 
 **인스턴스화된 모듈(Instantiated modules)** — 계층적 인스턴스(hierarchical instance)이며 `hinsts` 디렉터리에 위치합니다.
 
@@ -526,13 +518,13 @@ define_cost_group
 
 #### Verilog 설계
 
-![](attachments/537085234/537085237.gif)
+![](attachments/537085234/537085238.gif)
 
 아래 그림은 이 예의 회로도 표현을 보여 줍니다.
 
 **그림 2.5: Design Directory Flow**
 
-![](attachments/537085234/537085238.gif)
+![](attachments/537085234/537085239.gif)
 
 #### 설계 계층의 hport 및 hpin 속성
 
