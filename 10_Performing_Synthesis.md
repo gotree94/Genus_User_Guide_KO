@@ -1,8 +1,5 @@
 # 9.Performing Synthesis (합성 수행)
 
-> 원본: `Performing_Synthesis.html` 및 하위 페이지  
-> 문서: Genus User Guide / Product Version 23.1
-
 합성(Synthesis)은 HDL 설계를 지정된 제약 조건과 최적화 설정에 따라 게이트 수준 netlist로 변환하는 과정입니다.
 
 ![](attachments/537085376/537085378.gif)
