@@ -843,48 +843,27 @@ blok      (hdl_block)
 
 | hdl_inst | 다음 이름의 디렉터리에 있는 HDL 인스턴스를 나타냅니다. | 
 |:------|:----------------------|
-|           | /hdl_libraries/library_name/architectures/module_or_architecture_name/instances | 
+| | /hdl_libraries/library_name/architectures/module_or_architecture_name/instances | 
 | hdl_label | 다음 이름의 디렉터리에 있는 Verilog 또는 VHDL 레이블을 나타냅니다. | 
-|           | /hdl_libraries/library_name/architectures/module_or_architecture_name/labels |
+| | /hdl_libraries/library_name/architectures/module_or_architecture_name/labels |
+| hdl_parameter | 다음 이름의 디렉터리에 있는 VHDL 엔티티의 generic, Verilog 모듈의 parameter, 또는 ChipWare 구성 요소의 parameter를 나타냅니다. |
+| | /hdl_libraries/library_name/architectures/module_or_architecture_name/parameters <br> 또는 <br> /hdl_libraries/library_name/architectures/module_or_architecture_name/components/parameters |
+| hdl_pin | 다음 이름의 디렉터리에 있는 VHDL 엔티티, Verilog 모듈, 또는 ChipWare 구성 요소의 입출력 포트를 나타냅니다. |
+| | /hdl_libraries/default/architectures/module_or_architecture_name/pins |
+| hdl_procedure | 아래 예와 같이 VHDL 프로세스 또는 Verilog begin/end 블록을 나타내며, 다음 이름의 디렉터리에 위치합니다. |
+| | /hdl_libraries/default/architectures/module_or_architecture_name/processes |
 
-*  `hdl_parameter`
-        * 다음 이름의 디렉터리에 있는 VHDL 엔티티의 generic, Verilog 모듈의 parameter, 또는 ChipWare 구성 요소의 parameter를 나타냅니다.
+* 이름이 없는 프로세스는 `noname@linesourcelinenumber` 규칙을 사용하여 이름이 지정됩니다. `hdl_procedure` 프로세스의 목록을 얻으려면 `vls` 명령을 입력합니다. 예를 들어:
 
-            ```
-            /hdl_libraries/library_name/architectures/module_or_architecture_name/parameters
-            ```
-
-        * 또는
-
-            ```
-            /hdl_libraries/library_name/architectures/module_or_architecture_name/components/parameters
-            ```
-
-   *  `hdl_pin`
-        * 다음 이름의 디렉터리에 있는 VHDL 엔티티, Verilog 모듈, 또는 ChipWare 구성 요소의 입출력 포트를 나타냅니다.
-
-            ```
-            /hdl_libraries/default/architectures/module_or_architecture_name/pins
-            ```
-
-   *  `hdl_procedure`
-        * 아래 예와 같이 VHDL 프로세스 또는 Verilog begin/end 블록을 나타내며, 다음 이름의 디렉터리에 위치합니다.
-
-            ```
-            /hdl_libraries/default/architectures/module_or_architecture_name/processes
-            ```
-
-        * 이름이 없는 프로세스는 `noname@linesourcelinenumber` 규칙을 사용하여 이름이 지정됩니다. `hdl_procedure` 프로세스의 목록을 얻으려면 `vls` 명령을 입력합니다. 예를 들어:
-
-            ```
-            genus:root: 18> read_hdl -language vhdl test.vhd
+```
+      genus:root: 18> read_hdl -language vhdl test.vhd
             genus:root: 19> vls /hdl_libraries/default/architectures/test(rtl)/
             blocks/         labels/         hdl_pins/         subprograms/
             instances/      parameters/     processes/
             genus:root: 20> vls -l
             /hdl_libraries/default/architectures/test(rtl)/processes/
             blok      (hdl_procedure)
-            ```
+```
 
 **VHDL Process Begin and End Block**
 
