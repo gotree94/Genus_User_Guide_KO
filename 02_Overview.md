@@ -1,8 +1,5 @@
 # Overview (개요)
 
-> 원본: `C:\Users\Administrator\Desktop\cadence-doc\GENUS231-doc\doc\genus_user\Overview.html` (및 하위 페이지)
-> 문서: Genus User Guide / Product Version 23.1, November 2024
-
 Genus는 까다로운 칩 설계를 위한 빠르고 대용량의 합성(synthesis) 솔루션입니다. 특허 기술인 "global focused synthesis"를 통해 나노미터 스케일의 물리 설계 및 라우팅에 적합한 우수한 로직/인터커넥트 구조를 생성합니다. Genus는 기존 Cadence 솔루션을 보완하며, 나노미터 스케일 설계에 최적화된 배선을 제공합니다.
 
 Genus는 프로세서, 그래픽, 네트워킹 애플리케이션용 설계를 지원합니다. 전역 관점의 합성으로 런타임을 희생하지 않으면서도 빠른 타이밍 클로저를 달성할 수 있으며, 높은 처리 용량으로 제약 정의와 스크립팅을 단순화해 생산성을 높입니다.
