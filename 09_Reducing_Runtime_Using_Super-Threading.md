@@ -1,4 +1,4 @@
-#8.Reducing Runtime Using Super-Threading (슈퍼스레딩으로 런타임 단축)
+# 8.Reducing Runtime Using Super-Threading (슈퍼스레딩으로 런타임 단축)
 
 > 원본: `Reducing_Runtime_Using_Super-Threading.html` 및 하위 페이지  
 > 문서: Genus User Guide / Product Version 23.1
