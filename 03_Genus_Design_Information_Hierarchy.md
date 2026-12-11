@@ -16,7 +16,7 @@ Genus 세션이 시작되면 기본 계층이 메모리에 자동 생성되며, 
 
 <br><br>
 ---
-[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
+[TOC](#2.-Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
 
 ## Setting the Current Design (현재 설계 설정)
 
