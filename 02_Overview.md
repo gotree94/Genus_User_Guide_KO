@@ -169,7 +169,7 @@ genus:root: 6> set_db information_level value
 
 <br><br>
 ---
-[TOC](##하위-문서)
+[TOC](#하위-문서)
 
 ## Working in the Genus Shell (Genus 셸에서-작업하기)
 
@@ -448,7 +448,7 @@ Num  Sev    Id                      Message Text
 
 <br><br>
 ---
-[TOC](##하위-문서)
+[TOC](#하위-문서)
 
 ## 팁 및 단축키 (Tips and Shortcuts)
 
