@@ -3,7 +3,7 @@
 - 제품 버전: 23.1 (November 2024)
 
 ## 진행 현황
-- [x] [TOC](`00_genus_userTOC.md`) - `genus_userTOC.html` 기반 목차 정리 (번역본 링크 포함)
+- [x] [TOC](00_genus_userTOC.md) - `genus_userTOC.html` 기반 목차 정리 (번역본 링크 포함)
 - [x] About This Manual (`01_About_This_Manual.md`)
 - [x] Overview (`02_Overview.md`) - 설치/라이선스/시작/셸/도움말/팁 포함
 - [x] Genus Design Information Hierarchy (`03_Genus_Design_Information_Hierarchy.md`)
