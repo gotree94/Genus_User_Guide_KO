@@ -181,9 +181,9 @@ genus:root: 1> vcd designs
 
 다음 그림은 각 설계에 대해 설계 디렉터리가 어떤 구성 요소로 채워지는지를 보여 줍니다.
 
-![](attachments/537085234/537085236.gif)
-
 그림 2.3: designs 디렉터리 (Designs Directory)
+
+![](attachments/537085234/537085236.gif)
 
 `designs` 디렉터리의 각 설계에는 다음의 하위 디렉터리가 포함됩니다.
 
@@ -245,8 +245,6 @@ module:my_chip/s
 get_db design:my_chip .module
 ```
 
-<a id="instantiated-primitives-library-cells"></a>
-
 **인스턴스화된 프리미티브(Instantiated primitives)** — 그 아래에 인스턴스가 없는 리프 수준(leaf level)의 인스턴스이며 `insts` 디렉터리에 위치합니다. 모든 조합논리(combinational) 및 순차논리(sequential) 인스턴스를 포함합니다.
 
 조합논리란 게이트 출력이 입력의 현재 값만의 순수한 함수인 것을 의미하며, 예를 들어 NAND 게이트나 인버터가 있습니다. 순차논리란 게이트에 어떤 종류의 내부 상태가 있으며 일반적으로 클록 입력을 가진 것을 의미하며, 예를 들어 RAM, 플립플롭, 래치가 있습니다.
@@ -289,8 +287,6 @@ get_db insts -if {.hdl_instantiated == true}   # 모든 인스턴스화된 라�
 /designs/my_chip/hinsts/s/insts/i1
 ```
 
-<a id="unresolved-references"></a>
-
 **미해결 참조(Unresolved references)** — 계층적 인스턴스라고도 하며, 일반적으로 플로우의later 단계에서 Verilog 모듈이 채워进去됩니다.
 
 다음 예는 미해결 참조의 예로, `unres`가 라이브러리에 없거나 Verilog 모듈로 정의되어 있지 않습니다.
@@ -311,8 +307,6 @@ get_db insts -if {.hdl_instantiated == true}   # 모든 인스턴스화된 라�
 get_db inst:my_chip/s/u .unresolved
 ```
 
-<a id="hnets-nets"></a>
-
 #### `hnets`, `nets`
 
 `hnets`는 Verilog에서의 계층적 넷(hierarchical net)을 나타냅니다.
@@ -330,8 +324,6 @@ get_db inst:my_chip/s/u .unresolved
 ```
 /designs/my_chip/nets/w1
 ```
-
-<a id="hpins-pins"></a>
 
 #### `hpins`, `pins`
 
@@ -352,8 +344,6 @@ sub s(.in(in), .out(out))
 /designs/my_chip/hinsts/s/hpins/in[3]
 /designs/my_chip/hinsts/s/hpins/out
 ```
-
-<a id="pg_hnets-pg_nets-pg_pins"></a>
 
 #### `pg_hnets`, `pg_nets`, `pg_pins`
 
@@ -377,8 +367,6 @@ sub s(.in(in), .out(out))
 
 LEF 라이브러리도 함께 읽는 경우, **반드시 설계를 엘리보레이션하기 전에** 수행해야 합니다.
 
-<a id="hpin_busses"></a>
-
 #### `hpin_busses`
 
 `hpin_busses`는 버스가 연결된 지점입니다.
@@ -392,13 +380,10 @@ LEF 라이브러리도 함께 읽는 경우, **반드시 설계를 엘리보레�
 
 인스턴스 연결 지점이 단일 비트이므로 버스화되어 있지 않은 경우에도, 여전히 `pin_bus` 개체와 단일 `pin` 개체로 나타납니다.
 
-<a id="power"></a>
 
 #### `power`
 
 전원 및 CPF 관련 모든 정보를 포함합니다.
-
-<a id="ports"></a>
 
 #### `ports`
 
@@ -422,8 +407,6 @@ a[2]           (port)
 b              (port)
 ```
 
-<a id="port_busses"></a>
-
 #### `port_busses`
 
 `port_busses`는 최상위 설계의 모든 버스화된 입출력 포트를 나타냅니다.
@@ -440,8 +423,6 @@ b              (port_bus)
 ```
 
 인스턴스 연결 지점이 단일 비트이므로 버스화되어 있지 않은 경우에도, 여전히 `port_bus` 개체와 단일 `port` 개체로 나타납니다.
-
-<a id="hports"></a>
 
 #### `hports`
 
@@ -471,8 +452,6 @@ out             (hport)
 
 자세한 내용은 `external_delays` 를 참조하십시오.
 
-<a id="hport_bus"></a>
-
 #### `hport_bus`
 
 `hport_bus`는 모듈 내부의 버스화된 연결 지점입니다.
@@ -485,8 +464,6 @@ out             (hport_bus)
 ```
 
 버스화되지 않은 연결이 있는 경우, `pin`, `ports`, `pin_busses`/`port_busses` 디렉터리에서 동일한 신호 목록을 보게 됩니다. 위 `hport` 및 `hport_bus` 예에서 `out` 개체는 두 디렉터리에 모두 나타납니다. `out`이라는 이름의 `hport`와 `out`이라는 이름의 `hport_bus`가 모두 존재하기 때문입니다.
-
-<a id="modules-directory"></a>
 
 #### `modules`
 
@@ -516,8 +493,6 @@ hinst:my_chip/s
 
 설계 데이터 구조에서 모듈을 찾는 방법에 대한 정보는 **Modules** 절을 참조하십시오.
 
-<a id="timing-directory"></a>
-
 #### `timing`
 
 `timing`에는 다음 타이밍 및 환경 제약 하위 디렉터리가 포함됩니다.
@@ -545,15 +520,11 @@ define_cost_group
 
 **`external_delays`** — 설계의 입출력 포트와 클록 파형의 특정 엣지 사이의 지연(예: 입력 지연 및 출력 지연)을 나타냅니다.
 
-<a id="difference-between-hport-and-hpin"></a>
-
 ### hport와 hpin의 차이 (Difference between hport and hpin)
 
 설계 계층을 조작하려면 hport와 hpin의 차이를 이해하는 것이 중요합니다. hport는 모듈 내부에서 넷과의 연결을 정의하는 데 사용되는 반면, pin은 해당 모듈을 그 즉시 환경(immediate environment) 내에서 연결을 정의하는 데 사용됩니다. 최상위 설계의 맥락에서 계층적 핀(hierarchical pin)은 조합논리 또는 순차논리 인스턴스의 다른 모든 핀과 같습니다. 주어진 모듈의 관점에서, 그 hport는 데이터가 통과하고 수신되는 포트와 유사합니다.
 
 다음 예는 hport와 pin의 차이를 보여 줍니다. 다음 예는 Verilog 설계를 설명합니다.
-
-<a id="verilog-design"></a>
 
 #### Verilog 설계
 
@@ -562,8 +533,6 @@ define_cost_group
 **그림 2.5: Design Directory Flow**
 
 ![](attachments/537085234/537085238.gif)
-
-<a id="hport-and-hpin-attributes"></a>
 
 #### 설계 계층의 hport 및 hpin 속성
 
@@ -626,8 +595,6 @@ obj_type = hpin
 
 특히, 넷은 hport와 hpin에 연결됩니다. `hports/in1[0]`에 연결된 넷은 `sub1` 계층적 인스턴스 내의 계층 수준에서 정의됩니다. 따라서 이 넷은 `sub1` 모듈 **내부**의 연결을 설명합니다. `hpins/in1[0]`에 연결된 넷은 이 예에서 `sub1`을 캡슐화하는 모듈 수준, 즉 최상위 설계(`design:a`)에서 정의됩니다. 따라서 이 넷은 `sub1` 모듈과 **그 환경**의 연결을 설명합니다.
 
-<a id="working-in-the-library-directory"></a>
-
 ### 라이브러리 디렉터리에서 작업하기 (Working in the Library Directory)
 
 `libraries` 디렉터리에는 Genus 세션 중에 읽어들인 모든 라이브러리가 포함됩니다.
@@ -674,8 +641,6 @@ wireload_selections/
 ```
 
 Genus는 다음 하위 디렉터리로 라이브러리 구조를 생성하고 관련 정보를 채웁니다.
-
-<a id="lib_cells"></a>
 
 #### `lib_cells/`
 
@@ -781,13 +746,9 @@ seq_functions/
 operating_conditions/
 ```
 
-<a id="operating_conditions"></a>
-
 #### `operating_conditions/`
 
 기술 라이브러리가 특성화(characterized)된 작업 조건(operating conditions).
-
-<a id="wireload_models"></a>
 
 #### `wireload_models/`
 
@@ -797,13 +758,9 @@ operating_conditions/
 
 와이어로드 모델 사양을 찾고 나열하는 방법에 대한 정보는 **와이어로드 모델 찾기 및 나열하기**를 참조하십시오.
 
-<a id="wireload_selections"></a>
-
 #### `wireload_selections/`
 
 사용자가 선택한 와이어로드 모델.
-
-<a id="working-in-the-hdl_libraries-directory"></a>
 
 ### hdl_libraries 디렉터리에서 작업하기 (Working in the hdl_libraries Directory)
 
@@ -811,31 +768,21 @@ operating_conditions/
 
 각 `hdl_libraries` 하위 디렉터리 아래에는 네 개의 디렉터리가 있습니다. 네 개의 디렉터리는 `architectures`, `components`, `configurations`, `packages`입니다.
 
-<a id="architectures"></a>
-
 #### `.../architectures`
 
 설계가 Verilog로 기술된 경우 `architectures` 디렉터리는 Verilog 모듈을 나타냅니다. 이 디렉터리에는 `read_hdl` 명령을 사용하여 읽어들인 모든 Verilog 모듈 또는 VHDL 아키텍처 및 엔티티가 포함됩니다.
-
-<a id="components"></a>
 
 #### `.../components`
 
 Genus가 추가한 모든 ChipWare 구성 요소를 포함합니다. 바인딩(binding), 구현(implementation), 파라미터, 핀과 같은 구성 요소 정보는 이 디렉터리 아래에서 찾을 수 있습니다.
 
-<a id="configurations"></a>
-
 #### `.../configurations`
 
 RTL에 존재하는 모든 configuration 이름을 포함합니다.
 
-<a id="packages"></a>
-
 #### `.../packages`
 
 모든 VHDL package를 포함하며, Verilog 설계에는 적용되지 않습니다.
-
-<a id="hdl-library-object-types"></a>
 
 아래 그림과 같이 `hdl_libraries` 디렉터리에는 다음 개체 타입이 포함됩니다.
 
@@ -860,8 +807,6 @@ GTECH/       (hdl_lib)
 
 각 디렉터리 오른쪽의 `(hdl_lib)`는 개체 타입을 나타냅니다. 다음은 HDL 라이브러리 개체 타입의 전체 목록입니다.
 
-<a id="hdl_lib-type"></a>
-
 #### `hdl_lib`
 
 다음 이름의 디렉터리에 있는 HDL 라이브러리를 나타냅니다.
@@ -869,8 +814,6 @@ GTECH/       (hdl_lib)
 ```
 /hdl_libraries
 ```
-
-<a id="hdl_architecture-type"></a>
 
 #### `hdl_architecture`
 
@@ -888,8 +831,6 @@ genus:root: 5> vls /hdl_libraries/default/architectures/test(rtl)/
 blocks/         labels/         hdl_pins/          subprograms/
 instances/      parameters/     processes/
 ```
-
-<a id="hdl_block-type"></a>
 
 #### `hdl_block`
 
@@ -912,8 +853,6 @@ blok      (hdl_block)
 VHDL Block
 ```
 
-<a id="hdl_inst-type"></a>
-
 #### `hdl_inst`
 
 다음 이름의 디렉터리에 있는 HDL 인스턴스를 나타냅니다.
@@ -922,8 +861,6 @@ VHDL Block
 /hdl_libraries/library_name/architectures/module_or_architecture_name/instances
 ```
 
-<a id="hdl_label-type"></a>
-
 #### `hdl_label`
 
 다음 이름의 디렉터리에 있는 Verilog 또는 VHDL 레이블을 나타냅니다.
@@ -931,8 +868,6 @@ VHDL Block
 ```
 /hdl_libraries/library_name/architectures/module_or_architecture_name/labels
 ```
-
-<a id="hdl_parameter-type"></a>
 
 #### `hdl_parameter`
 
@@ -948,8 +883,6 @@ VHDL Block
 /hdl_libraries/library_name/architectures/module_or_architecture_name/components/parameters
 ```
 
-<a id="hdl_pin-type"></a>
-
 #### `hdl_pin`
 
 다음 이름의 디렉터리에 있는 VHDL 엔티티, Verilog 모듈, 또는 ChipWare 구성 요소의 입출력 포트를 나타냅니다.
@@ -957,8 +890,6 @@ VHDL Block
 ```
 /hdl_libraries/default/architectures/module_or_architecture_name/pins
 ```
-
-<a id="hdl_procedure-type"></a>
 
 #### `hdl_procedure`
 
@@ -981,8 +912,6 @@ blok      (hdl_procedure)
 VHDL Process Begin and End Block
 ```
 
-<a id="hdl_subprogram-type"></a>
-
 #### `hdl_subprogram`
 
 다음 이름의 디렉터리에 있는 VHDL function/procedure 또는 Verilog function/task를 나타냅니다.
@@ -994,8 +923,6 @@ VHDL Process Begin and End Block
 오버로딩된(overloaded) 서브프로그램은 `functionname@linesourcelinenumber` 규칙을 사용하여 이름이 지정됩니다. 오버로딩된 서브프로그램은 서로 다른 타입의 인수에 대해 유사한 동작을 수행하는, 널리 사용되는 서브프로그램입니다. 아래 예와 같습니다.
 
 **오버로딩된 서브프로그램 (Overloaded Subprograms)**
-
-<a id="component-related-types"></a>
 
 #### 구성 요소 관련 개체 타입
 
@@ -1020,8 +947,6 @@ VHDL Process Begin and End Block
 **`hdl_parameter`** — 구성 요소 내부에서 사용되는 HDL 파라미터를 나열합니다.
 
 **`hdl_pin`** — ChipWare 구성 요소의 핀을 나열합니다.
-
-<a id="hdl_configuration-type"></a>
 
 #### `hdl_configuration`
 
@@ -1087,8 +1012,6 @@ endconfig
 genus:root: 23> elab cfg2
 ```
 
-<a id="operator-package-types"></a>
-
 #### 기타 개체 타입
 
 **`hdl_operator`** — ChipWare Developer 합성 연산자(synthetic operator)를 나타내며 다음 이름의 디렉터리에 위치합니다.
@@ -1108,8 +1031,6 @@ genus:root: 23> elab cfg2
 **`hdl_subprogram`** — VHDL function/procedure 또는 Verilog function/task를 나타냅니다.
 
 HDL 개체에 대한 정보를 찾는 방법은 **특정 개체 및 속성 값 찾기**를 참조하십시오.
-
-<a id="working-in-the-obj_types-directory"></a>
 
 ### obj_types 디렉터리에서 작업하기 (Working in the obj_types Directory)
 
@@ -1170,19 +1091,13 @@ Info    : Removed object. [TUI-58]
         : Removed attribute 'attribute:inst/bree_olson'.
 ```
 
-<a id="manipulating-objects"></a>
-
 ### 설계 정보 계층에서 개체 조작하기 (Manipulating Objects in the Design Information Hierarchy)
 
 각 개체 타입에 속성이 존재하므로 엘리보레이션 전에 설계를 조작할 수 있습니다. 전체 목록은 _Genus Attribute Reference_ 를 참조하십시오. 엘리보레이션 중 및 이후에 모듈을 언그룹화할 수 있으며, Tcl 명령을 사용하여 설계 정보 계층의 개체를 조작할 수 있습니다.
 
 저전력 플로우에서는 CPF 파일과 활동성 파일(TCF, VCD)을 읽기 전에 언그룹화를 수행하는 것이 권장되지 않습니다.
 
-<a id="ungrouping-modules"></a>
-
 ### 엘리보레이션 중 및 이후의 모듈 언그룹화 (Ungrouping Modules During and After Elaboration)
-
-<a id="ungrouping-during-elaboration"></a>
 
 #### 엘리보레이션 중 모듈 언그룹화
 
@@ -1245,8 +1160,6 @@ Info    : Removed object. [TUI-58]
 genus:root: 31> set_db [get_db hdl_components *CW_add] .ungroup true
 ```
 
-<a id="ungrouping-after-elaboration"></a>
-
 #### 엘리보레이션 후 모듈 언그룹화
 
 언그룹화는 인스턴스에 대해서만 수행할 수 있습니다.
@@ -1290,13 +1203,9 @@ genus:root: 31> set_db [get_db hdl_components *CW_add] .ungroup true
       }
     ```
 
-<a id="finding-information"></a>
-
 ### 설계 정보 계층에서 정보 찾기 (Finding Information in the Design Information Hierarchy)
 
 설계 데이터 구조에서 정보를 찾는 방법이 여러 가지 있으며, 다음을 포함합니다.
-
-<a id="using-the-vcd-command"></a>
 
 #### `vcd` 명령을 사용한 설계 정보 계층 탐색
 
@@ -1313,8 +1222,6 @@ genus:root: 46> vcd /des*
 ```
 genus:root: 53> vcd /obj_types/module/
 ```
-
-<a id="using-the-vls-command"></a>
 
 #### `vls` 명령을 사용한 디렉터리 개체 및 속성 나열
 
@@ -1449,8 +1356,6 @@ MOD69/    (design)
 
 이는 모든 계산된 속성의 목록입니다. 값을 계산할 수 없는 속성에 대해서는 값이 빈칸으로 남아 있습니다.
 
-<a id="using-the-get_db-command"></a>
-
 #### `get_db` 명령을 사용하여 정보 검색하기
 
 Genus의 `get_db` 명령은 설계 계층에서 현재 위치로부터 정보를 검색하고, 특정 개체 및 속성 값을 찾으며, 와이어로드 모델을 찾고 나열하는 데 사용할 수 있습니다.
@@ -1483,8 +1388,6 @@ pin:woodward/inst1/out1[3]
 pin:MOD69/inst2/out1[3]
 ```
 
-<a id="finding-top-level-designs"></a>
-
 #### 최상위 설계, module, 라이브러리 찾기
 
 `get_db` 명령은 최상위 설계 이름도 검색할 수 있습니다.
@@ -1515,8 +1418,6 @@ GTECH 라이브러리를 찾으려면 다음 명령을 입력합니다.
 genus:root: 27> get_db hdl_libraries _GTECH_
 hdl_lib:GTECH
 ```
-
-<a id="finding-specific-objects"></a>
 
 #### 특정 개체 및 속성 값 찾기
 
@@ -1566,8 +1467,6 @@ Total: 5 items
 ..........
 ```
 
-<a id="finding-and-listing-wire-load-models"></a>
-
 #### 와이어로드 모델 찾기 및 나열하기
 
 `get_db` 명령을 사용하여 라이브러리 와이어로드 모델의 사양을 위치시키고 나열합니다.
@@ -1589,8 +1488,6 @@ wireload:slow/ForQA wireload:slow/CSM18_Conservative wireload:CSM18_Aggressive
 ```
 genus:root: 22> get_db library:slow .wireload_models *
 ```
-
-<a id="finding-design-attributes"></a>
 
 #### 설계 속성 찾기
 
@@ -1621,8 +1518,6 @@ genus:root: 15> get_db module:top/dasein .arch_filename
 ```
 ../modules/intg_glue/rtl/top.v
 ```
-
-<a id="vls-versus-get_db"></a>
 
 #### `vls` 명령과 `get_db` 명령의 사용 비교
 
@@ -1683,8 +1578,6 @@ genus:root:.designs 34> get_db design:stormy .total_area
 106.444
 ```
 
-<a id="navigating-a-sample-design"></a>
-
 ### 예제 설계 탐색하기 (Navigating a Sample Design)
 
 다음 그림은 순차 곱셈기(sequential multiplier)인 `SEQ_MULT`를 보여 줍니다. **SEQ_MULT 설계의 최상위 뷰(Top-Level View for SEQ_MULT Design)** 그림은 `SEQ_MULT` 설계의 설계 정보 계층을 보여 줍니다. 다음의 모든 탐색 예제와 설명은 이 설계를 참조합니다.
@@ -1698,8 +1591,6 @@ genus:root:.designs 34> get_db design:stormy .total_area
 ![그림 2.10: Top-Level View for SEQ_MULT Design](_img/ch02/fig02_10.png)
 
 그림 2.10: SEQ_MULT 설계의 최상위 뷰 (Top-Level View for SEQ_MULT Design)
-
-<a id="modules-sample"></a>
 
 #### Modules
 
@@ -1721,8 +1612,6 @@ fsm         (module)
 reg_sft/    (module)
 ```
 
-<a id="input-and-output-ports-sample"></a>
-
 #### 입력 및 출력 포트 (Input and Output Ports)
 
 최상위 입력 및 출력 포트를 보려면 `ports` 디렉터리로 이동합니다(위 그림 참조).
@@ -1741,8 +1630,6 @@ genus:root: 16> get_db [get_db designs SEQ_MULT] .ports *
 
 ports 디렉터리에 대한 자세한 설명은 **designs 디렉터리에서 작업하기**의 `port` 를 참조하십시오.
 
-<a id="hierarchical-instances-sample"></a>
-
 #### 계층적 인스턴스 (Hierarchical Instances)
 
 설계의 계층적 인스턴스는 다음 디렉터리에 나열됩니다.
@@ -1753,13 +1640,9 @@ ports 디렉터리에 대한 자세한 설명은 **designs 디렉터리에서 �
 
 `/designs/SEQ_MULT/hinsts` 디렉터리에는 `SEQ_MULT` 최상위 설계의 모든 계층적 인스턴스가 포함됩니다(아래 그림 참조).
 
-<a id="sequential-instances-sample"></a>
-
 #### 순차 인스턴스 (Sequential Instances)
 
 최상위 설계의 모든 순차 인스턴스는 위 그림에示된 `/designs/SEQ_MULT/instances_seq` 디렉터리에 나열됩니다. `SEQ_MULT` 설계는 이 수준에 순차 인스턴스가 없습니다. 그러나 아래 그림과 같이 계층의 더 낮은 수준에는 몇 개 있습니다.
-
-<a id="lower-level-hierarchies"></a>
 
 #### 낮은 수준의 계층 (Lower-level Hierarchies)
 
@@ -1771,8 +1654,6 @@ ports 디렉터리에 대한 자세한 설명은 **designs 디렉터리에서 �
 
 그림 2.11: SEQ_MULT 설계의 낮은 수준 (Low-Level for SEQ_MULT Design)
 
-<a id="library-information-sample"></a>
-
 #### 라이브러리 정보 (Library Information)
 
 다음 그림은 `libraries` 디렉터리와 그 내용을 보여 줍니다. 내용은 설계에 따라 달라지지만, 각 라이브러리마다 다음 디렉터리가 항상 생성됩니다.
@@ -1782,8 +1663,6 @@ ports 디렉터리에 대한 자세한 설명은 **designs 디렉터리에서 �
 그림 2.12: 라이브러리 디렉터리 구조 (Libraries Directory Structure)
 
 이 디렉터리에 대한 자세한 설명은 **라이브러리 디렉터리에서 작업하기**를 참조하십시오.
-
-<a id="saving-the-design-information-hierarchy"></a>
 
 ### 설계 정보 계층 저장하기 (Saving the Design Information Hierarchy)
 
