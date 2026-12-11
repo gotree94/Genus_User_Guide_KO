@@ -1,4 +1,4 @@
-# Defining Optimization Settings (최적화 설정 정의)
+# 7.Defining Optimization Settings (최적화 설정 정의)
 
 > 원본: `Defining_Optimization_Settings.html` 및 하위 페이지  
 > 문서: Genus User Guide / Product Version 23.1
@@ -17,7 +17,9 @@
 - [Making DRC the Highest Priority](#drc-최우선-설정)
 - [Creating Hard Regions](#하드-리전-생성)
 
+<br><br>
 ---
+[TOC](#7Defining-Optimization-Settings-최적화-설정-정의)
 
 ## 인스턴스/모듈 보존
 
@@ -44,6 +46,12 @@ set_db [get_db insts *g1] .dont_touch size_delete_ok
 
 주의: 계층 내부 인스턴스를 보존한다고 해서 해당 계층 자체가 보존되거나, 계층 변경 시 인스턴스 이름이 유지되는 것은 아닙니다. 따라서 제약/활동 파일은 ungroup 전에 읽는 것이 중요합니다.
 
+
+<br><br>
+---
+[TOC](#7Defining-Optimization-Settings-최적화-설정-정의)
+
+
 ## 객체 그룹화/Ungroup
 
 ### Grouping
@@ -57,6 +65,12 @@ set_db [get_db insts *g1] .dont_touch size_delete_ok
 
 (세부 명령/예시는 원본 `Grouping_and_Ungrouping_Objects.html` 참고)
 
+
+
+<br><br>
+---
+[TOC](#7Defining-Optimization-Settings-최적화-설정-정의)
+
 ## 경계 최적화 설정
 
 모듈 경계(boundary)를 넘는 최적화는 성능 향상에 도움이 되지만, 계층 보존 요구와 충돌할 수 있습니다.
@@ -64,11 +78,23 @@ set_db [get_db insts *g1] .dont_touch size_delete_ok
 - `dont_touch`/hard region/보존 요구 사항과 함께 검토
 - 계층 기반 검증(블록 단위 ECO/DFT/STA 제약) 시 경계 최적화 영향 확인
 
+
+
+<br><br>
+---
+[TOC](#7Defining-Optimization-Settings-최적화-설정-정의)
+
 ## 복합 순차 셀 매핑
 
 Genus는 라이브러리에서 지원하는 복합 순차 셀(예: enable/scan/reset 조합 플롭)로 매핑할 수 있습니다.
 - 타깃 라이브러리 셀 가용성과 DRC/타이밍 조건을 만족해야 함
 - 특정 셀 사용을 막거나 강제하려면 `avoid`/`dont_use`/`dont_touch`를 함께 사용
+
+
+
+<br><br>
+---
+[TOC](#7Defining-Optimization-Settings-최적화-설정-정의)
 
 ## 미사용 순차 인스턴스 삭제
 
@@ -76,17 +102,34 @@ Genus는 라이브러리에서 지원하는 복합 순차 셀(예: enable/scan/r
 - 기능적으로 필요한 상태 유지 요소가 삭제되지 않도록 제약/보존 속성 확인
 - DFT/low-power 의도(스캔, retention 등)와 충돌 여부 점검
 
+
+
+<br><br>
+---
+[TOC](#7Defining-Optimization-Settings-최적화-설정-정의)
+
 ## 조합 계층 인스턴스 병합 제어
 
 Genus는 조합 논리 계층 인스턴스를 병합하여 최적화할 수 있습니다. 계층 유지가 필요한 블록은 병합/ungroup 관련 속성을 조정하십시오.
 - `dont_touch`, `ungroup_ok`, boundary 관련 속성 확인
 - 물리/검증 플로우에서 계층 이름 유지 요구가 있으면 보존 정책 우선
 
+
+
+<br><br>
+---
+[TOC](#7Defining-Optimization-Settings-최적화-설정-정의)
+
 ## DRC 최우선 설정
 
 타이밍 개선보다 DRC 준수를 우선해야 하는 경우 DRC 우선 관련 설정을 사용합니다.
 - max_transition/max_fanout/max_capacitance 위반 해소를 우선
 - aggressive optimization과 DRC fix 전략의 균형 확인
+
+
+<br><br>
+---
+[TOC](#7Defining-Optimization-Settings-최적화-설정-정의)
 
 ## 하드 리전 생성
 
@@ -101,7 +144,10 @@ Hard region은 특정 영역/블록의 최적화/구조 변경을 강하게 제�
 
 (세부 옵션은 원본 `Creating_Hard_Regions.html` 참고)
 
+
+<br><br>
 ---
+[TOC](#7Defining-Optimization-Settings-최적화-설정-정의)
 
 ## 실습 체크 포인트 (교육용)
 - `dont_touch`의 기본/확장 옵션(`size_ok`, `delete_ok`, `size_delete_ok`) 차이 이해
