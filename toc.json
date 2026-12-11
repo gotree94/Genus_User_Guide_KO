@@ -1,0 +1,1142 @@
+[
+  {
+    "depth": 0,
+    "text": "Genus User Guide",
+    "href": "genus_userTOC.html"
+  },
+  {
+    "depth": 0,
+    "text": "About This Manual",
+    "href": "About_This_Manual.html"
+  },
+  {
+    "depth": 1,
+    "text": "Additional References",
+    "href": "About_This_Manual.html#AboutThisManual-AdditionalReferences"
+  },
+  {
+    "depth": 1,
+    "text": "Reporting Problems or Errors in Manuals",
+    "href": "About_This_Manual.html#AboutThisManual-ReportingProblemsorErrorsinManuals"
+  },
+  {
+    "depth": 1,
+    "text": "Customer Support",
+    "href": "About_This_Manual.html#AboutThisManual-CustomerSupport"
+  },
+  {
+    "depth": 2,
+    "text": "Cadence Online Support",
+    "href": "About_This_Manual.html#AboutThisManual-CadenceOnlineSupport"
+  },
+  {
+    "depth": 2,
+    "text": "Other Support Offerings",
+    "href": "About_This_Manual.html#AboutThisManual-OtherSupportOfferings"
+  },
+  {
+    "depth": 1,
+    "text": "Supported User Interfaces",
+    "href": "About_This_Manual.html#AboutThisManual-SupportedUserInterfaces"
+  },
+  {
+    "depth": 1,
+    "text": "Messages",
+    "href": "About_This_Manual.html#AboutThisManual-Messages"
+  },
+  {
+    "depth": 1,
+    "text": "Man Pages",
+    "href": "About_This_Manual.html#AboutThisManual-ManPages"
+  },
+  {
+    "depth": 1,
+    "text": "Command-Line Help",
+    "href": "About_This_Manual.html#AboutThisManual-Command-LineHelp"
+  },
+  {
+    "depth": 2,
+    "text": "Getting the Syntax for a Command",
+    "href": "About_This_Manual.html#AboutThisManual-GettingtheSyntaxforaCommand"
+  },
+  {
+    "depth": 2,
+    "text": "Getting Attribute Help",
+    "href": "About_This_Manual.html#AboutThisManual-GettingAttributeHelp"
+  },
+  {
+    "depth": 2,
+    "text": "Searching For Commands When You Are Unsure of the Name",
+    "href": "About_This_Manual.html#AboutThisManual-SearchingForCommandsWhenYouAreUnsureoftheName"
+  },
+  {
+    "depth": 1,
+    "text": "Documentation Conventions",
+    "href": "About_This_Manual.html#AboutThisManual-DocumentationConventions"
+  },
+  {
+    "depth": 2,
+    "text": "Text Command Syntax",
+    "href": "About_This_Manual.html#AboutThisManual-TextCommandSyntax"
+  },
+  {
+    "depth": 0,
+    "text": "Overview",
+    "href": "Overview.html"
+  },
+  {
+    "depth": 1,
+    "text": "Installing the Genus Software",
+    "href": "Installing_the_Genus_Software.html"
+  },
+  {
+    "depth": 1,
+    "text": "Licensing",
+    "href": "Licensing.html"
+  },
+  {
+    "depth": 1,
+    "text": "Getting Started with Genus",
+    "href": "Getting_Started_with_Genus.html"
+  },
+  {
+    "depth": 3,
+    "text": "The CDN_SYNTH_ROOT Variable",
+    "href": "Getting_Started_with_Genus.html#GettingStartedwithGenus-TheCDN_SYNTH_ROOTVariable"
+  },
+  {
+    "depth": 3,
+    "text": "Using the Initialization File",
+    "href": "Getting_Started_with_Genus.html#GettingStartedwithGenus-UsingtheInitializationFile"
+  },
+  {
+    "depth": 3,
+    "text": "Invoking Genus",
+    "href": "Getting_Started_with_Genus.html#GettingStartedwithGenus-InvokingGenus"
+  },
+  {
+    "depth": 3,
+    "text": "Customizing the Log File and Command File Names",
+    "href": "Getting_Started_with_Genus.html#GettingStartedwithGenus-CustomizingtheLogFileandCommandFileNames"
+  },
+  {
+    "depth": 3,
+    "text": "Setting Information Level and Messages",
+    "href": "Getting_Started_with_Genus.html#GettingStartedwithGenus-SettingInformationLevelandMessages"
+  },
+  {
+    "depth": 1,
+    "text": "Working in the Genus Shell",
+    "href": "Working_in_the_Genus_Shell.html"
+  },
+  {
+    "depth": 2,
+    "text": "Navigation",
+    "href": "Working_in_the_Genus_Shell.html#WorkingintheGenusShell-Navigation"
+  },
+  {
+    "depth": 3,
+    "text": "Objects and Attributes",
+    "href": "Working_in_the_Genus_Shell.html#WorkingintheGenusShell-ObjectsandAttributes"
+  },
+  {
+    "depth": 3,
+    "text": "Output Redirection",
+    "href": "Working_in_the_Genus_Shell.html#WorkingintheGenusShell-OutputRedirection"
+  },
+  {
+    "depth": 3,
+    "text": "Scripting",
+    "href": "Working_in_the_Genus_Shell.html#WorkingintheGenusShell-Scripting"
+  },
+  {
+    "depth": 3,
+    "text": "Using SDC Commands",
+    "href": "Working_in_the_Genus_Shell.html#WorkingintheGenusShell-UsingSDCCommands"
+  },
+  {
+    "depth": 1,
+    "text": "Getting Help",
+    "href": "Getting_Help.html"
+  },
+  {
+    "depth": 3,
+    "text": "Getting Help on a Command or an Attribute",
+    "href": "Getting_Help.html#GettingHelp-GettingHelponaCommandoranAttribute"
+  },
+  {
+    "depth": 3,
+    "text": "Getting Help on an Attribute",
+    "href": "Getting_Help.html#GettingHelp-GettingHelponanAttribute"
+  },
+  {
+    "depth": 3,
+    "text": "Genus Messages: Errors, Warnings, and Information",
+    "href": "Getting_Help.html#GettingHelp-GenusMessages:Errors,Warnings,andInformation"
+  },
+  {
+    "depth": 1,
+    "text": "Tips and Shortcuts",
+    "href": "Tips_and_Shortcuts.html"
+  },
+  {
+    "depth": 3,
+    "text": "Accessing UNIX Environment Variables from Genus",
+    "href": "Tips_and_Shortcuts.html#TipsandShortcuts-AccessingUNIXEnvironmentVariablesfromGenus"
+  },
+  {
+    "depth": 3,
+    "text": "Working with Tcl in Genus",
+    "href": "Tips_and_Shortcuts.html#TipsandShortcuts-WorkingwithTclinGenus"
+  },
+  {
+    "depth": 3,
+    "text": "Using Command Abbreviations",
+    "href": "Tips_and_Shortcuts.html#TipsandShortcuts-UsingCommandAbbreviations"
+  },
+  {
+    "depth": 3,
+    "text": "Using Tab Completion",
+    "href": "Tips_and_Shortcuts.html#TipsandShortcuts-UsingTabCompletion"
+  },
+  {
+    "depth": 3,
+    "text": "Using Wildcards",
+    "href": "Tips_and_Shortcuts.html#TipsandShortcuts-UsingWildcards"
+  },
+  {
+    "depth": 3,
+    "text": "Using the Command Line Editor",
+    "href": "Tips_and_Shortcuts.html#TipsandShortcuts-UsingtheCommandLineEditor"
+  },
+  {
+    "depth": 0,
+    "text": "Genus Design Information Hierarchy",
+    "href": "Genus_Design_Information_Hierarchy.html"
+  },
+  {
+    "depth": 1,
+    "text": "Setting the Current Design",
+    "href": "Genus_Design_Information_Hierarchy.html#GenusDesignInformationHierarchy-SettingtheCurrentDesign"
+  },
+  {
+    "depth": 1,
+    "text": "Specifying Hierarchy Names",
+    "href": "Genus_Design_Information_Hierarchy.html#GenusDesignInformationHierarchy-SpecifyingHierarchyNames"
+  },
+  {
+    "depth": 1,
+    "text": "Describing the Design Information Hierarchy",
+    "href": "Describing_the_Design_Information_Hierarchy.html"
+  },
+  {
+    "depth": 2,
+    "text": "Working in the Top-Level (root) Directory",
+    "href": "Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-WorkingintheTop-Level(root)DirectoryWorkingintheTop-Level(root)Directory"
+  },
+  {
+    "depth": 2,
+    "text": "Working in the designs Directory",
+    "href": "Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-WorkinginthedesignsDirectoryWorkinginthedesignsDirectory"
+  },
+  {
+    "depth": 2,
+    "text": "Working in the Library Directory",
+    "href": "Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-WorkingintheLibraryDirectoryWorkingintheLibraryDirectory"
+  },
+  {
+    "depth": 2,
+    "text": "Working in the hdl_libraries Directory",
+    "href": "Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-Workinginthehdl_librariesDirectoryWorkinginthehdl_librariesDirectory"
+  },
+  {
+    "depth": 2,
+    "text": "Working in the obj_types Directory",
+    "href": "Describing_the_Design_Information_Hierarchy.html#DescribingtheDesignInformationHierarchy-Workingintheobj_typesDirectoryWorkingintheobj_typesDirectory"
+  },
+  {
+    "depth": 1,
+    "text": "Manipulating Objects in the Design Information Hierarchy",
+    "href": "Manipulating_Objects_in_the_Design_Information_Hierarchy.html"
+  },
+  {
+    "depth": 3,
+    "text": "Ungrouping Modules During and After Elaboration",
+    "href": "Manipulating_Objects_in_the_Design_Information_Hierarchy.html#ManipulatingObjectsintheDesignInformationHierarchy-UngroupingModulesDuringandAfterElaboration"
+  },
+  {
+    "depth": 1,
+    "text": "Finding Information in the Design Information Hierarchy",
+    "href": "Finding_Information_in_the_Design_Information_Hierarchy.html"
+  },
+  {
+    "depth": 3,
+    "text": "Using the vcd Command to Navigate the Design Information Hierarchy",
+    "href": "Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-UsingthevcdCommandtoNavigatetheDesignInformationHierarchy"
+  },
+  {
+    "depth": 3,
+    "text": "Using the vls Command to List Directory Objects and Attributes",
+    "href": "Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-UsingthevlsCommandtoListDirectoryObjectsandAttributes"
+  },
+  {
+    "depth": 3,
+    "text": "Using the get_db Command to Search for Information",
+    "href": "Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-Usingtheget_dbCommandtoSearchforInformation"
+  },
+  {
+    "depth": 3,
+    "text": "Navigating a Sample Design",
+    "href": "Finding_Information_in_the_Design_Information_Hierarchy.html#FindingInformationintheDesignInformationHierarchy-NavigatingaSampleDesign"
+  },
+  {
+    "depth": 1,
+    "text": "Saving the Design Information Hierarchy",
+    "href": "Saving_the_Design_Information_Hierarchy.html"
+  },
+  {
+    "depth": 0,
+    "text": "Using the Libraries",
+    "href": "Using_the_Libraries.html"
+  },
+  {
+    "depth": 1,
+    "text": "Specifying Explicit Search Paths",
+    "href": "Specifying_Explicit_Search_Paths.html"
+  },
+  {
+    "depth": 1,
+    "text": "Specifying Implicit Search Paths",
+    "href": "Specifying_Implicit_Search_Paths.html"
+  },
+  {
+    "depth": 1,
+    "text": "Specifying Settings that Influence Handling of Library Cells",
+    "href": "Specifying_Settings_that_Influence_Handling_of_Library_Cells.html"
+  },
+  {
+    "depth": 1,
+    "text": "Setting the Target Technology Library",
+    "href": "Setting_the_Target_Technology_Library.html"
+  },
+  {
+    "depth": 1,
+    "text": "Preventing the Use of Specific Library Cells",
+    "href": "Preventing_the_Use_of_Specific_Library_Cells.html"
+  },
+  {
+    "depth": 1,
+    "text": "Forcing the Use of Specific Library Cells",
+    "href": "Forcing_the_Use_of_Specific_Library_Cells.html"
+  },
+  {
+    "depth": 1,
+    "text": "Working with Liberty Format Technology Libraries",
+    "href": "Working_with_Liberty_Format_Technology_Libraries.html"
+  },
+  {
+    "depth": 1,
+    "text": "Using Voltage Scaling",
+    "href": "Using_Voltage_Scaling.html"
+  },
+  {
+    "depth": 1,
+    "text": "Library Scaling in Multi-Mode Multi-Corner (MMMC) Flow",
+    "href": "Library_Scaling_in_Multi-Mode_Multi-Corner__MMMC__Flow.html"
+  },
+  {
+    "depth": 1,
+    "text": "Troubleshooting",
+    "href": "Troubleshooting.html"
+  },
+  {
+    "depth": 3,
+    "text": "Cells Identified as Unusable",
+    "href": "Troubleshooting.html#Troubleshooting-CellsIdentifiedasUnusable"
+  },
+  {
+    "depth": 3,
+    "text": "Cells Identified as Timing Models",
+    "href": "Troubleshooting.html#Troubleshooting-CellsIdentifiedasTimingModels"
+  },
+  {
+    "depth": 0,
+    "text": "Loading Files",
+    "href": "Loading_Files.html"
+  },
+  {
+    "depth": 1,
+    "text": "Updating Scripts through Patching",
+    "href": "Updating_Scripts_through_Patching.html"
+  },
+  {
+    "depth": 1,
+    "text": "Running Scripts",
+    "href": "Running_Scripts.html"
+  },
+  {
+    "depth": 1,
+    "text": "Reading HDL Files",
+    "href": "Reading_HDL_Files.html"
+  },
+  {
+    "depth": 1,
+    "text": "Reading Verilog Files",
+    "href": "Reading_Verilog_Files.html"
+  },
+  {
+    "depth": 1,
+    "text": "Reading VHDL Files",
+    "href": "Reading_VHDL_Files.html"
+  },
+  {
+    "depth": 1,
+    "text": "Reading Designs with Mixed Verilog and VHDL Files",
+    "href": "Reading_Designs_with_Mixed_Verilog_and_VHDL_Files.html"
+  },
+  {
+    "depth": 1,
+    "text": "Reading and Elaborating a Structural Netlist Design",
+    "href": "Reading_and_Elaborating_a_Structural_Netlist_Design.html"
+  },
+  {
+    "depth": 1,
+    "text": "Reading a Partially Structural Design",
+    "href": "Reading_a_Partially_Structural_Design.html"
+  },
+  {
+    "depth": 1,
+    "text": "Keeping Track of Loaded HDL Files",
+    "href": "Keeping_Track_of_Loaded_HDL_Files.html"
+  },
+  {
+    "depth": 1,
+    "text": "Importing the Floorplan",
+    "href": "Importing_the_Floorplan.html"
+  },
+  {
+    "depth": 0,
+    "text": "Elaborating the Design",
+    "href": "Elaborating_the_Design.html"
+  },
+  {
+    "depth": 1,
+    "text": "Performing Elaboration",
+    "href": "Performing_Elaboration.html"
+  },
+  {
+    "depth": 1,
+    "text": "Specifying Top-Level Parameters or Generic Values",
+    "href": "Specifying_Top-Level_Parameters_or_Generic_Values.html"
+  },
+  {
+    "depth": 1,
+    "text": "Specifying HDL Library Search Paths",
+    "href": "Specifying_HDL_Library_Search_Paths.html"
+  },
+  {
+    "depth": 1,
+    "text": "Elaborating a Specified Module or Entity",
+    "href": "Elaborating_a_Specified_Module_or_Entity.html"
+  },
+  {
+    "depth": 1,
+    "text": "Naming Individual Bits of Array and Record Ports and Registers",
+    "href": "Naming_Individual_Bits_of_Array_and_Record_Ports_and_Registers.html"
+  },
+  {
+    "depth": 1,
+    "text": "Naming Individual Bits of Multi-Bit Wires",
+    "href": "Naming_Individual_Bits_of_Multi-Bit_Wires.html"
+  },
+  {
+    "depth": 1,
+    "text": "Naming Parameterized Modules",
+    "href": "Naming_Parameterized_Modules.html"
+  },
+  {
+    "depth": 1,
+    "text": "Keeping Track of the RTL Source Code",
+    "href": "Keeping_Track_of_the_RTL_Source_Code.html"
+  },
+  {
+    "depth": 1,
+    "text": "Grouping an Extra Level of Design Hierarchy",
+    "href": "Grouping_an_Extra_Level_of_Design_Hierarchy.html"
+  },
+  {
+    "depth": 0,
+    "text": "Applying Constraints",
+    "href": "Applying_Constraints.html"
+  },
+  {
+    "depth": 1,
+    "text": "Importing and Exporting SDC",
+    "href": "Importing_and_Exporting_SDC.html"
+  },
+  {
+    "depth": 1,
+    "text": "Applying Timing Constraints",
+    "href": "Applying_Timing_Constraints.html"
+  },
+  {
+    "depth": 1,
+    "text": "Importing Physical Information",
+    "href": "Importing_Physical_Information.html"
+  },
+  {
+    "depth": 1,
+    "text": "Applying Design Rule Constraints",
+    "href": "Applying_Design_Rule_Constraints.html"
+  },
+  {
+    "depth": 1,
+    "text": "Creating Ideal Objects",
+    "href": "Creating_Ideal_Objects.html"
+  },
+  {
+    "depth": 0,
+    "text": "Defining Optimization Settings",
+    "href": "Defining_Optimization_Settings.html"
+  },
+  {
+    "depth": 1,
+    "text": "Preserving Instances and Modules",
+    "href": "Preserving_Instances_and_Modules.html"
+  },
+  {
+    "depth": 1,
+    "text": "Grouping and Ungrouping Objects",
+    "href": "Grouping_and_Ungrouping_Objects.html"
+  },
+  {
+    "depth": 3,
+    "text": "Grouping",
+    "href": "Grouping_and_Ungrouping_Objects.html#GroupingandUngroupingObjects-Grouping"
+  },
+  {
+    "depth": 3,
+    "text": "Ungrouping",
+    "href": "Grouping_and_Ungrouping_Objects.html#GroupingandUngroupingObjects-Ungrouping"
+  },
+  {
+    "depth": 1,
+    "text": "Setting Boundary Optimization",
+    "href": "Setting_Boundary_Optimization.html"
+  },
+  {
+    "depth": 1,
+    "text": "Mapping to Complex Sequential Cells",
+    "href": "Mapping_to_Complex_Sequential_Cells.html"
+  },
+  {
+    "depth": 1,
+    "text": "Deleting Unused Sequential Instances",
+    "href": "Deleting_Unused_Sequential_Instances.html"
+  },
+  {
+    "depth": 1,
+    "text": "Controlling Merging of Combinational Hierarchical Instances",
+    "href": "Controlling_Merging_of_Combinational_Hierarchical_Instances.html"
+  },
+  {
+    "depth": 1,
+    "text": "Making DRC the Highest Priority",
+    "href": "Making_DRC_the_Highest_Priority.html"
+  },
+  {
+    "depth": 1,
+    "text": "Creating Hard Regions",
+    "href": "Creating_Hard_Regions.html"
+  },
+  {
+    "depth": 3,
+    "text": "Deleting Buffers and Inverters Driven by Hard Regions",
+    "href": "Creating_Hard_Regions.html#CreatingHardRegions-DeletingBuffersandInvertersDrivenbyHardRegions"
+  },
+  {
+    "depth": 3,
+    "text": "Preventing Boundary Optimization through Hard Regions",
+    "href": "Creating_Hard_Regions.html#CreatingHardRegions-PreventingBoundaryOptimizationthroughHardRegions"
+  },
+  {
+    "depth": 0,
+    "text": "Reducing Runtime Using Super-Threading",
+    "href": "Reducing_Runtime_Using_Super-Threading.html"
+  },
+  {
+    "depth": 1,
+    "text": "Licensing and CPU Usage",
+    "href": "Licensing_and_CPU_Usage.html"
+  },
+  {
+    "depth": 1,
+    "text": "Using Super-Threading on Local Host",
+    "href": "Using_Super-Threading_on_Local_Host.html"
+  },
+  {
+    "depth": 1,
+    "text": "Using Super-Threading on Remote Shell",
+    "href": "Using_Super-Threading_on_Remote_Shell.html"
+  },
+  {
+    "depth": 1,
+    "text": "Using Super-Threading on Platform Load Sharing Facility (LSF)",
+    "href": "Using_Super-Threading_on_Platform_Load_Sharing_Facility__LSF_.html"
+  },
+  {
+    "depth": 1,
+    "text": "Using Super-Threading on Sun Grid Engine (SGE)",
+    "href": "Using_Super-Threading_on_Sun_Grid_Engine__SGE_.html"
+  },
+  {
+    "depth": 0,
+    "text": "Performing Synthesis",
+    "href": "Performing_Synthesis.html"
+  },
+  {
+    "depth": 1,
+    "text": "RTL Optimization",
+    "href": "Performing_Synthesis.html#PerformingSynthesis-RTLOptimization"
+  },
+  {
+    "depth": 1,
+    "text": "Global Focus Mapping",
+    "href": "Performing_Synthesis.html#PerformingSynthesis-GlobalFocusMapping"
+  },
+  {
+    "depth": 1,
+    "text": "Global Incremental Optimization",
+    "href": "Performing_Synthesis.html#PerformingSynthesis-GlobalIncrementalOptimization"
+  },
+  {
+    "depth": 1,
+    "text": "Incremental Optimization (IOPT)",
+    "href": "Performing_Synthesis.html#PerformingSynthesis-IncrementalOptimization(IOPT)"
+  },
+  {
+    "depth": 1,
+    "text": "Synthesizing your Design",
+    "href": "Synthesizing_your_Design.html"
+  },
+  {
+    "depth": 3,
+    "text": "Synthesizing Submodules",
+    "href": "Synthesizing_your_Design.html#SynthesizingyourDesign-SynthesizingSubmodules"
+  },
+  {
+    "depth": 3,
+    "text": "Synthesizing Unresolved References",
+    "href": "Synthesizing_your_Design.html#SynthesizingyourDesign-SynthesizingUnresolvedReferences"
+  },
+  {
+    "depth": 3,
+    "text": "Re-synthesizing with a New Library (Technology Translation)",
+    "href": "Synthesizing_your_Design.html#SynthesizingyourDesign-Re-synthesizingwithaNewLibrary(TechnologyTranslation)"
+  },
+  {
+    "depth": 1,
+    "text": "Setting Effort Levels",
+    "href": "Setting_Effort_Levels.html"
+  },
+  {
+    "depth": 1,
+    "text": "Generic Gates in a Generic Netlist",
+    "href": "Generic_Gates_in_a_Generic_Netlist.html"
+  },
+  {
+    "depth": 3,
+    "text": "Generic Flop",
+    "href": "Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericFlop"
+  },
+  {
+    "depth": 3,
+    "text": "Generic Latch",
+    "href": "Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericLatch"
+  },
+  {
+    "depth": 3,
+    "text": "Generic Mux",
+    "href": "Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericMux"
+  },
+  {
+    "depth": 3,
+    "text": "Generic Dont-Care",
+    "href": "Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericDont-Care"
+  },
+  {
+    "depth": 3,
+    "text": "Writing the Generic Netlist",
+    "href": "Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-WritingtheGenericNetlist"
+  },
+  {
+    "depth": 0,
+    "text": "Clock Mapping Flow",
+    "href": "Clock_Mapping_Flow.html"
+  },
+  {
+    "depth": 1,
+    "text": "Clock Mapping Flow",
+    "href": "Clock_Mapping_Flow.html#ClockMappingFlow-ClockMappingFlow"
+  },
+  {
+    "depth": 1,
+    "text": "Flow Example",
+    "href": "Clock_Mapping_Flow.html#ClockMappingFlow-FlowExample"
+  },
+  {
+    "depth": 0,
+    "text": "Retiming the Design",
+    "href": "Retiming_the_Design.html"
+  },
+  {
+    "depth": 1,
+    "text": "Retiming for Timing",
+    "href": "Retiming_the_Design.html#RetimingtheDesign-RetimingforTiming"
+  },
+  {
+    "depth": 1,
+    "text": "Retiming for Area",
+    "href": "Retiming_the_Design.html#RetimingtheDesign-RetimingforArea"
+  },
+  {
+    "depth": 1,
+    "text": "Retiming Using the Automatic Top-Down Retiming Flow",
+    "href": "Retiming_Using_the_Automatic_Top-Down_Retiming_Flow.html"
+  },
+  {
+    "depth": 1,
+    "text": "Manual Retiming (Block-Level Retiming)",
+    "href": "Manual_Retiming__Block-Level_Retiming_.html"
+  },
+  {
+    "depth": 1,
+    "text": "Incorporating Design for Test (DFT) and Low Power Features",
+    "href": "Incorporating_Design_for_Test__DFT__and_Low_Power_Features.html"
+  },
+  {
+    "depth": 1,
+    "text": "Localizing Retiming Optimizations to Particular modules",
+    "href": "Localizing_Retiming_Optimizations_to_Particular_modules.html"
+  },
+  {
+    "depth": 1,
+    "text": "Controlling Retiming Optimization",
+    "href": "Controlling_Retiming_Optimization.html"
+  },
+  {
+    "depth": 1,
+    "text": "Retiming Registers with Asynchronous Set and Reset Signals",
+    "href": "Retiming_Registers_with_Asynchronous_Set_and_Reset_Signals.html"
+  },
+  {
+    "depth": 1,
+    "text": "Identifying Retimed Logic",
+    "href": "Identifying_Retimed_Logic.html"
+  },
+  {
+    "depth": 1,
+    "text": "Retiming Multiple Clock Designs",
+    "href": "Retiming_Multiple_Clock_Designs.html"
+  },
+  {
+    "depth": 0,
+    "text": "Performing Functional Verification",
+    "href": "Performing_Functional_Verification.html"
+  },
+  {
+    "depth": 1,
+    "text": "Writing Out dofiles for Formal Verification",
+    "href": "Performing_Functional_Verification.html#PerformingFunctionalVerification-WritingOutdofilesforFormalVerification"
+  },
+  {
+    "depth": 0,
+    "text": "Generating Reports",
+    "href": "Generating_Reports.html"
+  },
+  {
+    "depth": 1,
+    "text": "Generating Timing Reports",
+    "href": "Generating_Timing_Reports.html"
+  },
+  {
+    "depth": 1,
+    "text": "Generating Area Reports",
+    "href": "Generating_Area_Reports.html"
+  },
+  {
+    "depth": 1,
+    "text": "Summarizing Messages",
+    "href": "Summarizing_Messages.html"
+  },
+  {
+    "depth": 1,
+    "text": "Redirecting Reports",
+    "href": "Redirecting_Reports.html"
+  },
+  {
+    "depth": 1,
+    "text": "Customizing the report_* Commands",
+    "href": "Customizing_the_report_*_Commands.html"
+  },
+  {
+    "depth": 1,
+    "text": "Stylus Common UI Metric",
+    "href": "Stylus_Common_UI_Metric.html"
+  },
+  {
+    "depth": 0,
+    "text": "Using the Genus Database",
+    "href": "Using_the_Genus_Database.html"
+  },
+  {
+    "depth": 1,
+    "text": "Saving the Netlist and Setup",
+    "href": "Saving_the_Netlist_and_Setup.html"
+  },
+  {
+    "depth": 1,
+    "text": "Restoring the Netlist and Setup",
+    "href": "Restoring_the_Netlist_and_Setup.html"
+  },
+  {
+    "depth": 1,
+    "text": "Splitting the Database",
+    "href": "Splitting_the_Database.html"
+  },
+  {
+    "depth": 0,
+    "text": "Interfacing to Place and Route",
+    "href": "Interfacing_to_Place_and_Route.html"
+  },
+  {
+    "depth": 1,
+    "text": "Preparing the Netlist for Place-and-Route or Third-Party Tools",
+    "href": "Preparing_the_Netlist_for_Place-and-Route_or_Third-Party_Tools.html"
+  },
+  {
+    "depth": 3,
+    "text": "Changing Names",
+    "href": "Preparing_the_Netlist_for_Place-and-Route_or_Third-Party_Tools.html#PreparingtheNetlistforPlaceandRouteorThirdPartyTools-ChangingNames"
+  },
+  {
+    "depth": 3,
+    "text": "Naming Flops",
+    "href": "Preparing_the_Netlist_for_Place-and-Route_or_Third-Party_Tools.html#PreparingtheNetlistforPlaceandRouteorThirdPartyTools-NamingFlops"
+  },
+  {
+    "depth": 3,
+    "text": "Removing Assign Statements",
+    "href": "Preparing_the_Netlist_for_Place-and-Route_or_Third-Party_Tools.html#PreparingtheNetlistforPlaceandRouteorThirdPartyTools-RemovingAssignStatements"
+  },
+  {
+    "depth": 3,
+    "text": "Inserting Tie Cells",
+    "href": "Preparing_the_Netlist_for_Place-and-Route_or_Third-Party_Tools.html#PreparingtheNetlistforPlaceandRouteorThirdPartyTools-InsertingTieCells"
+  },
+  {
+    "depth": 3,
+    "text": "Handling Bit Blasted Port Styles",
+    "href": "Preparing_the_Netlist_for_Place-and-Route_or_Third-Party_Tools.html#PreparingtheNetlistforPlaceandRouteorThirdPartyTools-HandlingBitBlastedPortStyles"
+  },
+  {
+    "depth": 3,
+    "text": "Handling Bit-Blasted Constants",
+    "href": "Preparing_the_Netlist_for_Place-and-Route_or_Third-Party_Tools.html#PreparingtheNetlistforPlaceandRouteorThirdPartyTools-HandlingBit-BlastedConstants"
+  },
+  {
+    "depth": 1,
+    "text": "Generating Design and Session Information",
+    "href": "Generating_Design_and_Session_Information.html"
+  },
+  {
+    "depth": 3,
+    "text": "Saving and Restoring a Session in Genus",
+    "href": "Generating_Design_and_Session_Information.html#GeneratingDesignandSessionInformation-SavingandRestoringaSessioninGenus"
+  },
+  {
+    "depth": 1,
+    "text": "Writing Out the Design Netlist",
+    "href": "Writing_Out_the_Design_Netlist.html"
+  },
+  {
+    "depth": 1,
+    "text": "Writing SDC Constraints",
+    "href": "Writing_SDC_Constraints.html"
+  },
+  {
+    "depth": 1,
+    "text": "Writing an SDF File",
+    "href": "Writing_an_SDF_File.html"
+  },
+  {
+    "depth": 0,
+    "text": "Modifying the Netlist",
+    "href": "Modifying_the_Netlist.html"
+  },
+  {
+    "depth": 1,
+    "text": "Connecting Pins, Ports, and hports",
+    "href": "Connecting_Pins__Ports__and_hports.html"
+  },
+  {
+    "depth": 1,
+    "text": "Disconnecting Pins, Ports, and hports",
+    "href": "Disconnecting_Pins__Ports__and_hports.html"
+  },
+  {
+    "depth": 1,
+    "text": "Creating New Instances",
+    "href": "Creating_New_Instances.html"
+  },
+  {
+    "depth": 1,
+    "text": "Overriding Preserved Modules",
+    "href": "Overriding_Preserved_Modules.html"
+  },
+  {
+    "depth": 1,
+    "text": "Creating Unique Parameter Names",
+    "href": "Creating_Unique_Parameter_Names.html"
+  },
+  {
+    "depth": 1,
+    "text": "Naming Generated Components",
+    "href": "Naming_Generated_Components.html"
+  },
+  {
+    "depth": 1,
+    "text": "Changing the Instance Library Cell",
+    "href": "Changing_the_Instance_Library_Cell.html"
+  },
+  {
+    "depth": 0,
+    "text": "IP Protection",
+    "href": "IP_Protection.html"
+  },
+  {
+    "depth": 1,
+    "text": "Decryption and Encryption using xmprotect",
+    "href": "IP_Protection.html#IPProtection-DecryptionandEncryptionusingxmprotect"
+  },
+  {
+    "depth": 1,
+    "text": "Supported Encryption Flows",
+    "href": "Supported_Encryption_Flows.html"
+  },
+  {
+    "depth": 3,
+    "text": "Variation due to encryption pragma",
+    "href": "Supported_Encryption_Flows.html#SupportedEncryptionFlows-Variationduetoencryptionpragma"
+  },
+  {
+    "depth": 3,
+    "text": "Variation due to type of encryption key",
+    "href": "Supported_Encryption_Flows.html#SupportedEncryptionFlows-Variationduetotypeofencryptionkey"
+  },
+  {
+    "depth": 1,
+    "text": "Levels of Protection",
+    "href": "Levels_of_Protection.html"
+  },
+  {
+    "depth": 1,
+    "text": "Round-trip Protection Flow",
+    "href": "Round-trip_Protection_Flow.html"
+  },
+  {
+    "depth": 1,
+    "text": "Details and Examples of Protection Features",
+    "href": "Details_and_Examples_of_Protection_Features.html"
+  },
+  {
+    "depth": 3,
+    "text": "Encrypting Designs within Genus",
+    "href": "Details_and_Examples_of_Protection_Features.html#DetailsandExamplesofProtectionFeatures-EncryptingDesignswithinGenus"
+  },
+  {
+    "depth": 3,
+    "text": "Encrypting Designs outside Genus",
+    "href": "Details_and_Examples_of_Protection_Features.html#DetailsandExamplesofProtectionFeatures-EncryptingDesignsoutsideGenus"
+  },
+  {
+    "depth": 3,
+    "text": "Loading Encrypted Designs",
+    "href": "Details_and_Examples_of_Protection_Features.html#DetailsandExamplesofProtectionFeatures-LoadingEncryptedDesigns"
+  },
+  {
+    "depth": 3,
+    "text": "Writing Encrypted Designs",
+    "href": "Details_and_Examples_of_Protection_Features.html#DetailsandExamplesofProtectionFeatures-WritingEncryptedDesigns"
+  },
+  {
+    "depth": 3,
+    "text": "Attributes — \"protected\" and \"encrypted\"",
+    "href": "Details_and_Examples_of_Protection_Features.html#DetailsandExamplesofProtectionFeatures-Attributes—\"protected\"and\"encrypted\""
+  },
+  {
+    "depth": 0,
+    "text": "Safety Implementation and Verification with USF",
+    "href": "Safety_Implementation_and_Verification_with_USF.html"
+  },
+  {
+    "depth": 1,
+    "text": "Introduction to Functional Safety Analysis",
+    "href": "Introduction_to_Functional_Safety_Analysis.html"
+  },
+  {
+    "depth": 2,
+    "text": "Safety Versus Reliability",
+    "href": "Safety_Versus_Reliability.html"
+  },
+  {
+    "depth": 2,
+    "text": "Midas Safety Platform",
+    "href": "Midas_Safety_Platform.html"
+  },
+  {
+    "depth": 2,
+    "text": "Safety Mechanisms",
+    "href": "Safety_Mechanisms.html"
+  },
+  {
+    "depth": 2,
+    "text": "Unified Safety Format (USF) File",
+    "href": "Unified_Safety_Format__USF__File.html"
+  },
+  {
+    "depth": 1,
+    "text": "Implementing Safety Mechanisms with Genus",
+    "href": "Implementing_Safety_Mechanisms_with_Genus.html"
+  },
+  {
+    "depth": 2,
+    "text": "Cadence Safety Flow with USF",
+    "href": "Implementing_Safety_Mechanisms_with_Genus.html#ImplementingSafetyMechanismswithGenus-CadenceSafetyFlowwithUSF"
+  },
+  {
+    "depth": 2,
+    "text": " ",
+    "href": "Implementing_Safety_Mechanisms_with_Genus.html#ImplementingSafetyMechanismswithGenus-"
+  },
+  {
+    "depth": 2,
+    "text": "Implementing SER",
+    "href": "Implementing_SER.html"
+  },
+  {
+    "depth": 3,
+    "text": "USF Physical File for SER",
+    "href": "Implementing_SER.html#ImplementingSER-USFPhysicalFileforSER"
+  },
+  {
+    "depth": 3,
+    "text": "Checking the SER Implementation",
+    "href": "Implementing_SER.html#ImplementingSER-CheckingtheSERImplementation"
+  },
+  {
+    "depth": 2,
+    "text": "Implementing TMR",
+    "href": "Implementing_TMR.html"
+  },
+  {
+    "depth": 3,
+    "text": "TMR Insertion",
+    "href": "TMR_Insertion.html"
+  },
+  {
+    "depth": 3,
+    "text": "Placement Separation",
+    "href": "Placement_Separation.html"
+  },
+  {
+    "depth": 3,
+    "text": "Clock Isolation",
+    "href": "Clock_Isolation.html"
+  },
+  {
+    "depth": 3,
+    "text": "Verification",
+    "href": "Verification.html"
+  },
+  {
+    "depth": 3,
+    "text": "Reading the TMR Information File",
+    "href": "Reading_the_TMR_Information_File.html"
+  },
+  {
+    "depth": 3,
+    "text": "USF Physical File for TMR",
+    "href": "USF_Physical_File_for_TMR.html"
+  },
+  {
+    "depth": 3,
+    "text": "Checking the TMR Implementation",
+    "href": "Checking_the_TMR_Implementation.html"
+  },
+  {
+    "depth": 2,
+    "text": "Implementing DCLS",
+    "href": "Implementing_DCLS.html"
+  },
+  {
+    "depth": 3,
+    "text": "DCLS Placement Separation",
+    "href": "DCLS_Placement_Separation.html"
+  },
+  {
+    "depth": 3,
+    "text": "DCLS Routing Separation",
+    "href": "DCLS_Routing_Separation.html"
+  },
+  {
+    "depth": 3,
+    "text": "DCLS Isolation",
+    "href": "DCLS_Isolation.html"
+  },
+  {
+    "depth": 3,
+    "text": "USF Physical File for DCLS",
+    "href": "USF_Physical_File_for_DCLS.html"
+  },
+  {
+    "depth": 3,
+    "text": "Checking the DCLS Implementation",
+    "href": "Checking_the_DCLS_Implementation.html"
+  },
+  {
+    "depth": 2,
+    "text": "Implementing Parity",
+    "href": "Implementing_Parity.html"
+  },
+  {
+    "depth": 3,
+    "text": "Combining Error Signals from Multiple Parity Groups",
+    "href": "Implementing_Parity.html#ImplementingParity-CombiningErrorSignalsfromMultipleParityGroups"
+  },
+  {
+    "depth": 3,
+    "text": "Defining the Parity Group Size and Base Cells",
+    "href": "Implementing_Parity.html#ImplementingParity-DefiningtheParityGroupSizeandBaseCells"
+  },
+  {
+    "depth": 3,
+    "text": "Defining the Parity Endpoints",
+    "href": "Implementing_Parity.html#ImplementingParity-DefiningtheParityEndpoints"
+  },
+  {
+    "depth": 3,
+    "text": "USF Physical File for Parity",
+    "href": "Implementing_Parity.html#ImplementingParity-USFPhysicalFileforParity"
+  },
+  {
+    "depth": 3,
+    "text": "Checking the Parity Implementation",
+    "href": "Implementing_Parity.html#ImplementingParity-CheckingtheParityImplementation"
+  },
+  {
+    "depth": 0,
+    "text": "Synthesis Template",
+    "href": "Synthesis_Template.html"
+  }
+]
