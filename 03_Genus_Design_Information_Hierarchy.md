@@ -912,7 +912,7 @@ VHDL Process Begin and End Block
 
 **오버로딩된 서브프로그램 (Overloaded Subprograms)**
 
-![](attachments/537085234/537085246.gif)
+![](attachments/537085234/537085242.gif)
 
 #### 구성 요소 관련 개체 타입
 
@@ -940,7 +940,7 @@ VHDL Process Begin and End Block
 
 #### `hdl_configuration`
 
-![](attachments/537085234/537085242.gif)
+![](attachments/537085234/537085243.gif)
 
 Verilog 또는 VHDL configuration을 나타냅니다.
 
@@ -1028,7 +1028,7 @@ HDL 개체에 대한 정보를 찾는 방법은 **특정 개체 및 속성 값 �
 
 `obj_types` 디렉터리에는 아래 그림과 같이 다음 개체들이 포함됩니다.
 
-![](attachments/537085234/537085243.gif)
+![](attachments/537085248/537085252.gif)
 
 그림 2.8: obj_types 디렉터리 (obj_types Directory)
 
@@ -1576,7 +1576,7 @@ genus:root:.designs 34> get_db design:stormy .total_area
 
 자세한 설명은 **설계 정보 계층 설명하기**를 참조하십시오.
 
-![](attachments/537085248/537085252.gif)
+
 
 그림 2.9: SEQ_MULT 설계 (SEQ_MULT Design)
 
