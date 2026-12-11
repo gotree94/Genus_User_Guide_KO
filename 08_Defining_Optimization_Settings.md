@@ -1,8 +1,5 @@
 # 7.Defining Optimization Settings (최적화 설정 정의)
 
-> 원본: `Defining_Optimization_Settings.html` 및 하위 페이지  
-> 문서: Genus User Guide / Product Version 23.1
-
 이 장에서는 합성 전에 설계에 최적화 설정을 적용하는 방법을 설명합니다.
 
 ![](attachments/537085353/537085355.gif)
