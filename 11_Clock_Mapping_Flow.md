@@ -1,9 +1,10 @@
-# Clock Mapping Flow (클록 매핑 플로우)
-
-> 원본: `Clock_Mapping_Flow.html`  
-> 문서: Genus User Guide / Product Version 23.1
+# 10. Clock Mapping Flow (클록 매핑 플로우)
 
 Genus는 클록 트리 로직 매핑을 위한 새로운 방식을 제공합니다. 기존에는 `remap_to_dedicated_clock_library`를 사용해 post-map netlist에서만 클록 트리 로직을 일부 라이브러리 셀로 다시 매핑할 수 있었지만, 이는 플로우 후반에 수행되어 늦었습니다. 새 방식은 플로우 시작 시 클록 라이브러리 셀 집합을 지정해 두고, `syn_generic`/`syn_map` 단계에서 클록 로직이 그에 맞게 일찍 매핑되도록 합니다.
+
+<br><br>
+---
+[TOC](#10Clock-Mapping-Flow-클록-매핑-플로우)
 
 ## Clock Mapping Flow 개요
 
@@ -47,6 +48,10 @@ report_clock_tree_structure
 - `dont_touch`가 설정된 인스턴스화 라이브러리 셀(사용자 명시 또는 SDC 제약에 의한 암시)은 변경하지 않습니다.
 - `dont_touch`가 아닌 매핑된 셀은 unmap 후 지정된 clock cell로 다시 매핑될 수 있습니다.
 
+<br><br>
+---
+[TOC](#10Clock-Mapping-Flow-클록-매핑-플로우)
+
 ## Flow Example
 
 ```tcl
@@ -65,6 +70,10 @@ syn_generic
 syn_map
 report_clock_tree_structure
 ```
+
+<br><br>
+---
+[TOC](#10Clock-Mapping-Flow-클록-매핑-플로우)
 
 ## 실습 체크 포인트
 - `map_clock_tree true`와 `cts_*_cells`는 `syn_generic` 전에 설정
