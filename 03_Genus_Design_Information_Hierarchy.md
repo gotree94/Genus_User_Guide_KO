@@ -48,6 +48,10 @@ genus:root: 3> set_db [get_db modules *FSH] .dont_touch true
 genus:root: 3> set_db [get_db design:top_level_design .modules *FSH] .dont_touch true
 ```
 
+<br><br>
+---
+[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
+
 ## Specifying Hierarchy Names (계층 이름 지정)
 
 산술/논리/레지스터 파일 등 내부 생성 모듈에 대해 Genus가 암묵적으로 만드는 계층 이름의 접두사를 제어할 수 있습니다.
@@ -61,7 +65,9 @@ genus:root: 1> set_db gen_module_prefix name_prefix
 - root(`/`) 레벨에서만 유효합니다.
 - **HDL 파일 로드 전에** 설정해야 합니다.
 
+<br><br>
 ---
+[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
 
 ## 설계 정보 계층 설명
 
@@ -281,7 +287,9 @@ is_macro  bool  ...
 
 ![](attachments/537085234/537085244.gif)
 
+<br><br>
 ---
+[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
 
 ## 설계 정보 계층의 객체 조작
 
@@ -336,7 +344,9 @@ foreach sub_des $all_subdes {
 }
 ```
 
+<br><br>
 ---
+[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
 
 ## 설계 정보 계층에서 정보 찾기
 
@@ -446,7 +456,9 @@ get_db lib_pin:typical/ADDFX1/Q .function
 # ((A ^ ((B ^ CI))) + ((B * CI) + (A * (CI + B))))
 ```
 
+<br><br>
 ---
+[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
 
 ## 설계 정보 계층 저장
 
@@ -479,7 +491,9 @@ proc vdir_save {args} {
 }
 ```
 
+<br><br>
 ---
+[TOC](#Genus-Design-Information-Hierarchy-Genus-설계-정보-계층)
 
 ## 실습 체크 포인트 (교육용)
 - `vcd/vls/vpwd`로 Design Information Hierarchy 탐색
