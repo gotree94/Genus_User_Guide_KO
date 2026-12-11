@@ -3,23 +3,23 @@
 - 제품 버전: 23.1 (November 2024)
 
 ## 진행 현황
-- [x] [TOC](00_genus_userTOC.md) - `genus_userTOC.html` 기반 목차 정리 (번역본 링크 포함)
-- [x] About This Manual (`01_About_This_Manual.md`)
-- [x] Overview (`02_Overview.md`) - 설치/라이선스/시작/셸/도움말/팁 포함
-- [x] Genus Design Information Hierarchy (`03_Genus_Design_Information_Hierarchy.md`)
-- [x] Using the Libraries (`04_Using_the_Libraries.md`) - 검색경로/라이브러리 설정/Liberty/전압스케일링/트러블슈팅
-- [x] Loading Files (`05_Loading_Files.md`) - 패치/스크립트/HDL(Verilog,VHDL,혼합,netlist)/플로어플랜
-- [x] Elaborating the Design (`06_Elaborating_the_Design.md`) - elaborate/파라미터/명명규칙/RTL추적/그룹화
-- [x] Applying Constraints (`07_Applying_Constraints.md`) - SDC/타이밍/물리/DRC/ideal
-- [x] Defining Optimization Settings (`08_Defining_Optimization_Settings.md`) - dont_touch/group/ungroup/boundary/DRC/hard region
-- [x] Reducing Runtime Using Super-Threading (`09_Reducing_Runtime_Using_Super-Threading.md`) - CPU/라이선스/로컬·원격·LSF·SGE
-- [x] Performing Synthesis (`10_Performing_Synthesis.md`) - syn_generic/syn_map/IOPT/effort/generic gates
-- [x] Clock Mapping Flow (`11_Clock_Mapping_Flow.md`)
-- [x] Retiming the Design (`12_Retiming_the_Design.md`)
-- [x] Performing Functional Verification (`13_Performing_Functional_Verification.md`)
-- [x] Generating Reports (`14_Generating_Reports.md`)
-- [x] Using the Genus Database (`15_Using_the_Genus_Database.md`)
-- [ ] Interfacing to Place and Route
+- [x] [TOC](00_genus_userTOC.md) - 기반 목차 정리
+- [x] [About This Manual](01_About_This_Manual.md)
+- [x] [Overview](02_Overview.md) - 설치/라이선스/시작/셸/도움말/팁 포함
+- [x] [Genus Design Information Hierarchy](03_Genus_Design_Information_Hierarchy.md)
+- [x] [Using the Libraries](04_Using_the_Libraries.md) - 검색경로/라이브러리 설정/Liberty/전압스케일링/트러블슈팅
+- [x] [Loading Files](05_Loading_Files.md) - 패치/스크립트/HDL(Verilog,VHDL,혼합,netlist)/플로어플랜
+- [x] [Elaborating the Design](06_Elaborating_the_Design.md) - elaborate/파라미터/명명규칙/RTL추적/그룹화
+- [x] [Applying Constraints](07_Applying_Constraints.md) - SDC/타이밍/물리/DRC/ideal
+- [x] [Defining Optimization Settings](08_Defining_Optimization_Settings.md) - dont_touch/group/ungroup/boundary/DRC/hard region
+- [x] [Reducing Runtime Using Super-Threading](09_Reducing_Runtime_Using_Super-Threading.md) - CPU/라이선스/로컬·원격·LSF·SGE
+- [x] [Performing Synthesis](10_Performing_Synthesis.md) - syn_generic/syn_map/IOPT/effort/generic gates
+- [x] [Clock Mapping Flow](11_Clock_Mapping_Flow.md)
+- [x] [Retiming the Design](12_Retiming_the_Design.md)
+- [x] [Performing Functional Verification](13_Performing_Functional_Verification.md)
+- [x] [Generating Reports](14_Generating_Reports.md)
+- [x] [Using the Genus Database](15_Using_the_Genus_Database.md)
+- [ ] [Interfacing to Place and Route]
 - [ ] (이후 챕터 순차 진행)
 
 ## 폴더 구성
