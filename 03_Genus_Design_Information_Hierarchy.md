@@ -518,15 +518,15 @@ group_path
 define_cost_group
 ```
 
-**`external_delays`** — 설계의 입출력 포트와 클록 파형의 특정 엣지 사이의 지연(예: 입력 지연 및 출력 지연)을 나타냅니다.
-
-### hport와 hpin의 차이 (Difference between hport and hpin)
+### **`external_delays`** — 설계의 입출력 포트와 클록 파형의 특정 엣지 사이의 지연(예: 입력 지연 및 출력 지연)을 나타냅니다. hport와 hpin의 차이 (Difference between hport and hpin)
 
 설계 계층을 조작하려면 hport와 hpin의 차이를 이해하는 것이 중요합니다. hport는 모듈 내부에서 넷과의 연결을 정의하는 데 사용되는 반면, pin은 해당 모듈을 그 즉시 환경(immediate environment) 내에서 연결을 정의하는 데 사용됩니다. 최상위 설계의 맥락에서 계층적 핀(hierarchical pin)은 조합논리 또는 순차논리 인스턴스의 다른 모든 핀과 같습니다. 주어진 모듈의 관점에서, 그 hport는 데이터가 통과하고 수신되는 포트와 유사합니다.
 
 다음 예는 hport와 pin의 차이를 보여 줍니다. 다음 예는 Verilog 설계를 설명합니다.
 
 #### Verilog 설계
+
+![](attachments/537085234/537085237.gif)
 
 아래 그림은 이 예의 회로도 표현을 보여 줍니다.
 
