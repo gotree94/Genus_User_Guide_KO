@@ -1,4 +1,4 @@
-# Performing Synthesis (합성 수행)
+# 9.Performing Synthesis (합성 수행)
 
 > 원본: `Performing_Synthesis.html` 및 하위 페이지  
 > 문서: Genus User Guide / Product Version 23.1
@@ -18,7 +18,9 @@ Genus의 합성은 크게 4단계로 구성됩니다.
 - [Setting Effort Levels](#effort-level-설정)
 - [Generic Gates in a Generic Netlist](#generic-netlist의-generic-gate)
 
+<br><br>
 ---
+[TOC](#9Performing-Synthesis-합성-수행)
 
 ## RTL Optimization
 
@@ -26,15 +28,27 @@ RTL 최적화 단계에서 Genus는 datapath synthesis, resource sharing, specul
 
 Datapath 관련 자세한 내용은 *Genus Datapath Synthesis Guide*를 참조하십시오.
 
+<br><br>
+---
+[TOC](#9Performing-Synthesis-합성-수행)
+
 ## Global Focus Mapping
 
 RTL 기술 독립(technology-independent) 최적화 이후(`syn_map` 수행 중) global focus mapping을 수행합니다.
 
 이 단계에서는 restructuring과 mapping을 동시에 수행하며, splitting, pin swapping, buffering, pattern matching, isolation 등의 최적화가 포함됩니다.
 
+<br><br>
+---
+[TOC](#9Performing-Synthesis-합성-수행)
+
 ## Global Incremental Optimization
 
 Global focus mapping 이후에는 global incremental optimization을 수행합니다. 주로 면적 최적화와 (활성화된 경우) 전력 최적화를 목표로 하며, global sizing, buffer tree 최적화 등이 포함됩니다.
+
+<br><br>
+---
+[TOC](#9Performing-Synthesis-합성-수행)
 
 ## Incremental Optimization (IOPT)
 
@@ -52,6 +66,10 @@ Global focus mapping 이후에는 global incremental optimization을 수행합�
 IOPT에는 Critical Region Resynthesis(CRR)도 포함됩니다. CRR은 critical path의 작은 window를 반복 최적화하여 slack을 개선합니다. `syn_opt`의 `effort` 수준으로 제어하며 `high`에서 적극적으로 동작합니다.
 
 IOPT 중 `Ctrl-c`로 중단하면 현재 IOPT state 경고를 보고 프롬프트로 돌아옵니다. 이후 동일 조건으로 재실행 시 `stop_at_iopt_state`를 지정해 해당 상태부터 이어갈 수 있습니다.
+
+<br><br>
+---
+[TOC](#9Performing-Synthesis-합성-수행)
 
 ## 설계 합성 실행
 
@@ -109,6 +127,10 @@ syn_map
 
 `create_derived_design` 후 승격된 모듈은 자체 환경(상위에서 유도된 제약)을 가지며 `/designs`의 top-level로 보입니다.
 
+<br><br>
+---
+[TOC](#9Performing-Synthesis-합성-수행)
+
 ## Effort Level 설정
 
 다음 속성으로 단계별 effort를 설정할 수 있습니다.
@@ -122,6 +144,10 @@ syn_map
 - `low`: 매핑은 수행하지만 RTL 최적화/증분 정리/DRC 수정/중복 제거를 거의 수행하지 않음 (일반적으로 비권장)
 - `medium` (기본): 더 나은 timing-driven structuring, incremental synthesis, redundancy identification/removal 수행
 - `high`: 더 큰 로직 범위에 대해 timing-driven structuring 수행, 증분 정리와 중복 제거를 더 적극적으로 수행
+
+<br><br>
+---
+[TOC](#9Performing-Synthesis-합성-수행)
 
 ## Generic Netlist의 Generic Gate
 
@@ -184,7 +210,9 @@ endmodule
 - Verilog-1995 호환을 위해 `` `ifndef ``를 사용하지 않습니다.
 - `write_hdl -generic` 결과는 Verilog primitive와 Genus generic gate가 혼합될 수 있습니다.
 
+<br><br>
 ---
+[TOC](#9Performing-Synthesis-합성-수행)
 
 ## 실습 체크 포인트 (교육용)
 - `syn_generic`(RTL/generic) → `syn_map`(map+opt) 순서 이해
