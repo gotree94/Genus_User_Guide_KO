@@ -99,36 +99,42 @@ genus [-abort_on_error] [-batch] [-del_scale 10]
 - `-wait <integer>`: 라이선스 큐 대기 타임아웃(분). 기본 10분(600초)
 
 | 옵션 | 설명 |
-|---|---|
-| `-abort_on_error` | 스크립트 오류 발생 시 Genus 종료 |
-| `-batch` | `-files`로 지정한 스크립트 처리 후 종료 |
-| `-del_scale 10` | 5 kHz ~ 500 kHz 범위의 저주파 클록 설계 지원 활성화 |
-| `-disable_user_startup` | | 
-|  | 마스터 초기화 파일만 읽도록 지정 | 
-|  | 설치 디렉터리에 있는 마스터 genus.tcl 파일만 읽도록 지정 | 
-|  | 기본적으로 Genus는 홈 디렉터리와 현재 설계 디렉터리의 초기화 파일도 함께 읽어 들임 |
-| `-execute <command>` | -files 옵션으로 지정된 다른 파일들보다 먼저 실행할 명령 또는 Tool Control Language(Tcl) 코드를 따옴표로 묶인 문자열로 지정 |
-| `-files <file_list>` | 실행할 스크립트(명령 파일)의 이름을 지정합니다. 여러 파일을 지정하려면 목록을 따옴표로 묶습니다. |
-| `-legacy_gui` | 레거시 GUI로 도구를 시작합니다. 이 도구는 gui_show 명령을 사용할 때 이전(Old) Genus GUI를 호출합니다. |
+| --- | --- |
+| `-abort_on_error` | 스크립트 오류가 발견되면 Genus가 반드시 종료하도록 지정합니다. |
+| `-batch` | `-files` 옵션으로 지정된 스크립트를 처리한 후 종료합니다. |
+| `-del_scale 10` | 클록 주파수가 5 kHz ~ 500 Hz 범위인 설계를 지원하도록 활성화합니다. |
+| `-disable_user_startup` |  |
+|  | 마스터 초기화 파일만 읽도록 지정합니다. |
+|  | 설치 디렉터리에 있는 마스터 `genus.tcl` 파일만 읽도록 지정합니다. |
+|  | 기본적으로 Genus는 홈 디렉터리와 현재 설계 디렉터리의 초기화 파일도 함께 읽어 들입니다. |
+| `-execute` _command_ | `-files` 옵션으로 지정된 다른 파일들보다 먼저 실행할 명령 또는 Tool Control Language(Tcl) 코드를 따옴표로 묶인 문자열로 지정합니다. |
+| `-files` _file_list_ | 실행할 스크립트(명령 파일)의 이름을 지정합니다. 여러 파일을 지정하려면 목록을 따옴표로 묶습니다. |
+| `-legacy_gui` | 레거시 GUI로 도구를 시작합니다. 이 도구는 `gui_show` 명령을 사용할 때 이전(Old) Genus GUI를 호출합니다. |
 | `-legacy_ui` | 레거시 UI로 도구를 시작합니다. 즉, 이 도구는 대부분의 Legacy Genus 명령과 속성을 인식하게 됩니다. |
-| `-lic_stack <integer>` | Virtuoso Digital Implementation(VDI)에 사용할 라이선스 수를 지정합니다. | 
-| | VDI 라이선스를 사용하는 경우 라이선스를 두 개까지 스택할 수 있으며, 이 경우 용량 한도가 100 K 인스턴스로 확장됩니다. |
-| | 라이선스는 동일한 서버에 있어야 합니다. | 
-| `-lic_startup <string>` |  | 
-| | 시작 시 사용할 라이선스를 지정합니다. 지정한 라이선스를 사용할 수 없으면 시작이 계속되지 않고 명령이 실패합니다. 이 옵션을 여러 번 지정하면, 지정된 첫 번째 라이선스부터 사용할 수 있는 첫 번째 라이선스를 찾습니다. |
-| | 라이선스를 지정하지 않은 경우, Genus는 다음 순서대로 라이선스를 체크아웃합니다: |
-| | <br>Genus_Synthesis<br>Virtuoso_Digital_Implem<br>Virtuoso_Digital_Implem_XL<br> | 
-| | 시작 라이선스를 하나도 사용할 수 없는 경우, Genus는 timeout까지 지정된 시작 라이선스 목록을 순환하여 시도합니다. 예를 들어 genus -lic_startup Genus_Synthesis -lic_startup Virtuoso_Digital_Implem_XL -wait 2에서 Genus_Synthesis와 Virtuoso_Digital_Implem_XL을 모두 사용할 수 없으면, Genus는 2분(120초) timeout까지 Genus_Synthesis와 Virtuoso_Digital_Implem_XL 간에 체크아웃을 순환하여 시도합니다. | 
-| `-lic_startup_options <string>` | 시작 시 옵션 라이선스 체크아웃 | 
-| | **예:** `Genus_Low_power_Opt`, `Genus_Physical_Opt`, `Vdixl_Capacity_Opt`, `Joules_RTL_Power`<br>DFT 라이선스도 지정 가능(복수 지정 시 quoted string 사용) |
-| `-log <prefix>` | 로그/명령 파일 이름 또는 접두사 지정 | 
-| | **인자 2개**(`"a b"`) → 확장자 없이 파일명으로 사용<br>**인자 1개** → 접두사로 사용 (`test` → `test.log`, `test.cmd`)<br>**미지정 시 기본값:** `genus.log`, `genus.cmd`<br>기존 `.log`가 있으면 번호가 붙음 (`-overwrite`로 덮어쓰기 가능)<br>`/dev/null`로 파일 생성을 막을 수 있음 |
-| `-no_gui` | GUI 비활성화로 시작 | 
-| | 해당 세션에서는 `gui_show`로 GUI 실행 불가 |
-| `-overwrite` | 기본/지정 로그 파일 덮어쓰기 허용 |
-| `-version` | 실행 파일을 띄우지 않고 버전 번호만 반환 |
-| `-wait <integer>` | 라이선스 큐 대기 타임아웃(분) | |
-| | 기본 10분(600초) |
+| `-lic_stack` _integer_ | Virtuoso Digital Implementation(VDI)에 사용할 라이선스 수를 지정합니다. |
+|  | VDI 라이선스를 사용하는 경우 라이선스를 두 개까지 스택할 수 있으며, 이 경우 용량 한도가 100 K 인스턴스로 확장됩니다. |
+|  | 라이선스는 동일한 서버에 있어야 합니다. |
+| `-lic_startup` _string_ |  |
+|  | 시작 시 사용할 라이선스를 지정합니다. 지정한 라이선스를 사용할 수 없으면 시작이 계속되지 않고 명령이 실패합니다. 이 옵션을 여러 번 지정하면, 지정된 첫 번째 라이선스부터 사용할 수 있는 첫 번째 라이선스를 찾습니다. |
+|  | 라이선스를 지정하지 않은 경우, Genus는 다음 순서대로 라이선스를 체크아웃합니다:<br>`Genus_Synthesis`<br>`Virtuoso_Digital_Implem`<br>`Virtuoso_Digital_Implem_XL` |
+|  | 시작 라이선스를 하나도 사용할 수 없는 경우, Genus는 timeout까지 지정된 시작 라이선스 목록을 순환하여 시도합니다. 예를 들어 `genus -lic_startup Genus_Synthesis -lic_startup Virtuoso_Digital_Implem_XL -wait 2`에서 `Genus_Synthesis`와 `Virtuoso_Digital_Implem_XL`을 모두 사용할 수 없으면, Genus는 2분(120초) timeout까지 `Genus_Synthesis`와 `Virtuoso_Digital_Implem_XL` 간에 체크아웃을 순환하여 시도합니다. |
+| `-lic_startup_options` _string_ |  |
+|  | 시작 시 옵션 라이선스를 체크아웃합니다:<br>`Genus_Low_power_Opt`<br>`Genus_Physical_Opt`<br>`Vdixl_Capacity_Opt`<br>`Joules_RTL_Power` |
+|  | 예를 들어 `genus -lic_startup Virtuoso_Digital_Implem_XL -lic_startup_options Vdixl_Capacity_Opt`와 같이 사용할 수 있습니다. |
+|  | 이 옵션을 사용하여 DFT 라이선스를 체크아웃할 수도 있습니다. 여러 개의 DFT 라이선스를 체크아웃하려면 따옴표로 묶인 문자열을 사용하십시오.<br>`Encounter_Test_Architect` `Encounter_True_Time` `Enc_Test_Adv_MBIST_option` `ET_Hierarchical_Option` |
+| `-log` _prefix_ | `.log` 및 `.cmd` 파일의 전체 파일 이름 또는 접두사를 지정합니다. `.log` 파일에는 일반적인 로깅 출력이, `.cmd` 파일에는 실행된 TCL 명령이 기록됩니다. |
+|  | • 두 개의 인자를 지정하는 경우(예: `-log "a b"`), Genus는 이 이름들을 확장자를 붙이지 않은 파일 이름으로 사용합니다. `-log "mylog mycmd"`를 지정하면 Genus는 `mylog`와 `mycmd` 파일을 생성합니다.<br>• 한 개의 인자만 지정하는 경우, Genus는 이를 로그 파일과 명령 파일의 접두사로 사용합니다. `-log test`를 지정하면 Genus는 `test.log`와 `test.cmd` 파일을 생성합니다.<br>&nbsp;&nbsp;&nbsp;&nbsp;참고: 접두사에 마침표가 포함되어 있으면, 마지막 확장자가 `.cmd` 용도에서 제거됩니다. 예를 들어 `-log out.log`를 지정하면 `out.log`와 `out.cmd`가 생성되고, `-log out.a.log`를 지정하면 `out.a.log`와 `out.a.cmd`가 생성됩니다.<br>• `-log` 옵션을 지정하지 않은 경우, Genus는 기본적으로 `genus.log`와 `genus.cmd` 파일을 생성합니다. |
+|  | UNIX 디렉터리에 (지정한 이름의) 로그 파일이 이미 존재하는 경우, 새로운 로그 파일 이름에는 "`1`"이 붙거나 기존 "`1`"이 증가된 번호가 붙게 됩니다. |
+|  | `-overwrite` 옵션을 지정하면 이 동작을 비활성화할 수 있으며, 기존 `.log` 파일의 덮어쓰기를 허용합니다. |
+|  | `.log` 파일의 존재 여부만 확인하며, `.cmd` 파일의 존재 여부는 확인하지 않습니다. |
+|  | `/dev/null`을 사용하여 파일 생성을 막을 수 있습니다. 예를 들어 `-log "my.log /dev/null"`는 `my.log`만 생성합니다. |
+|  | _기본값_: `genus` |
+| `-no_gui` | Graphical User Interface(GUI)를 비활성화한 상태로 Genus를 시작합니다. |
+|  | GUI 명령은 GUI 버전의 Genus에서만 사용할 수 있습니다. GUI 명령에 대한 자세한 내용은 _Genus Command Reference_ 의 GUI Text 항목을 참조하십시오. |
+|  | 이 옵션으로 도구를 시작하면, 이 세션中에는 `gui_show` 명령을 지정하더라도 GUI를 실행할 수 없습니다. |
+| `-overwrite` | 기본 로그 파일과 지정한 로그 파일의 덮어쓰기를 허용합니다. |
+| `-version` | 실행 파일을 띄우지 않고 버전 번호만 반환합니다. |
+| `-wait` _integer_ | 큐 대기 timeout(분 단위)을 지정합니다.<br>기본값: 10분 또는 600초 |
 
 
 ### Customizing the Log File and Command File Names
