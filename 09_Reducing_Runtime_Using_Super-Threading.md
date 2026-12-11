@@ -1,8 +1,5 @@
 # 8.Reducing Runtime Using Super-Threading (슈퍼스레딩으로 런타임 단축)
 
-> 원본: `Reducing_Runtime_Using_Super-Threading.html` 및 하위 페이지  
-> 문서: Genus User Guide / Product Version 23.1
-
 Genus는 대규모 병렬 아키텍처를 제공하며, 동일 머신 또는 네트워크상의 여러 머신에서 병렬 합성(multi-threading, super-threading, distributed processing)을 수행할 수 있습니다.
 
 여러 머신(M)에 작업을 분산하고, 머신당 여러 CPU(N)를 사용할 수 있습니다.
