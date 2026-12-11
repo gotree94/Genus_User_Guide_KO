@@ -1,4 +1,4 @@
-# Using the Genus Database (Genus 데이터베이스 사용)
+# 14.Using the Genus Database (Genus 데이터베이스 사용)
 
 > 원본: `Using_the_Genus_Database.html` 및 하위 페이지  
 > 문서: Genus User Guide / Product Version 23.1
@@ -12,6 +12,12 @@ Genus는 설계 보관(archive)과 복원을 위한 네이티브 바이너리 �
 이 방식은 netlist/`write_script`/`write_sdc`를 따로 저장하는 것보다 더 효율적이고 빠르게 저장/복원할 수 있습니다.
 
 > 주의: 플로우의 사용자 정의 변수(user-defined variables)는 데이터베이스에 저장되지 않습니다.
+
+
+
+<br><br>
+---
+[TOC](#14Using-the-Genus-Database-Genus-데이터베이스-사용)
 
 ## Setup에 포함되는 내용
 - 기본값이 아닌 root attribute 설정
@@ -32,12 +38,20 @@ Setup은 DB에 함께 저장하거나 별도 스크립트로 저장할 수 있�
 
 별도 스크립트 저장은 setup을 검토/수정해야 할 때 유용합니다.
 
+
+<br><br>
+---
+[TOC](#14Using-the-Genus-Database-Genus-데이터베이스-사용)
+
 ## 하위 문서
 - [Saving the Netlist and Setup](#넷리스트setup-저장)
 - [Restoring the Netlist and Setup](#넷리스트setup-복원)
 - [Splitting the Database](#데이터베이스-분리)
 
+
+<br><br>
 ---
+[TOC](#14Using-the-Genus-Database-Genus-데이터베이스-사용)
 
 ## 넷리스트/Setup 저장
 
@@ -52,6 +66,11 @@ write_db -to_file db_file \
 - setup을 별도 스크립트로 저장하려면 `-script` 사용
 - setup 저장을 원치 않으면 `-no_root_attributes` 사용
 
+
+<br><br>
+---
+[TOC](#14Using-the-Genus-Database-Genus-데이터베이스-사용)
+
 ## 넷리스트/Setup 복원
 
 ### DB에 netlist + setup이 함께 있는 경우
@@ -65,6 +84,11 @@ source script_file
 read_db db_file [-quiet] [-verbose]
 ```
 
+
+<br><br>
+---
+[TOC](#14Using-the-Genus-Database-Genus-데이터베이스-사용)
+
 ## 데이터베이스 분리
 
 DB에서 setup 정보를 분리해 setup 스크립트로 저장하려면 `split_db`를 사용합니다.
@@ -74,6 +98,11 @@ split_db [input_db_file] [-from_tcl file] -script file [-to_file file]
 ```
 
 setup을 리뷰/수정해야 할 때 유용합니다.
+
+
+<br><br>
+---
+[TOC](#14Using-the-Genus-Database-Genus-데이터베이스-사용)
 
 ## 실습 체크 포인트
 - 합성 중간 milestone마다 `write_db`로 스냅샷 저장
