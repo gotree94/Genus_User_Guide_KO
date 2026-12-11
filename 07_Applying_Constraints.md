@@ -1,8 +1,5 @@
 # 6.Applying Constraints (제약 조건 적용)
 
-> 원본: `Applying_Constraints.html` 및 하위 페이지  
-> 문서: Genus User Guide / Product Version 23.1
-
 이 장에서는 Genus에서 기본 제약 조건(타이밍/DRC/물리 정보/이상적 객체 등)을 적용하는 방법을 설명합니다.
 
 ![](attachments/537085345/537085347.gif)
@@ -32,6 +29,10 @@ read_sdc filename
 ```tcl
 write_sdc > filename
 ```
+
+<br><br>
+---
+[TOC](#6Applying-Constraints-제약-조건-적용)
 
 ## 타이밍 제약 적용
 
@@ -63,6 +64,10 @@ delete_obj [get_db clocks clock_name]
 ```
 
 클록 객체를 제거하면 해당 클록을 참조하는 external delay가 제거되고, 해당 클록 없이는 만족할 수 없는 timing exception도 제거됩니다.
+
+<br><br>
+---
+[TOC](#6Applying-Constraints-제약-조건-적용)
 
 ## 물리 정보 가져오기
 
@@ -102,6 +107,10 @@ set_db [design|port] .max_capacitance value
 set_db top .force_wireload 1x1
 ```
 
+<br><br>
+---
+[TOC](#6Applying-Constraints-제약-조건-적용)
+
 ## 이상적(Ideal) 객체 생성
 
 Ideal object는 DRC 제약이 없는 객체를 의미합니다. 예를 들어 ideal network에는 max transition/fanout/capacitance 제약이 적용되지 않습니다.
@@ -127,7 +136,9 @@ get_db net:moniquea/ck .is_ideal
 - no propagate 옵션이 설정되지 않은 경우, always driver pin에 `ideal_driver=true` 설정
 - `state_retention` control signals
 
+<br><br>
 ---
+[TOC](#6Applying-Constraints-제약-조건-적용)
 
 ## 실습 체크 포인트 (교육용)
 - SDC는 `read_sdc`/`write_sdc`로 관리
