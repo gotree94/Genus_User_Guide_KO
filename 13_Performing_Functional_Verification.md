@@ -1,9 +1,8 @@
 # 12. Performing Functional Verification (기능 검증 수행)
 
-> 원본: `Performing_Functional_Verification.html`  
-> 문서: Genus User Guide / Product Version 23.1
 
-합성은 복잡한 최적화/변환을 포함하므로, 합성 후 기능 검증을 수행하는 것이 강력히 권장됩니다. 기능 검증은 합성된 netlist가 원래 RTL 설계와 기능적으로 동등한지 확인하는 데 도움이 됩니다.
+합성은 복잡한 최적화/변환을 포함하므로, 합성 후 기능 검증을 수행하는 것이 강력히 권장됩니다. <Br>
+기능 검증은 합성된 netlist가 원래 RTL 설계와 기능적으로 동등한지 확인하는 데 도움이 됩니다.
 
 Genus에서는 Conformal Logical Equivalence Checker(Conformal)와의 인터페이스를 통해 등가성 검사(equivalence checking)를 수행할 수 있습니다.
 
