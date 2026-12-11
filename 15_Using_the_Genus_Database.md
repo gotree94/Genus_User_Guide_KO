@@ -1,9 +1,7 @@
 # 14.Using the Genus Database (Genus 데이터베이스 사용)
 
-> 원본: `Using_the_Genus_Database.html` 및 하위 페이지  
-> 문서: Genus User Guide / Product Version 23.1
-
-Genus는 설계 보관(archive)과 복원을 위한 네이티브 바이너리 데이터베이스를 지원합니다. 합성 플로우 중 elaboration 이후 어느 시점에서든 메모리상의 설계 스냅샷을 저장할 수 있습니다.
+Genus는 설계 보관(archive)과 복원을 위한 네이티브 바이너리 데이터베이스를 지원합니다. <Br>
+합성 플로우 중 elaboration 이후 어느 시점에서든 메모리상의 설계 스냅샷을 저장할 수 있습니다.
 
 데이터베이스에는 다음 정보가 저장됩니다.
 - 설계 정보(넷리스트, 타이밍, 저전력, DFT 제약, 물리 정보)
