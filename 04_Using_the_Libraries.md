@@ -1,4 +1,4 @@
-# 4.Using the Libraries (라이브러리 사용)
+# 3.Using the Libraries (라이브러리 사용)
 
 이 장에서는 라이브러리/스크립트/HDL 파일 검색 경로 설정 방법과 타깃 기술 라이브러리 사용 방법을 설명합니다.
 
@@ -20,7 +20,7 @@
 
 <br><br>
 ---
-[TOC](#4using-the-Libraries-라이브러리-사용)
+[TOC](#3using-the-Libraries-라이브러리-사용)
 
 ## 명시적 검색 경로 지정
 
@@ -58,7 +58,7 @@ vls -long -attribute /
 
 <br><br>
 ---
-[TOC](#4using-the-Libraries-라이브러리-사용)
+[TOC](#3using-the-Libraries-라이브러리-사용)
 
 ## 암시적 검색 경로 지정
 
@@ -78,9 +78,10 @@ set_false_path -from clk1 -to clk2
 ```text
 . / /libraries/* /designs/* /designs/*/timing/clock_domains/*
 ```
+
 <br><br>
 ---
-[TOC](#4using-the-Libraries-라이브러리-사용)
+[TOC](#3using-the-Libraries-라이브러리-사용)
 
 ## 라이브러리 셀 처리에 영향을 주는 설정
 
@@ -94,7 +95,7 @@ set_false_path -from clk1 -to clk2
 
 <br><br>
 ---
-[TOC](#4using-the-Libraries-라이브러리-사용)
+[TOC](#3using-the-Libraries-라이브러리-사용)
 
 ## 타깃 기술 라이브러리 설정
 
@@ -154,7 +155,7 @@ set_db library { lib_name.lib lib_name2.lib }
 
 <br><br>
 ---
-[TOC](#4using-the-Libraries-라이브러리-사용)
+[TOC](#3using-the-Libraries-라이브러리-사용)
 
 ## 특정 라이브러리 셀 사용 금지
 
@@ -179,7 +180,7 @@ set_db hdl_component:CW/CW_ashiftr .avoid true
 
 <br><br>
 ---
-[TOC](#4using-the-Libraries-라이브러리-사용)
+[TOC](#3using-the-Libraries-라이브러리-사용)
 
 ## 특정 라이브러리 셀 강제 사용
 
@@ -195,7 +196,7 @@ set_db libcell_name .avoid false
 
 <br><br>
 ---
-[TOC](#4using-the-Libraries-라이브러리-사용)
+[TOC](#3using-the-Libraries-라이브러리-사용)
 
 ## Liberty 형식 기술 라이브러리 작업
 
@@ -310,7 +311,7 @@ k_volt_hold_fall ( -0.68 );
 
 <br><br>
 ---
-[TOC](#4using-the-Libraries-라이브러리-사용)
+[TOC](#3using-the-Libraries-라이브러리-사용)
 
 ## MMMC 플로우에서 라이브러리 스케일링
 
@@ -372,7 +373,7 @@ library (slow) {
 
 <br><br>
 ---
-[TOC](#4using-the-Libraries-라이브러리-사용)
+[TOC](#3using-the-Libraries-라이브러리-사용)
 
 ## 문제 해결
 
@@ -482,7 +483,7 @@ Warning : Could not find a master latch for the slave latch. [LBR-153]
 
 <br><br>
 ---
-[TOC](#4using-the-Libraries-라이브러리-사용)
+[TOC](#3using-the-Libraries-라이브러리-사용)
 
 ## 실습 체크 포인트 (교육용)
 - `init_lib_search_path` / `library`를 root(`/`) 기준으로 올바르게 설정했는지 확인
