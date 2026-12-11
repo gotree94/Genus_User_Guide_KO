@@ -1,4 +1,4 @@
-# Retiming the Design (리타이밍)
+# 11.Retiming the Design (리타이밍)
 
 > 원본: `Retiming_the_Design.html` 및 하위 페이지  
 > 문서: Genus User Guide / Product Version 23.1
@@ -15,7 +15,9 @@ Retiming은 조합 로직 경계를 가로질러 레지스터를 이동해 타�
 - [Identifying Retimed Logic](#리타이밍된-로직-식별)
 - [Retiming Multiple Clock Designs](#다중-클록-설계-리타이밍)
 
+<br><br>
 ---
+[TOC](#11Retiming-the-Design-리타이밍)
 
 ## Retiming 목적
 
@@ -52,6 +54,12 @@ syn_opt
 - DFT/저전력 요구사항이 있으면 관련 제약을 먼저 반영
 - 리타이밍 전후 `report_timing`, `report_qor` 비교
 
+
+
+<br><br>
+---
+[TOC](#11Retiming-the-Design-리타이밍)
+
 ## 수동 (블록 레벨) 리타이밍
 
 특정 모듈/서브디자인에만 리타이밍을 적용할 때 사용합니다.
@@ -68,6 +76,12 @@ syn_opt
 - 전체 설계 자동 리타이밍이 위험하거나 과도할 때
 - 검증/DFT 민감 블록을 제외하고 일부만 개선할 때
 
+
+
+<br><br>
+---
+[TOC](#11Retiming-the-Design-리타이밍)
+
 ## DFT/Low Power 기능 반영
 
 리타이밍은 레지스터 이동/복제/병합을 수반하므로 DFT/저전력 구조에 영향을 줄 수 있습니다.
@@ -77,6 +91,11 @@ syn_opt
 - clock gating enable/reset 구조 보존 여부
 - isolation/level shifter/retention 경계 근처 레지스터 이동 제한
 - 필요한 경우 해당 영역 `dont_touch` 또는 retiming 제외 설정
+
+
+<br><br>
+---
+[TOC](#11Retiming-the-Design-리타이밍)
 
 ## 특정 모듈로 리타이밍 범위 제한
 
@@ -106,6 +125,11 @@ set_db module:<other> .retime false
 - `report_timing -max_paths ...`로 전후 비교
 - `report_qor` 및 면적/플롭 수 변화 확인
 - 형식검증(LEC) 계획 포함
+
+
+<br><br>
+---
+[TOC](#11Retiming-the-Design-리타이밍)
 
 ## 비동기 Set/Reset 레지스터 리타이밍
 
@@ -142,7 +166,10 @@ set_db module:<other> .retime false
 - 비동기 클록 관계(`set_clock_groups`, false path 등) 정확히 반영
 - 생성 클록/분주 클록 관계를 포함한 SDC 정합성 확인
 
+
+<br><br>
 ---
+[TOC](#11Retiming-the-Design-리타이밍)
 
 ## 실습 체크 포인트 (교육용)
 - 리타이밍 전 SDC/DFT/저전력 제약 완성도 확인
