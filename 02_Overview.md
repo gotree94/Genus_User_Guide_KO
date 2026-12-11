@@ -309,7 +309,7 @@ genus:root: 11> set_db fail_on_error_mesg true
 Warning : Could not find scan-equivalent cell [DFT-510]
 ```
 
-## # 팁 및 단축키 (Tips and Shortcuts)
+## 팁 및 단축키 (Tips and Shortcuts)
 
 **Genus User Guide**
 Product Version 23.1, November 2024
@@ -318,7 +318,7 @@ Product Version 23.1, November 2024
 
 다음은 유용한 팁과 단축키 몇 가지입니다.
 
-## Genus에서 UNIX 환경 변수에 접근하기
+### Genus에서 UNIX 환경 변수에 접근하기
 
 Genus 세션 상태에서 다음 변수를 사용하여 UNIX 환경 변수에 접근할 수 있습니다.
 
@@ -340,7 +340,7 @@ $env()
     genus:root: 1> set_db init_lib_search_path $::env(LIB_PATH)
     ```
 
-## Genus에서 Tcl 다루기
+### Genus에서 Tcl 다루기
 
 ### Tcl에서 문자열 비교와 패턴 일치하기
 
@@ -468,7 +468,7 @@ This will be all on one line.
     my_design        my_floorplan
     ```
 
-## 와일드카드 사용
+### 와일드카드 사용
 
 Genus는 `*`와 `?` 와일드카드 문자를 지원합니다.
 
@@ -524,7 +524,7 @@ Genus는 `*`와 `?` 와일드카드 문자를 지원합니다.
 
 `*`와 `?` 와일드카드 문자는 함께 사용할 수도 있습니다.
 
-## 명령줄 편집기 사용
+### 명령줄 편집기 사용
 
 Genus는 여러 줄 편집 인터페이스를 제공합니다. 실행하기 전에 커서를 아무 위치로 이동하여 여러 줄 명령의 임의 문자를 편집할 수 있습니다.
 
