@@ -9,6 +9,9 @@ Genus는 프로세서, 그래픽, 네트워킹 애플리케이션용 설계를 �
 - [Licensing](#licensing-라이선싱)
 - [Getting Started with Genus](#getting-started-with-genus-genus-시작하기)
 - [Working in the Genus Shell](#working-in-the-genus-shell-genus-셸에서-작업하기)
+- [Getting Help](#help-받기-getting-help)
+- [Tips and Shortcuts](#팁-및-단축키-tips-and-shortcuts)
+
 - [Getting Help](#getting-help-도움말-보기)
 - [Tips and Shortcuts](#tips-and-shortcuts-팁과-바로가기)
 
@@ -243,7 +246,7 @@ genus:root: 11> set_output_delay 1.0 -clock foo [get_ports boo*]
 genus:root: 12>help set_clock_latency
 ```
 
-## # Help 받기 (Getting Help)
+## Help 받기 (Getting Help)
 
 Genus 명령, 속성, 메시지를 설명하는 온라인 Help를 사용할 수 있습니다. man 페이지를 통해서도 정보에 접근할 수 있습니다(자세한 내용은 **Man Pages** 항목 참조).
 
@@ -421,7 +424,7 @@ Num  Sev    Id                      Message Text
                  be used to determine the type of an object.
 ```
 
-## 팁 및 단축키 (Tips and Shortcuts)
+# 팁 및 단축키 (Tips and Shortcuts)
 
 **Genus User Guide**
 Product Version 23.1, November 2024
