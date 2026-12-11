@@ -1,8 +1,5 @@
 # 4.Using the Libraries (라이브러리 사용)
 
-> 원본: `Using_the_Libraries.html` 및 하위 페이지  
-> 문서: Genus User Guide / Product Version 23.1
-
 이 장에서는 라이브러리/스크립트/HDL 파일 검색 경로 설정 방법과 타깃 기술 라이브러리 사용 방법을 설명합니다.
 
 ![](attachments/537085254/537085256.gif)
@@ -24,7 +21,6 @@
 <br><br>
 ---
 [TOC](#4using-the-Libraries-라이브러리-사용)
-
 
 ## 명시적 검색 경로 지정
 
@@ -60,6 +56,10 @@ vls -long -attribute /
 
 (`/`는 root-level Genus 객체)
 
+<br><br>
+---
+[TOC](#4using-the-Libraries-라이브러리-사용)
+
 ## 암시적 검색 경로 지정
 
 `path` 속성으로 암시적 검색(implicit search) 경로를 지정합니다. 암시적 검색은 Design Information Hierarchy를 검색해야 하는 특정 명령에서 자동으로 수행됩니다.
@@ -78,6 +78,9 @@ set_false_path -from clk1 -to clk2
 ```text
 . / /libraries/* /designs/* /designs/*/timing/clock_domains/*
 ```
+<br><br>
+---
+[TOC](#4using-the-Libraries-라이브러리-사용)
 
 ## 라이브러리 셀 처리에 영향을 주는 설정
 
@@ -88,6 +91,10 @@ set_false_path -from clk1 -to clk2
 - `lbr_respect_async_controls_priority`
 - `lbr_seq_in_out_phase_opto`
 - `map_to_master_slave_lssd`
+
+<br><br>
+---
+[TOC](#4using-the-Libraries-라이브러리-사용)
 
 ## 타깃 기술 라이브러리 설정
 
@@ -145,6 +152,10 @@ set_db library $library
 set_db library { lib_name.lib lib_name2.lib }
 ```
 
+<br><br>
+---
+[TOC](#4using-the-Libraries-라이브러리-사용)
+
 ## 특정 라이브러리 셀 사용 금지
 
 합성 중 특정 라이브러리 셀 사용을 막으려면 `avoid` 속성을 사용합니다.
@@ -166,6 +177,10 @@ set_db { lib_cell:nlc18/*nsdel } .avoid true
 set_db hdl_component:CW/CW_ashiftr .avoid true
 ```
 
+<br><br>
+---
+[TOC](#4using-the-Libraries-라이브러리-사용)
+
 ## 특정 라이브러리 셀 강제 사용
 
 벤더가 "don't use" / "don't touch"로 표시한 셀이라도 강제로 사용하게 할 수 있습니다.
@@ -177,6 +192,10 @@ set_db libcell_name .dont_touch false
 # 2) avoid 해제
 set_db libcell_name .avoid false
 ```
+
+<br><br>
+---
+[TOC](#4using-the-Libraries-라이브러리-사용)
 
 ## Liberty 형식 기술 라이브러리 작업
 
@@ -289,6 +308,10 @@ k_volt_setup_rise ( 0.62 );
 k_volt_hold_fall ( -0.68 );
 ```
 
+<br><br>
+---
+[TOC](#4using-the-Libraries-라이브러리-사용)
+
 ## MMMC 플로우에서 라이브러리 스케일링
 
 MMMC에서 서로 다른 전압의 라이브러리를 사용해야 할 때, PVT 세트별로 별도 .lib를 만들지 않고 스케일링할 수 있습니다.
@@ -346,6 +369,10 @@ library (slow) {
   k_volt_fall_transition : 0.8;
 }
 ```
+
+<br><br>
+---
+[TOC](#4using-the-Libraries-라이브러리-사용)
 
 ## 문제 해결
 
@@ -453,7 +480,9 @@ Warning : Could not find a master latch for the slave latch. [LBR-153]
 ```
 **해결:** master/slave pair의 `next_state`/`clocked_on` 등 속성을 점검.
 
+<br><br>
 ---
+[TOC](#4using-the-Libraries-라이브러리-사용)
 
 ## 실습 체크 포인트 (교육용)
 - `init_lib_search_path` / `library`를 root(`/`) 기준으로 올바르게 설정했는지 확인
