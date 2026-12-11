@@ -309,80 +309,306 @@ genus:root: 11> set_db fail_on_error_mesg true
 Warning : Could not find scan-equivalent cell [DFT-510]
 ```
 
-## Tips and Shortcuts (팁과 바로가기)
+## # 팁 및 단축키 (Tips and Shortcuts)
 
-### Accessing UNIX Environment Variables from Genus
+**Genus User Guide**
+Product Version 23.1, November 2024
 
-Genus 세션에서 UNIX 환경 변수는 `$::env()`로 접근합니다.
+---
 
-```bash
-unix> setenv LIB_PATH ./library
+다음은 유용한 팁과 단축키 몇 가지입니다.
+
+## Genus에서 UNIX 환경 변수에 접근하기
+
+Genus 세션 상태에서 다음 변수를 사용하여 UNIX 환경 변수에 접근할 수 있습니다.
+
+```
+$env()
 ```
 
-```tcl
-genus:root: 1> set_db init_lib_search_path $::env(LIB_PATH)
+현재 디렉터리 아래의 `library` 디렉터리를 가리키는 UNIX 변수가 있다고 가정하면, 다음 단계에 따라 사용합니다.
+
+1. UNIX에서 `library` 디렉터리의 경로를 변수에 저장합니다. 여기서는 `LIB_PATH`를 사용합니다.
+
+    ```
+    unix> setenv LIB_PATH ./library
+    ```
+
+2. Genus에서 `$env` 변수를 `init_lib_search_path` 속성과 함께 사용합니다.
+
+    ```
+    genus:root: 1> set_db init_lib_search_path $::env(LIB_PATH)
+    ```
+
+## Genus에서 Tcl 다루기
+
+### Tcl에서 문자열 비교와 패턴 일치하기
+
+문자열을 비교하거나 문자열 패턴과 일치시키기 위한 별도의 Tcl 명령이 있습니다.
+
+`string compare` 명령은 첫 번째 문자열 인자의 각 문자를 두 번째 인자의 각 문자와 비교합니다. 다음 예에서는 첫 번째와 두 번째 인자의 차이를 나타내기 위해 `-1`을 반환합니다.
+
 ```
-
-### Working with Tcl in Genus
-
-#### 문자열 비교/매칭
-- `string compare`: 문자 단위 비교(패턴 아님)
-- `string match`: 첫 번째 인자를 패턴(와일드카드 포함 가능)으로 해석
-
-```tcl
 string compare howisyourevening howisyournight
+```
+
+`string match` Tcl 명령은 첫 번째 인자를 패턴(와일드카드를 포함할 수 있음)으로 취급하고, 두 번째 인자를 문자열로 취급합니다. 즉, `string match`는 지정된 _문자열(string)_이 지정된 _패턴(pattern)_과 일치하는지 질의합니다. 다음 예에서는 `1`을 반환합니다.
+
+```
 string match howisyour* howisyourevening
 ```
 
-숫자 비교에는 `==`, 문자열 비교에는 `eq`를 사용하십시오.
+패턴 일치를 수행하려는 목적이 아니라면 `string match`를 사용하지 마십시오. 일치시키려는 문자열 중 하나에 `*` 문자가 포함되어 있으면 잘못 일치(false positive match)할 수 있습니다.
 
-```tcl
+마찬가지로 `==` 연산자는 숫자 비교에만 사용해야 합니다. 예를 들어 다음 예는 Tcl에서 동일하다고 처리됩니다.
+
+```
 genus:root: 12> if {"3.0" == "3"} {puts equal}
 equal
+```
+
+문자열 비교에 `==` 대신 `eq`(equal) 연산자를 사용하십시오. 예를 들어:
+
+```
 genus:root: 14> if {"howisyourevening" eq "howisyourevening"} {puts equal}
 equal
 ```
 
-#### 백슬래시(`\`) 줄 이어쓰기
-Tcl에서는 줄 끝의 `\`가 다음 줄을 이어붙입니다.
+다음 예에서는 `eq` 연산자를 사용할 때 두 값이 같지 않습니다.
 
-```tcl
+```
+genus:root: 18> if {"3.0" eq "3"} {puts equal}
+```
+
+### Tcl에서의 백슬래시
+
+Tcl에서 백슬래시(`\`)를 줄의 끝에 사용하면, 바로 앞 줄의 내용이 백슬래시로 끝나는 줄에 인라인으로 합쳐집니다. 예를 들어:
+
+```
 genus:root: 19> puts "This will be all\
-on one line."
+x==>on one line."
+```
+
+```
 This will be all on one line.
 ```
 
-### Using Command Abbreviations
+이는 Genus의 특성이 아니라 Tcl 고유의 특수 동작입니다.
 
-모호하지 않다면 명령/옵션을 축약할 수 있습니다.
+## 명령 약어 사용
 
-- `assemble_design` → `as`
-- `hdl_set_vlog_file_extension -sv` → `hdl_set -s`
-- `report_timing` / `report_test_power`처럼 접두사가 겹치면 `report_ti`, `report_te`처럼 구분될 만큼 입력
+입력을 줄이기 위해, 모호함이 발생하지 않는 한 명령을 약어로 사용할 수 있습니다. 예를 들어:
 
-### Using Tab Completion
+| **완성 명령** | **약어 명령** |
+| --- | --- |
+| `assemble_design` | `as` |
+| `hdl_set_vlog_file_extension -sv` | `hdl_set -s` |
 
-Tab 키로 다음 항목을 자동 완성할 수 있습니다.
-- 명령 이름/명령 옵션
+이 약어가 가능한 이유는 "`hd`"로 시작하는 명령이 `hdl_set_vlog_file_extension` 하나뿐이고, "-`s`"로 시작하는 보고(reporting) 옵션도 -`sv` 하나뿐이기 때문입니다.
+
+여러 명령이 같은 문자열로 시작하여 모호함이 발생하는 경우에는, 모호함을 해소할 수 있는 만큼의 문자만 supplied하면 됩니다. 예를 들어 `report_timing`과 `report_test_power` 명령은 모두 "report_t`"`로 시작합니다. 이 두 명령의 헬프를 출력하려면 다음과 같이 약어화해야 합니다.
+
+| **완성 명령** | **약어 명령** |
+| --- | --- |
+| `report_timing` | `report_ti` |
+| `report_test_power` | `report_te` |
+
+## Tab 완성 사용
+
+몇 글자 입력한 후 Tab 키를 사용하여 다음 항목을 완성할 수 있습니다.
+
+- 명령 이름 또는 명령 옵션
 - 속성 이름
-- 전역 변수/환경 변수
-- 객체 경로/파일 시스템 경로
+- 전역 변수 또는 환경 변수
+- 개체 경로 또는 파일 시스템 경로
 
-예:
-```tcl
-genus:root: 1> wri
-# write_* 명령 목록 표시
+해당 문자열로 시작하는 항목이 여러 개 있는 경우, Tab 키를 누르면 그 문자열로 시작하는 가능한 모든 항목이 목록으로 표시됩니다.
 
-genus:root: 3> read_hdl -l
--language  -library
+### 예시
 
-genus:root: 5> lls $env(REGL<tab>
-# $env(REGLIBS)로 완성
+- `wri`를 입력한 후 Tab 키를 누르면, 도구가 `write_`까지 완성해 주고 `write_`로 시작하는 모든 명령을 목록으로 표시합니다.
+
+    ```
+    genus:root: 1> wri
+    write_clp_script            write_congestion_map               write_db
+    write_def                      write_design              write_dft_abstract_model
+    write_dft_atpg                 write_dft_atpg_other_vendor_files  write_dft_bsdl
+    write_dft_compression_macro  write_dft_compression_test_points  write_dft_constraints
+    ```
+
+    ```
+    genus:root: 2> write_
+    ```
+
+- 명령 옵션의 앞 글자만 입력한 후 Tab 키를 누르면 가능한 명령 옵션이 표시됩니다.
+
+    ```
+    genus:root: 3> read_hdl -l
+    -language  -library
+
+    genus:root: 4> read_hdl -v
+    ```
+
+- 다음 명령은 변수 완성(variable completion)을 보여줍니다.
+
+    ```
+    genus:root: 5> lls $env(REGL<tab>
+    ```
+
+    이렇게 완성됩니다.
+
+    ```
+    genus:root: 6>lls $env(REGLIBS)
+    ```
+
+- 현재 파일 시스템 디렉터리에 `my_`로 시작하는 디렉터리가 두 개 있다면, tab 완성이 파일 시스템상의 두 디렉터리를 모두 표시합니다.
+
+    ```
+    genus:root: 9> lls my_
+    my_design        my_floorplan
+    ```
+
+## 와일드카드 사용
+
+Genus는 `*`와 `?` 와일드카드 문자를 지원합니다.
+
+- 설계에서 유일한(unique) 이름을 지정할 때 사용할 수 있습니다.
+  예를 들어 다음 두 명령은 동일합니다.
+
+    ```
+    genus:root: 1> vcd /designs/example1/constants/
+    ```
+
+    ```
+    genus:root: 2> vcd /d*/example1/co*/
+    ```
+
+    > Genus는 경로를 개체(object)로 변환하므로, 자동 완성용 Tab은 사용하지 마십시오.
+
+- 여러 설계 요소를 지정할 때 사용할 수 있습니다.
+  예를 들어 다음 명령은 `out`으로 끝나는 모든 디렉터리의 내용을 목록으로 표시합니다.
+
+    ```
+    genus:root: 3> vls *out
+    ```
+
+- 문자가 4개인 설계를 찾을 때:
+
+    ```
+    genus:root: 4> vfind . -design ????
+    ```
+
+    ```
+    또는
+    ```
+
+    ```
+    genus:root: 4> get_db . .designs ????
+    ```
+
+- "i"로 끝나는 3문자의 설계를 찾을 때:
+
+    ```
+    genus:root: 5> vfind . -design ??i
+    ```
+
+    ```
+    또는
+    ```
+
+    <!-- 원본 결함: 아래 명령은 3문자 조건(??i)과 맞지 않게 ????로 표기되어 있음 -->
+
+    ```
+    genus:root: 5> get_db . .designs ????
+    ```
+
+`*`와 `?` 와일드카드 문자는 함께 사용할 수도 있습니다.
+
+## 명령줄 편집기 사용
+
+Genus는 여러 줄 편집 인터페이스를 제공합니다. 실행하기 전에 커서를 아무 위치로 이동하여 여러 줄 명령의 임의 문자를 편집할 수 있습니다.
+
+```
+genus:root: 21> set_db \
+==> gui_sv_update manual <Enter>
+  Setting attribute of root '/': 'gui_sv_update' = manual
 ```
 
-### Using Wildcards
+여러 줄로 입력한 명령은 명령 기록(command history)에 하나의 명령으로 저장됩니다.
 
-Genus/Tcl 환경에서 와일드카드(`*` 등)를 사용해 객체/문자열 패턴을 매칭할 수 있습니다. (명령/검색 시 패턴 매칭에 활용)
+Genus는 명령줄 편집을 위한 여러 키보드 단축키를 지원합니다. 이 단축키들을 사용하면 실행하기 전에 명령의 줄 내부 및 줄 간에 커서를 빠르게 이동할 수 있습니다. 단축키에는 독립 키, 제어 문자(control character), 이스케이프 시퀀스(escape sequence)가 사용됩니다.
+
+제어 문자는 해당 문자를 입력하면서 Control(Ctrl) 키를 누르고 있는 방식으로 입력합니다. 이스케이프 시퀀스는 해당 시퀀스의 다른 키를 누르기 전에 Escape(Esc) 키를 누르는 방식으로 사용합니다. 다음 표에 지원되는 키보드 단축키를 정리했습니다.
+
+**표 1.1** 독립 키를 사용하는 키보드 단축키
+
+| **독립 키** | **동작** |
+| --- | --- |
+| `up arrow` | 기록에서 이전 명령을 표시합니다. 여러 줄 명령인 경우 이전 줄로 이동합니다. |
+| `down arrow` | 기록에서 다음 명령을 표시합니다. 여러 줄 명령인 경우 다음 줄로 이동합니다. |
+| `Home` | 현재 줄의 시작으로 이동합니다. 이미 시작 위치에 있다면 이전 줄의 시작으로 이동합니다. |
+| `End` | 현재 줄의 끝으로 이동합니다. 이미 끝에 있다면 다음 줄의 끝으로 이동합니다. |
+| `Tab` | 명령(옵션, 속성, 변수, 경로)을 완성하거나, 현재 문자열로 시작하는 가능한 모든 명령을 표시합니다. |
+
+**표 1.2** 제어 문자를 사용하는 키보드 단축키
+
+| **제어 문자** | **동작** |
+| --- | --- |
+| `Ctrl-a` | 줄의 beginning(시작)으로 이동합니다. |
+| `Ctrl-b` | 커서를 왼쪽으로 한 문자 이동합니다. |
+| `Ctrl-d` | 커서 위치의 문자 한 개를 삭제하거나, 디렉터리를 목록으로 표시합니다. |
+| `Ctrl-e` | 현재 줄의 끝으로 이동합니다. |
+| `Ctrl-f` | 커서를 오른쪽으로 한 문자 이동합니다. |
+| `Ctrl-g` | 아무 동작을 하지 않습니다. |
+| `Ctrl-h` | 커서 앞의 문자 한 개를 삭제합니다. |
+| `Ctrl-i` | 명령을 완성하거나, 현재 문자열로 시작하는 가능한 모든 명령을 표시합니다. |
+| `Ctrl-j` | Enter와 동일하게 줄을 제출합니다. |
+| `Ctrl-k` | 커서 위치부터 줄 끝까지의 모든 텍스트를 삭제하고, 그 내용을 yank 버퍼에 복사합니다. |
+| `Ctrl-l` | 화면을 지우고 마지막 줄을 다시 표시합니다. |
+| `Ctrl-m` | Ctrl-j와 동일합니다. |
+| `Ctrl-n` | 기록에서 다음 명령으로 이동합니다. |
+| `Ctrl-o` | 줄을 확정하고, 기록 포인터를 다음 위치로 이동합니다. |
+| `Ctrl-p` | 기록에서 이전 명령으로 이동합니다. |
+| `Ctrl-q` | 아무 동작을 하지 않습니다. |
+| `Ctrl-r` | 기록에서 검색합니다. |
+| `Ctrl-s` | 아무 동작을 하지 않습니다. |
+| `Ctrl-t` | 커서 앞의 문자와 커서 위치의 문자를 서로 교환한 후, 커서를 오른쪽으로 한 문자 이동합니다. |
+| `Ctrl-u` | 줄을 삭제합니다. 삭제된 내용은 yank 버퍼에 복사됩니다. |
+| `Ctrl-v` | 아무 동작을 하지 않습니다. |
+| `Ctrl-w` | 커서와 Esc-space로 표시된 위치 사이의 문자를 삭제합니다. 삭제된 내용은 yank 버퍼에 복사됩니다. |
+| `Ctrl-x` | 커서를 Esc-space로 표시된 위치로 이동합니다. |
+| `Ctrl-y` | yank 버퍼의 내용을 커서 위치에 복사합니다. |
+| `Ctrl-z` | 세션을 일시 중단(suspend)하고 제어권을 운영체계에 반환합니다. Genus 세션으로 돌아가려면 `fg`를 입력합니다. |
+| `Ctrl-[` | 아무 동작을 하지 않습니다. |
+| `Ctrl-]` | 커서 아래 문자와 동일한 다음 문자로 이동합니다. |
+| `Ctrl-up arrow` | 기록에서 이전 명령을 표시합니다. 여러 줄 명령인 경우 이전 명령으로 이동합니다. |
+| `Ctrl-down arrow` | 기록에서 다음 명령을 표시합니다. 여러 줄 명령인 경우 다음 명령으로 이동합니다. |
+
+**표 1.3** 이스케이프 문자를 사용하는 키보드 단축키
+
+| **이스케이프 문자** | **동작** |
+| --- | --- |
+| `Esc-Ctrl-h` | 커서 왼쪽의 단어 전체를 삭제합니다. |
+| `Esc-Delete` | 커서 왼쪽의 단어 전체를 삭제합니다. |
+| `Esc-space` | 위치를 표시(marks)합니다. |
+| `Esc-.` | 마지막 명령의 마지막 인수를 커서 앞에 삽입합니다. |
+| `Esc-<` | 기록의 첫 번째 명령을 표시합니다. |
+| `Esc->` | 기록의 마지막 명령을 표시합니다. |
+| `Esc-?` | 가능한 모든 파일 이름의 목록을 표시합니다. |
+| `Esc-b` | 커서를 왼쪽 단어의 시작 위치로 이동합니다. |
+| `Esc-d` | 커서 오른쪽의 단어를 삭제합니다. |
+| `Esc-f` | 커서를 다음 단어의 시작 위치로 이동합니다. |
+| `Esc-l` | 커서부터 단어 끝까지의 문자를 소문자로 변경합니다. |
+| `Esc-p` | 기록에서 역방향 검색을 하여 현재 입력을 완성합니다. |
+| `Esc-u` | 커서부터 단어 끝까지의 문자를 대문자로 변경합니다. |
+| `Esc-w` | Esc-space로 표시된 위치와 커서 위치 사이의 문자열을 yank 버퍼에 저장합니다. |
+| `Esc-y` | yank된 문자열을 커서 앞에 붙여넣습니다. |
+| `Esc-up arrow` | 기록에서 이전 명령을 표시합니다. 여러 줄 명령인 경우 이전 줄로 이동합니다. |
+| `Esc-down arrow` | 기록에서 다음 명령을 표시합니다. 여러 줄 명령인 경우 다음 줄로 이동합니다. |
+| `Esc-left arrow` | 커서를 왼쪽으로 한 문자 이동합니다. Esc-b와 동일합니다. |
+| `Esc-right arrow` | 커서를 오른쪽으로 한 문자 이동합니다. Esc-f와 동일합니다. |
 
 ---
-*이 문서는 교육용 한글 Markdown 정리본입니다. 원본 HTML의 세부 예제/표/스크린샷은 일부 요약되었으며, 원본 링크를 함께 참고하십시오.*
+
+**원본:** Genus User Guide, Product Version 23.1, November 2024
+Copyright © 2024, Cadence Design Systems, Inc. All rights reserved.
