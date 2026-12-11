@@ -21,6 +21,7 @@ Genus는 프로세서, 그래픽, 네트워킹 애플리케이션용 설계를 �
 
 <br><br>
 ---
+[TOC](##하위-문서)
 
 ## Installing the Genus Software (Genus 소프트웨어 설치)
 
