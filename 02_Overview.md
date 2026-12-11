@@ -1,4 +1,4 @@
-# Overview (개요)
+# 1. Overview (개요)
 
 Genus는 까다로운 칩 설계를 위한 빠르고 대용량의 합성(synthesis) 솔루션입니다. <br>
 특허 기술인 "global focused synthesis"를 통해 나노미터 스케일의 물리 설계 및 라우팅에 적합한 우수한 로직/인터커넥트 구조를 생성합니다.  <br>
