@@ -1,8 +1,5 @@
 # 13.Generating Reports (리포트 생성)
 
-> 원본: `Generating_Reports.html` 및 하위 페이지  
-> 문서: Genus User Guide / Product Version 23.1
-
 이 장에서는 `report_*` 명령과 로그 파일을 사용해 합성 결과를 분석하는 방법을 설명합니다.
 
 ![](attachments/537085420/537085423.gif)
