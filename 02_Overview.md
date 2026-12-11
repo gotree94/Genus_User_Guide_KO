@@ -101,22 +101,27 @@ genus [-abort_on_error] [-batch] [-del_scale 10]
 - `-version`: 실행 파일을 띄우지 않고 버전 번호만 반환
 - `-wait <integer>`: 라이선스 큐 대기 타임아웃(분). 기본 10분(600초)
 
-| 옵션 | 설명 |
+| 옵션 | 설명 | 비고 / 세부 사항 |
 |---|---|
 | `-abort_on_error` | 스크립트 오류 발생 시 Genus 종료 |
 | `-batch` | `-files`로 지정한 스크립트 처리 후 종료 |
 | `-del_scale 10` | 5 kHz ~ 500 kHz 범위의 저주파 클록 설계 지원 활성화 |
 | `-disable_user_startup` | | 
-|  | 설치 디렉터리의 master `genus.tcl`만 읽음 | 
-|  | 홈/현재 디렉터리의 초기화 파일은 읽지 않음 |
-| `-execute <command>` | `-files`보다 먼저 실행할 명령/Tcl 코드 지정 | — |
-| `-files <file_list>` | 실행할 스크립트(명령 파일) 지정 | 여러 개 지정 시 따옴표로 묶음 |
-| `-legacy_gui` | 레거시 GUI로 시작 | `gui_show` 실행 시 기존 Genus GUI 호출 |
-| `-legacy_ui` | 레거시 UI로 시작 | 대부분의 Legacy Genus 명령/속성 인식 |
-| `-lic_stack <integer>` | VDI(Virtuoso Digital Implementation)용 라이선스 스택 수 지정 | 
-| | 최대 2개 / 용량 한도 100K instances까지 확장 / 동일 서버 필요 |
-| `-lic_startup <string>` | 시작 시 사용할 라이선스 지정 | 
-| | 불가하면 시작 실패. 복수 지정 시 앞에서부터 사용 가능한 라이선스 탐색<br>**기본 검색 순서:** `Genus_Synthesis` → `Virtuoso_Digital_Implem` → `Virtuoso_Digital_Implem_XL`<br>지정한 라이선스가 모두 없으면 timeout까지 순환 시도<br>**예:** `genus -lic_startup Genus_Synthesis -lic_startup Virtuoso_Digital_Implem_XL -wait 2` |
+|  | 마스터 초기화 파일만 읽도록 지정 | 
+|  | 설치 디렉터리에 있는 마스터 genus.tcl 파일만 읽도록 지정 | 
+|  | 기본적으로 Genus는 홈 디렉터리와 현재 설계 디렉터리의 초기화 파일도 함께 읽어 들임 |
+| `-execute <command>` | -files 옵션으로 지정된 다른 파일들보다 먼저 실행할 명령 또는 Tool Control Language(Tcl) 코드를 따옴표로 묶인 문자열로 지정 |
+| `-files <file_list>` | 실행할 스크립트(명령 파일)의 이름을 지정합니다. 여러 파일을 지정하려면 목록을 따옴표로 묶습니다. |
+| `-legacy_gui` | 레거시 GUI로 도구를 시작합니다. 이 도구는 gui_show 명령을 사용할 때 이전(Old) Genus GUI를 호출합니다. |
+| `-legacy_ui` | 레거시 UI로 도구를 시작합니다. 즉, 이 도구는 대부분의 Legacy Genus 명령과 속성을 인식하게 됩니다. |
+| `-lic_stack <integer>` | Virtuoso Digital Implementation(VDI)에 사용할 라이선스 수를 지정합니다. | 
+| | VDI 라이선스를 사용하는 경우 라이선스를 두 개까지 스택할 수 있으며, 이 경우 용량 한도가 100 K 인스턴스로 확장됩니다. |
+| | 라이선스는 동일한 서버에 있어야 합니다. | 
+| `-lic_startup <string>` |  | 
+| | 시작 시 사용할 라이선스를 지정합니다. 지정한 라이선스를 사용할 수 없으면 시작이 계속되지 않고 명령이 실패합니다. 이 옵션을 여러 번 지정하면, 지정된 첫 번째 라이선스부터 사용할 수 있는 첫 번째 라이선스를 찾습니다. |
+| | 라이선스를 지정하지 않은 경우, Genus는 다음 순서대로 라이선스를 체크아웃합니다: |
+| | <br>Genus_Synthesis<br>Virtuoso_Digital_Implem<br>Virtuoso_Digital_Implem_XL<br> | 
+| | 시작 라이선스를 하나도 사용할 수 없는 경우, Genus는 timeout까지 지정된 시작 라이선스 목록을 순환하여 시도합니다. 예를 들어 genus -lic_startup Genus_Synthesis -lic_startup Virtuoso_Digital_Implem_XL -wait 2에서 Genus_Synthesis와 Virtuoso_Digital_Implem_XL을 모두 사용할 수 없으면, Genus는 2분(120초) timeout까지 Genus_Synthesis와 Virtuoso_Digital_Implem_XL 간에 체크아웃을 순환하여 시도합니다. | 
 | `-lic_startup_options <string>` | 시작 시 옵션 라이선스 체크아웃 | 
 | | **예:** `Genus_Low_power_Opt`, `Genus_Physical_Opt`, `Vdixl_Capacity_Opt`, `Joules_RTL_Power`<br>DFT 라이선스도 지정 가능(복수 지정 시 quoted string 사용) |
 | `-log <prefix>` | 로그/명령 파일 이름 또는 접두사 지정 | 
