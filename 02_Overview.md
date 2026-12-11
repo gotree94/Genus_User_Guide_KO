@@ -245,6 +245,26 @@ syn_map
 report_timing >  design1.rpt
 report_area   >> design1.rpt
 write_hdl  > design1_net.v
+quit
+* Run this script from your UNIX command line by typing the following command:
+unix:/> genus –f design1.g
+* Alternatively, run the script within Genus by typing the following command:
+genus:root: 1> include design1.g
+```
+### SDC 명령 사용
+Genus는 Synopsys Design Constraints(SDC)를 지원합니다. 다음两种方式 중 하나로 사용할 수 있습니다.
+
+read_sdc 명령을 사용하여 SDC 제약이 포함된 Tcl 파일을 읽어 들입니다.
+Synopsys Design Constraints(SDC) 명령을 대화식으로 실행합니다:
+
+```tcl
+genus:root: 11> set_output_delay 1.0 -clock foo [get_ports boo*]
+```
+
+다음 명령은 -help 옵션을 사용하여 특정 SDC 명령의 문법을 반환합니다:
+
+```tcl
+genus:root: 12>help set_clock_latency
 ```
 
 ## Getting Help (도움말 보기)
