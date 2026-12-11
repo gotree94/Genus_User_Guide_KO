@@ -12,9 +12,6 @@ Genus는 프로세서, 그래픽, 네트워킹 애플리케이션용 설계를 �
 - [Getting Help](#help-받기-getting-help)
 - [Tips and Shortcuts](#팁-및-단축키-tips-and-shortcuts)
 
-- [Getting Help](#getting-help-도움말-보기)
-- [Tips and Shortcuts](#tips-and-shortcuts-팁과-바로가기)
-
 ---
 
 ## Installing the Genus Software (Genus 소프트웨어 설치)
