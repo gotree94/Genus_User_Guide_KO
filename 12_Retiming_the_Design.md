@@ -1,8 +1,5 @@
 # 11.Retiming the Design (리타이밍)
 
-> 원본: `Retiming_the_Design.html` 및 하위 페이지  
-> 문서: Genus User Guide / Product Version 23.1
-
 Retiming은 조합 로직 경계를 가로질러 레지스터를 이동해 타이밍/면적을 개선하는 최적화 기법입니다. Genus는 automatic(전역) 및 manual(블록 단위) 리타이밍 흐름을 지원합니다.
 
 ## 하위 문서
