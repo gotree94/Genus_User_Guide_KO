@@ -1,4 +1,4 @@
-# Elaborating the Design (설계 정교화)
+# 5.Elaborating the Design (설계 정교화)
 
 > 원본: `Elaborating_the_Design.html` 및 하위 페이지  
 > 문서: Genus User Guide / Product Version 23.1
@@ -18,7 +18,9 @@ Elaboration(정교화)은 여러 설계 검사와 최적화를 수행하며, 합
 - [Keeping Track of the RTL Source Code](#rtl-소스-코드-추적)
 - [Grouping an Extra Level of Design Hierarchy](#추가-설계-계층-그룹화)
 
+<br><br>
 ---
+[TOC](#5Elaborating-the-Design-설계-정교화)
 
 ## 정교화 수행
 
@@ -74,6 +76,11 @@ elaborate alu -parameters 16
 elaborate design1 -parameters {16 8 32}
 ```
 
+
+<br><br>
+---
+[TOC](#5Elaborating-the-Design-설계-정교화)
+
 ## 탑레벨 파라미터/Generic 값 지정
 
 자동 정교화는 상위 설계에서 인스턴스화된 경우에 잘 동작하지만, 탑레벨 모듈/엔티티를 다른 파라미터/Generic 값으로 직접 정교화해야 하는 경우가 있습니다.
@@ -105,6 +112,11 @@ foreach i {0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15} {
 }
 ```
 
+
+<br><br>
+---
+[TOC](#5Elaborating-the-Design-설계-정교화)
+
 ## HDL 라이브러리 검색 경로 지정
 
 `elaborate` 시 미해결 모듈/엔티티 파일을 찾을 디렉터리 목록을 지정할 수 있습니다.
@@ -134,6 +146,11 @@ elaborate -lib_path {../mylibs /home/verilog/libs} -lib_extension { ".h" ".v" }
 elaborate des_top
 ```
 
+
+<br><br>
+---
+[TOC](#5Elaborating-the-Design-설계-정교화)
+
 ## 배열/Record 포트/레지스터 비트 명명
 
 배열/VHDL record의 개별 비트에 해당하는 순차 요소(FF/latch) 인스턴스 이름 및 bit-blasted 포트 이름 형식을 제어할 수 있습니다.
@@ -161,6 +178,11 @@ set_db hdl_array_naming_style %s\[%d\]
 | bit-vector | `reg [1:0] b;` | `wire [1:0] b;` | `CDN_flop \b_reg[0] (...);` |
 | array | `reg [1:0] c[5:4][3:2]` | `wire [1:0] \c[4][2];` | `CDN_flop \c_reg[4][2][0] (...);` |
 | record | `typedef struct { [1:0] f1; f2; } rec_type; rec_type d;` | `wire [1:0] \d[f1]; wire \d[f2];` | `CDN_flop \d_reg[f2] (...);` |
+
+
+<br><br>
+---
+[TOC](#5Elaborating-the-Design-설계-정교화)
 
 ## 멀티비트 와이어 비트 명명
 
@@ -199,6 +221,11 @@ CDN_flop \tmp_reg[3] (.clk (clk), .d (d[3]), ... .q (tmp__3));
 ...
 CDN_flop \tmp_reg[0] (.clk (clk), .d (d[0]), ... .q (tmp__0));
 ```
+
+
+<br><br>
+---
+[TOC](#5Elaborating-the-Design-설계-정교화)
 
 ## 파라미터화 모듈 명명
 
@@ -250,6 +277,11 @@ write_hdl
 
 ![](attachments/537085335/537085340.gif)
 
+
+<br><br>
+---
+[TOC](#5Elaborating-the-Design-설계-정교화)
+
 ## RTL 소스 코드 추적
 
 RTL 소스 위치(파일명/행/열)를 추적하려면 다음 속성을 사용합니다.
@@ -262,6 +294,11 @@ set_db hdl_track_filename_row_col { true | false }
 - `true`로 설정하면 최적화 전 인스턴스의 filename/line/column 정보를 추적
 - 이후 에러/경고 메시지에도 이 정보가 활용됨
 - **`elaborate` 전에** 설정해야 함
+
+
+<br><br>
+---
+[TOC](#5Elaborating-the-Design-설계-정교화)
 
 ## 추가 설계 계층 그룹화
 
@@ -369,7 +406,10 @@ elaborate
 write_hdl
 ```
 
+
+<br><br>
 ---
+[TOC](#5Elaborating-the-Design-설계-정교화)
 
 ## 실습 체크 포인트 (교육용)
 - `read_hdl` 후 `elaborate` 수행 순서 확인
