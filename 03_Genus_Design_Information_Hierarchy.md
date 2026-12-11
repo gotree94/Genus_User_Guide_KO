@@ -897,8 +897,11 @@ instances/      parameters/     processes/
 genus:root: 20> vls -l
 /hdl_libraries/default/architectures/test(rtl)/processes/
 blok      (hdl_procedure)
-VHDL Process Begin and End Block
 ```
+
+**VHDL Process Begin and End Block**
+
+![](attachments/537085234/537085246.gif)
 
 #### `hdl_subprogram`
 
