@@ -264,46 +264,182 @@ genus:root: 11> set_output_delay 1.0 -clock foo [get_ports boo*]
 genus:root: 12>help set_clock_latency
 ```
 
-## Getting Help (도움말 보기)
+## # Help 받기 (Getting Help)
 
-Genus는 명령/속성/메시지에 대한 온라인 도움말을 제공합니다. man page도 사용할 수 있습니다.
+Genus 명령, 속성, 메시지를 설명하는 온라인 Help를 사용할 수 있습니다. man 페이지를 통해서도 정보에 접근할 수 있습니다(자세한 내용은 **Man Pages** 항목 참조).
 
-### 명령/속성 도움말
+이 절에서는 도구 내부에서 Help를 얻는 방법을 설명합니다.
 
-- `help <command>` : 명령 설명/사용법 확인
-  ```tcl
-  genus:root: 1> help vcd
-  ```
-- `<command> -help` : 특정 명령/SDC 명령 구문 확인
-  ```tcl
-  genus:root: 2> set_clock_latency -help
-  ```
-- `help <attribute>` 또는 `help .<attribute>` : 속성 도움말
-  ```tcl
-  genus:root: 12> help .current_design
-  ```
-- 객체 타입별 속성 도움말
-  ```tcl
-  genus:root: 22> help pin .place_status
-  ```
-- 읽기/쓰기 포함 전체 속성 나열
-  ```tcl
-  genus:root: 24> get_db * *
-  ```
+## 명령 또는 속성에 대한 Help 받기
 
-### Genus Messages: Errors, Warnings, and Information
+명령과 그 문법에 대한 Help를 얻는 방법은 다음과 같습니다.
 
-세션 중 문제 발생 시 *Error*, *Warning*, *Information* 메시지가 출력됩니다. 기본적으로 메시지가 나와도 프로세스는 계속 진행됩니다.
+- `help` 명령을 사용합니다.
 
-에러 메시지 발생 시 즉시 중단하려면:
+    ```
+    genus:root: 1> help vcd
+    Commands:
+      vcd: sets position in object hierarchy
 
-```tcl
+    Usage: vcd [<object>]
+
+        [<object>]:
+            dos target directory
+    ```
+
+- 다음 명령은 `-help` 옵션을 사용하여 특정 SDC 명령의 문법을 반환합니다.
+
+    ```
+    genus:root: 2> set_clock_latency -help
+    ```
+
+- 다음 명령은 `analyzed` 속성에 대한 Help를 얻습니다.
+
+    ```
+    genus:root: 3> help analyzed
+    ```
+
+    ```
+    Attribute: analyzed (on obj_type: actual_scan_chain)
+      Description:            Whether this is an analyzed chain.
+      category:               dft
+      default_value:          false
+      is_computed:            false
+      is_settable:            false
+      skip_in_db:             false
+      type:                   bool { 1 0 true false }
+    ```
+
+## 속성에 대한 Help 받기
+
+속성에 대한 Help를 얻으려면 `help` 명령을 사용합니다.
+
+다음 명령은 `current_design` 속성에 대한 Help를 얻습니다.
+
+```
+genus:root: 12> help .current_design
+Attribute: current_design (on obj_type: root)
+  Description:            The current top design.
+  category:               netlist
+  default_value:          no_value
+  is_computed:            false
+  is_settable:            false
+  skip_in_db:             false
+  type:                   object
+```
+
+어떤 속성이 두 개 이상의 개체 타입에 적용되는 경우, Help는 다음 정보를 표시합니다.
+
+```
+genus:root: 16> help .place_status
+Attributes:
+  place_status(inst):   # enum { unplaced placed fixed cover soft_fixed }, read
+only, default=unplaced, indices={}
+                        # Placement status of instance.
+  place_status(port):   # enum { unplaced placed fixed cover soft_fixed }, read
+only, default=unplaced, indices={}
+                        # Placement status of pin.
+  place_status(pin):    # enum { unplaced placed fixed cover soft_fixed }, read
+only, default=unplaced, indices={}
+                        # Placement status of pin (cover, fixed, placed, or unplaced).
+  place_status(hpin):   # enum { unplaced placed fixed cover soft_fixed }, read
+only, default=unplaced, indices={}
+                        # Placement status of pin (cover, fixed, placed, or unplaced).
+  place_status(pg_pin): # enum { unplaced placed fixed cover soft_fixed }, read
+only, default=unplaced, indices={}
+                        # Placement status of pin (cover, fixed, placed, or unplaced).
+  place_status(bump):   # enum { unplaced placed fixed cover soft_fixed }, read
+only, default=unplaced, indices={}
+                        # Placement status of bump.
+```
+
+특정 개체 타입에 대한 특정 속성의 전체 Help를 얻으려면, Help 명령에 개체 타입을 다음과 같이 지정해야 합니다.
+
+```
+genus:root: 22> help pin .place_status
+Attribute: place_status (on obj_type: pin)
+   Description:           Placement status of pin (cover, fixed, placed, or unplaced).
+  category:               phys
+  default_value:          unplaced
+  is_computed:            false
+  is_settable:            false
+  skip_in_db:             false
+  type:                   enum { unplaced placed fixed cover soft_fixed }
+```
+
+읽기 전용 속성과 쓰기 가능한 속성의 전체 목록과 기본값을 반환하려면 다음 명령을 입력합니다.
+
+```
+genus:root: 24> get_db * *
+```
+
+## Genus 메시지: 오류, 경고, 정보
+
+Genus 세션 중 문제가 발생하면 _오류(Errors)_, _경고(Warnings)_, _정보(Information)_ 로 분류된 메시지가 출력됩니다. 모든 메시지는 프로세스가 계속되도록 허용합니다. 오류 메시지가 출력될 때 Genus가 실패하고 중단되도록하려면 `fail_on_error_mesg` root 속성을 `true`로 설정합니다.
+
+```
 genus:root: 11> set_db fail_on_error_mesg true
 ```
 
-메시지 예:
-```text
+다음은 경고 메시지 및 정보 메시지의 예입니다.
+
+```
 Warning : Could not find scan-equivalent cell [DFT-510]
+```
+
+```
+Info    : Unused module input port [ELABUTL-131]
+```
+
+`help` 명령을 사용하여 특정 메시지에 대한 정보를 얻을 수 있습니다. 예를 들어, 다음 명령은 합성 메시지 `TIM-11`에 대한 정보를 반환합니다.
+
+```
+genus:root: 12> help TIM-11
+```
+
+```
+Message:
+  name:                TIM/TIM-11
+  severity:            Warning
+  type:                   Possible timing problems have been detected in this design.
+  help:                Use 'report timing -lint' for more information.
+```
+
+모든 메시지는 Genus 내부의 `/messages` 디렉터리에 위치합니다.
+
+또한 특정 메시지의 심각도(severity)를 상향(upgrade)할 수 있습니다(단, 하향(downgrade)은 불가능합니다). 다음 예에서는 `DFM-200` 메시지의 심각도를 `Warning`에서 `Error`로 상향합니다.
+
+```
+genus:message_group:DFM 13> get_db [get_db message:DFM-200] .severity
+```
+
+```
+Warning
+```
+
+```
+genus:message_group:DFM 14> set_db [get_db message:DFM-200] .severity Error
+```
+
+```
+  Setting attribute of message 'DFM-200': 'severity' = Error
+```
+
+또한 `report_messages` 명령을 사용하여, 마지막 보고 이후 현재 실행에서 출력된 모든 메시지의 요약을 얻을 수 있습니다.
+
+```
+report_messages
+
+  =================
+   Message Summary
+  =================
+
+Num  Sev    Id                      Message Text
+--------------------------------------------------------------------
+  1 Error TUI-61 A required object parameter could not be found.
+                 Check to make sure that the object exists and is
+                 of the correct type.  The 'what_is' command can
+                 be used to determine the type of an object.
 ```
 
 ## 팁 및 단축키 (Tips and Shortcuts)
