@@ -8,6 +8,8 @@ Genus 세션이 시작되면 기본 계층이 메모리에 자동 생성되며, 
 
 ![](attachments/537085214/537085215.gif)
 
+<br><br><br>
+
 ## 하위 문서
 - [Describing the Design Information Hierarchy](#설계-정보-계층-설명)
 - [Manipulating Objects in the Design Information Hierarchy](#설계-정보-계층의-객체-조작)
