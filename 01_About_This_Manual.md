@@ -1,8 +1,5 @@
 # About This Manual (이 매뉴얼에 대하여)
 
-> 원본: `C:\Users\Administrator\Desktop\cadence-doc\GENUS231-doc\doc\genus_user\About_This_Manual.html`  
-> 문서: Genus User Guide / Product Version 23.1, November 2024
-
 이 매뉴얼은 공통 사용자 인터페이스(Common UI, Stylus UI)를 사용하여 Genus를 사용하는 방법을 설명합니다.
 
 ## 목차
