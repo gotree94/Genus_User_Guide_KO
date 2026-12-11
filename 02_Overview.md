@@ -42,6 +42,7 @@ Genus에는 추가로 "License Time-out" 기능이 있습니다.
 - 이후 세션으로 돌아오려면 라이선스가 다시 사용 가능해질 때까지 기다려야 할 수 있습니다.
 - 단, 이 타임아웃은 options file에 `TIMEOUT` 항목이 추가된 경우에만 발생합니다. `TIMEOUT` 항목이 없으면 비활성 상태에서도 라이선스가 반환되지 않습니다.
 
+<br><br>
 ---
 
 ## Getting Started with Genus (Genus 시작하기)
@@ -163,7 +164,7 @@ genus:root: 6> set_db information_level value
 - 분석/디버깅 시에는 `9` 권장
 
 
-
+<br><br>
 ---
 
 ## Working in the Genus Shell (Genus 셸에서-작업하기)
