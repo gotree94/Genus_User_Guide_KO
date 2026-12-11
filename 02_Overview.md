@@ -101,7 +101,7 @@ genus [-abort_on_error] [-batch] [-del_scale 10]
 - `-version`: 실행 파일을 띄우지 않고 버전 번호만 반환
 - `-wait <integer>`: 라이선스 큐 대기 타임아웃(분). 기본 10분(600초)
 
-| 옵션 | 설명 | 비고 / 세부 사항 |
+| 옵션 | 설명 |
 |---|---|
 | `-abort_on_error` | 스크립트 오류 발생 시 Genus 종료 |
 | `-batch` | `-files`로 지정한 스크립트 처리 후 종료 |
