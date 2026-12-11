@@ -1,12 +1,6 @@
 # Genus User Guide - 목차 (TOC)
 
-> 원본: `C:\Users\Administrator\Desktop\cadence-doc\GENUS231-doc\doc\genus_user\genus_userTOC.html`  
-> 제품: Genus / 버전 23.1 (November 2024)  
-> UI: Stylus Common UI (CUI)
-
-이 문서는 `genus_user.xml` / `genus_userTOC.html` 기준 목차입니다.
-- 번역본이 있는 항목은 **번역 Markdown**으로 링크됩니다.
-- 아직 번역되지 않은 항목은 원본 HTML로 링크됩니다.
+## Contents
 
 - [About This Manual](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html))</sub>
   - [Additional References](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-AdditionalReferences))</sub>
