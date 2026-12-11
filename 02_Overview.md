@@ -21,7 +21,7 @@ Genus는 프로세서, 그래픽, 네트워킹 애플리케이션용 설계를 �
 
 <br><br>
 ---
-[TOC](##하위-문서)
+[TOC](#하위-문서)
 
 ## Installing the Genus Software (Genus 소프트웨어 설치)
 
@@ -31,7 +31,7 @@ Genus 설치 방법의 자세한 내용은 Genus 소프트웨어와 함께 제�
 
 <br><br>
 ---
-[TOC](##하위-문서)
+[TOC](#하위-문서)
 
 ## Licensing (라이선싱)
 
@@ -46,7 +46,7 @@ Genus에는 추가로 "License Time-out" 기능이 있습니다.
 
 <br><br>
 ---
-[TOC](##하위-문서)
+[TOC](#하위-문서)
 
 ## Getting Started with Genus (Genus 시작하기)
 
