@@ -841,21 +841,13 @@ blok      (hdl_block)
 
 ![](attachments/537085234/537085245.gif)
 
-   *  `hdl_inst`
-        * 다음 이름의 디렉터리에 있는 HDL 인스턴스를 나타냅니다.
+| hdl_inst | 다음 이름의 디렉터리에 있는 HDL 인스턴스를 나타냅니다. | 
+|:------|:----------------------|
+|           | /hdl_libraries/library_name/architectures/module_or_architecture_name/instances | 
+| hdl_label | 다음 이름의 디렉터리에 있는 Verilog 또는 VHDL 레이블을 나타냅니다. | 
+|           | /hdl_libraries/library_name/architectures/module_or_architecture_name/labels |
 
-            ```
-            /hdl_libraries/library_name/architectures/module_or_architecture_name/instances
-            ```
-
-   *  `hdl_label`
-        * 다음 이름의 디렉터리에 있는 Verilog 또는 VHDL 레이블을 나타냅니다.
-
-            ```
-            /hdl_libraries/library_name/architectures/module_or_architecture_name/labels
-            ```
-
-   *  `hdl_parameter`
+*  `hdl_parameter`
         * 다음 이름의 디렉터리에 있는 VHDL 엔티티의 generic, Verilog 모듈의 parameter, 또는 ChipWare 구성 요소의 parameter를 나타냅니다.
 
             ```
