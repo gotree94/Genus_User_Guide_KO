@@ -1,4 +1,4 @@
-# 6. Applying Constraints (제약 조건 적용)
+# 6.Applying Constraints (제약 조건 적용)
 
 > 원본: `Applying_Constraints.html` 및 하위 페이지  
 > 문서: Genus User Guide / Product Version 23.1
