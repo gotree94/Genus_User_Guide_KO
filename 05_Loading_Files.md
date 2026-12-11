@@ -1,7 +1,4 @@
-# Loading Files (파일 로드)
-
-> 원본: `Loading_Files.html` 및 하위 페이지  
-> 문서: Genus User Guide / Product Version 23.1
+# 4.Loading Files (파일 로드)
 
 이 장에서는 HDL/스크립트/플로어플랜 등 파일을 Genus로 로드하는 방법을 설명합니다.
 
@@ -19,7 +16,9 @@
 - [Keeping Track of Loaded HDL Files](#로드된-hdl-파일-추적)
 - [Importing the Floorplan](#플로어플랜-가져오기)
 
+<br><br>
 ---
+[TOC](#4Loading-Files-파일-로드)
 
 ## 패치를 통한 스크립트 업데이트
 
@@ -37,6 +36,10 @@ Genus 패치 메커니즘은 다음 공식 릴리스를 기다리지 않고 Tcl 
 2. 임의 디렉터리에 패치를 두고 환경 변수 `CDN_SYNTH_PATCH_DIR`를 해당 디렉터리로 지정
 
 패치가 성공적으로 로드되면 Genus 배너 버전에 패치 ID가 표시됩니다(예: 15.20에 patch 1,3 적용 시 `15.20.p.1.3`). `program_version` 속성 자체는 변경되지 않으며, 패치 ID 순서는 로드 순서를 따릅니다.
+
+<br><br>
+---
+[TOC](#4Loading-Files-파일-로드)
 
 ## 스크립트 실행
 
@@ -59,6 +62,10 @@ Genus는 Tcl 기반이므로 명령을 일일이 입력하지 않고 스크립�
 
 샘플은 [Synthesis Template](../cadence-doc/GENUS231-doc/doc/genus_user/Synthesis_Template.html) 참고. GUI 상호작용 스크립팅은 *Genus GUI Guide*를 참고하십시오.
 
+<br><br>
+---
+[TOC](#4Loading-Files-파일-로드)
+
 ## HDL 파일 읽기
 
 Genus는 Verilog/SystemVerilog/VHDL RTL을 읽어 합성할 수 있습니다. (구조적 netlist도 읽기 가능)
@@ -80,6 +87,10 @@ elaborate
 ```
 
 > 참고: `read_hdl`은 파일을 분석해 내부 표현으로 저장하며, 실제 설계 계층/연결 구성은 `elaborate`에서 이루어집니다.
+
+<br><br>
+---
+[TOC](#4Loading-Files-파일-로드)
 
 ## Verilog 파일 읽기
 
@@ -115,6 +126,10 @@ read_hdl -define {SYNTHESIS=1 WIDTH=32} rtl/*.v
 ![](attachments/537085289/537085299.gif)
 ![](attachments/537085289/537085300.gif)
 
+<br><br>
+---
+[TOC](#4Loading-Files-파일-로드)
+
 ## VHDL 파일 읽기
 
 VHDL 파일도 `read_hdl -vhdl`로 읽습니다. 필요 시 언어 버전/라이브러리 옵션을 지정합니다.
@@ -129,6 +144,11 @@ read_hdl -library MY_LIB -vhdl file2.vhd
 - VHDL 라이브러리 이름(`-library`)과 분석 순서 확인
 - 동일 라이브러리 유닛 의존성 순서(패키지 → 아키텍처 등) 유지
 - 필요 시 `set_db hdl_vhdl_read_version 1993|2008` 등 환경/버전 설정 확인
+
+
+<br><br>
+---
+[TOC](#4Loading-Files-파일-로드)
 
 ## Verilog/VHDL 혼합 설계 읽기
 
@@ -186,6 +206,10 @@ syn_generic
 syn_map
 ```
 
+<br><br>
+---
+[TOC](#4Loading-Files-파일-로드)
+
 ## 로드된 HDL 파일 추적
 
 로드한 HDL/설정 상태를 확인하려면 Genus의 정보 조회 명령과 로그를 활용합니다.
@@ -199,6 +223,10 @@ syn_map
 get_db designs *
 get_db hdl_libraries *
 ```
+
+<br><br>
+---
+[TOC](#4Loading-Files-파일-로드)
 
 ## 플로어플랜 가져오기
 
@@ -216,7 +244,9 @@ read_def floorplan.def
 - 스캔체인/배치 제약 등 물리 제약이 의도대로 반영되었는지 확인
 - 자세한 물리 플로우는 *Genus Physical Guide* 참조
 
+<br><br>
 ---
+[TOC](#4Loading-Files-파일-로드)
 
 ## 실습 체크 포인트 (교육용)
 - `init_lib_search_path` / `library` / `init_hdl_search_path`를 읽기 전에 설정
