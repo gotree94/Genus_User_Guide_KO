@@ -841,17 +841,12 @@ blok      (hdl_block)
 
 ![](attachments/537085234/537085245.gif)
 
-<a id="hdl_inst-type"></a>
+   *  `hdl_inst`
+        * 다음 이름의 디렉터리에 있는 HDL 인스턴스를 나타냅니다.
 
-#### `hdl_inst`
-
-다음 이름의 디렉터리에 있는 HDL 인스턴스를 나타냅니다.
-
-```
-/hdl_libraries/library_name/architectures/module_or_architecture_name/instances
-```
-
-<a id="hdl_label-type"></a>
+            ```
+            /hdl_libraries/library_name/architectures/module_or_architecture_name/instances
+            ```
 
 #### `hdl_label`
 
@@ -860,8 +855,6 @@ blok      (hdl_block)
 ```
 /hdl_libraries/library_name/architectures/module_or_architecture_name/labels
 ```
-
-<a id="hdl_parameter-type"></a>
 
 #### `hdl_parameter`
 
@@ -877,8 +870,6 @@ blok      (hdl_block)
 /hdl_libraries/library_name/architectures/module_or_architecture_name/components/parameters
 ```
 
-<a id="hdl_pin-type"></a>
-
 #### `hdl_pin`
 
 다음 이름의 디렉터리에 있는 VHDL 엔티티, Verilog 모듈, 또는 ChipWare 구성 요소의 입출력 포트를 나타냅니다.
@@ -886,8 +877,6 @@ blok      (hdl_block)
 ```
 /hdl_libraries/default/architectures/module_or_architecture_name/pins
 ```
-
-<a id="hdl_procedure-type"></a>
 
 #### `hdl_procedure`
 
