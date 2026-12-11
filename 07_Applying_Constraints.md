@@ -75,6 +75,10 @@ delete_obj [get_db clocks clock_name]
 
 자세한 내용은 *Genus Physical Guide*를 참조하십시오.
 
+<br><br>
+---
+[TOC](#6Applying-Constraints-제약-조건-적용)
+
 ## 설계 규칙 제약(DRC) 적용
 
 최적화 중 Genus는 모든 design rule constraint(DRC)를 만족하려고 시도합니다. DRC 예:
