@@ -1,8 +1,5 @@
 # 5.Elaborating the Design (설계 정교화)
 
-> 원본: `Elaborating_the_Design.html` 및 하위 페이지  
-> 문서: Genus User Guide / Product Version 23.1
-
 Elaboration(정교화)은 여러 설계 검사와 최적화를 수행하며, 합성(synthesis)으로 진행하기 위한 필수 단계입니다.
 
 ![](attachments/537085304/537085312.gif)
