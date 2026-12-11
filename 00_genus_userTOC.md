@@ -2,8 +2,7 @@
 
 ## Contents
 
-### 0.
-
+### 0. 
 - [About This Manual](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html))</sub>
   - [Additional References](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-AdditionalReferences))</sub>
   - [Reporting Problems or Errors in Manuals](01_About_This_Manual.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/About_This_Manual.html#AboutThisManual-ReportingProblemsorErrorsinManuals))</sub>
@@ -22,7 +21,6 @@
 
 
 ### 1.
-
 - [Overview](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Overview.html))</sub>
   - [Installing the Genus Software](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Installing_the_Genus_Software.html))</sub>
   - [Licensing](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Licensing.html))</sub>
@@ -51,7 +49,6 @@
       - [Using the Command Line Editor](02_Overview.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Tips_and_Shortcuts.html#TipsandShortcuts-UsingtheCommandLineEditor))</sub>
 
 ### 2.
-
 - [Genus Design Information Hierarchy](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html))</sub>
   - [Setting the Current Design](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html#GenusDesignInformationHierarchy-SettingtheCurrentDesign))</sub>
   - [Specifying Hierarchy Names](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Genus_Design_Information_Hierarchy.html#GenusDesignInformationHierarchy-SpecifyingHierarchyNames))</sub>
@@ -71,7 +68,6 @@
   - [Saving the Design Information Hierarchy](03_Genus_Design_Information_Hierarchy.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Saving_the_Design_Information_Hierarchy.html))</sub>
 
 ### 3.
-
 - [Using the Libraries](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_the_Libraries.html))</sub>
   - [Specifying Explicit Search Paths](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Explicit_Search_Paths.html))</sub>
   - [Specifying Implicit Search Paths](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Implicit_Search_Paths.html))</sub>
@@ -87,7 +83,6 @@
       - [Cells Identified as Timing Models](04_Using_the_Libraries.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Troubleshooting.html#Troubleshooting-CellsIdentifiedasTimingModels))</sub>
 
 ### 4.
-
 - [Loading Files](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Loading_Files.html))</sub>
   - [Updating Scripts through Patching](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Updating_Scripts_through_Patching.html))</sub>
   - [Running Scripts](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Running_Scripts.html))</sub>
@@ -99,6 +94,8 @@
   - [Reading a Partially Structural Design](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Reading_a_Partially_Structural_Design.html))</sub>
   - [Keeping Track of Loaded HDL Files](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Keeping_Track_of_Loaded_HDL_Files.html))</sub>
   - [Importing the Floorplan](05_Loading_Files.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Importing_the_Floorplan.html))</sub>
+
+### 5.
 - [Elaborating the Design](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Elaborating_the_Design.html))</sub>
   - [Performing Elaboration](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Elaboration.html))</sub>
   - [Specifying Top-Level Parameters or Generic Values](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Specifying_Top-Level_Parameters_or_Generic_Values.html))</sub>
@@ -109,12 +106,16 @@
   - [Naming Parameterized Modules](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Naming_Parameterized_Modules.html))</sub>
   - [Keeping Track of the RTL Source Code](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Keeping_Track_of_the_RTL_Source_Code.html))</sub>
   - [Grouping an Extra Level of Design Hierarchy](06_Elaborating_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Grouping_an_Extra_Level_of_Design_Hierarchy.html))</sub>
+
+### 6.
 - [Applying Constraints](07_Applying_Constraints.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Applying_Constraints.html))</sub>
   - [Importing and Exporting SDC](07_Applying_Constraints.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Importing_and_Exporting_SDC.html))</sub>
   - [Applying Timing Constraints](07_Applying_Constraints.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Applying_Timing_Constraints.html))</sub>
   - [Importing Physical Information](07_Applying_Constraints.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Importing_Physical_Information.html))</sub>
   - [Applying Design Rule Constraints](07_Applying_Constraints.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Applying_Design_Rule_Constraints.html))</sub>
   - [Creating Ideal Objects](07_Applying_Constraints.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Ideal_Objects.html))</sub>
+
+### 7.
 - [Defining Optimization Settings](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Defining_Optimization_Settings.html))</sub>
   - [Preserving Instances and Modules](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Preserving_Instances_and_Modules.html))</sub>
   - [Grouping and Ungrouping Objects](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Grouping_and_Ungrouping_Objects.html))</sub>
@@ -128,12 +129,16 @@
   - [Creating Hard Regions](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Hard_Regions.html))</sub>
       - [Deleting Buffers and Inverters Driven by Hard Regions](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Hard_Regions.html#CreatingHardRegions-DeletingBuffersandInvertersDrivenbyHardRegions))</sub>
       - [Preventing Boundary Optimization through Hard Regions](08_Defining_Optimization_Settings.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Hard_Regions.html#CreatingHardRegions-PreventingBoundaryOptimizationthroughHardRegions))</sub>
+
+### 8.
 - [Reducing Runtime Using Super-Threading](09_Reducing_Runtime_Using_Super-Threading.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Reducing_Runtime_Using_Super-Threading.html))</sub>
   - [Licensing and CPU Usage](09_Reducing_Runtime_Using_Super-Threading.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Licensing_and_CPU_Usage.html))</sub>
   - [Using Super-Threading on Local Host](09_Reducing_Runtime_Using_Super-Threading.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Super-Threading_on_Local_Host.html))</sub>
   - [Using Super-Threading on Remote Shell](09_Reducing_Runtime_Using_Super-Threading.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Super-Threading_on_Remote_Shell.html))</sub>
   - [Using Super-Threading on Platform Load Sharing Facility (LSF)](09_Reducing_Runtime_Using_Super-Threading.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Super-Threading_on_Platform_Load_Sharing_Facility__LSF_.html))</sub>
   - [Using Super-Threading on Sun Grid Engine (SGE)](09_Reducing_Runtime_Using_Super-Threading.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_Super-Threading_on_Sun_Grid_Engine__SGE_.html))</sub>
+
+### 9.
 - [Performing Synthesis](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html))</sub>
   - [RTL Optimization](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html#PerformingSynthesis-RTLOptimization))</sub>
   - [Global Focus Mapping](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Synthesis.html#PerformingSynthesis-GlobalFocusMapping))</sub>
@@ -150,9 +155,13 @@
       - [Generic Mux](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericMux))</sub>
       - [Generic Dont-Care](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-GenericDont-Care))</sub>
       - [Writing the Generic Netlist](10_Performing_Synthesis.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generic_Gates_in_a_Generic_Netlist.html#GenericGatesinaGenericNetlist-WritingtheGenericNetlist))</sub>
+
+### 10.
 - [Clock Mapping Flow](11_Clock_Mapping_Flow.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Clock_Mapping_Flow.html))</sub>
   - [Clock Mapping Flow](11_Clock_Mapping_Flow.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Clock_Mapping_Flow.html#ClockMappingFlow-ClockMappingFlow))</sub>
   - [Flow Example](11_Clock_Mapping_Flow.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Clock_Mapping_Flow.html#ClockMappingFlow-FlowExample))</sub>
+
+### 11.
 - [Retiming the Design](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_the_Design.html))</sub>
   - [Retiming for Timing](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_the_Design.html#RetimingtheDesign-RetimingforTiming))</sub>
   - [Retiming for Area](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_the_Design.html#RetimingtheDesign-RetimingforArea))</sub>
@@ -164,8 +173,12 @@
   - [Retiming Registers with Asynchronous Set and Reset Signals](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_Registers_with_Asynchronous_Set_and_Reset_Signals.html))</sub>
   - [Identifying Retimed Logic](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Identifying_Retimed_Logic.html))</sub>
   - [Retiming Multiple Clock Designs](12_Retiming_the_Design.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Retiming_Multiple_Clock_Designs.html))</sub>
+
+### 12.
 - [Performing Functional Verification](13_Performing_Functional_Verification.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Functional_Verification.html))</sub>
   - [Writing Out dofiles for Formal Verification](13_Performing_Functional_Verification.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Performing_Functional_Verification.html#PerformingFunctionalVerification-WritingOutdofilesforFormalVerification))</sub>
+
+### 13.
 - [Generating Reports](14_Generating_Reports.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generating_Reports.html))</sub>
   - [Generating Timing Reports](14_Generating_Reports.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generating_Timing_Reports.html))</sub>
   - [Generating Area Reports](14_Generating_Reports.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Generating_Area_Reports.html))</sub>
@@ -173,10 +186,14 @@
   - [Redirecting Reports](14_Generating_Reports.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Redirecting_Reports.html))</sub>
   - [Customizing the report_* Commands](../cadence-doc/GENUS231-doc/doc/genus_user/Customizing_the_report_*_Commands.html)
   - [Stylus Common UI Metric](14_Generating_Reports.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Stylus_Common_UI_Metric.html))</sub>
+
+### 14.
 - [Using the Genus Database](15_Using_the_Genus_Database.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Using_the_Genus_Database.html))</sub>
   - [Saving the Netlist and Setup](15_Using_the_Genus_Database.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Saving_the_Netlist_and_Setup.html))</sub>
   - [Restoring the Netlist and Setup](15_Using_the_Genus_Database.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Restoring_the_Netlist_and_Setup.html))</sub>
   - [Splitting the Database](15_Using_the_Genus_Database.md) <sub>([원본](../cadence-doc/GENUS231-doc/doc/genus_user/Splitting_the_Database.html))</sub>
+
+### 15.
 - [Interfacing to Place and Route](../cadence-doc/GENUS231-doc/doc/genus_user/Interfacing_to_Place_and_Route.html)
   - [Preparing the Netlist for Place-and-Route or Third-Party Tools](../cadence-doc/GENUS231-doc/doc/genus_user/Preparing_the_Netlist_for_Place-and-Route_or_Third-Party_Tools.html)
       - [Changing Names](../cadence-doc/GENUS231-doc/doc/genus_user/Preparing_the_Netlist_for_Place-and-Route_or_Third-Party_Tools.html#PreparingtheNetlistforPlaceandRouteorThirdPartyTools-ChangingNames)
@@ -190,6 +207,8 @@
   - [Writing Out the Design Netlist](../cadence-doc/GENUS231-doc/doc/genus_user/Writing_Out_the_Design_Netlist.html)
   - [Writing SDC Constraints](../cadence-doc/GENUS231-doc/doc/genus_user/Writing_SDC_Constraints.html)
   - [Writing an SDF File](../cadence-doc/GENUS231-doc/doc/genus_user/Writing_an_SDF_File.html)
+
+### 16.
 - [Modifying the Netlist](../cadence-doc/GENUS231-doc/doc/genus_user/Modifying_the_Netlist.html)
   - [Connecting Pins, Ports, and hports](../cadence-doc/GENUS231-doc/doc/genus_user/Connecting_Pins__Ports__and_hports.html)
   - [Disconnecting Pins, Ports, and hports](../cadence-doc/GENUS231-doc/doc/genus_user/Disconnecting_Pins__Ports__and_hports.html)
@@ -198,6 +217,8 @@
   - [Creating Unique Parameter Names](../cadence-doc/GENUS231-doc/doc/genus_user/Creating_Unique_Parameter_Names.html)
   - [Naming Generated Components](../cadence-doc/GENUS231-doc/doc/genus_user/Naming_Generated_Components.html)
   - [Changing the Instance Library Cell](../cadence-doc/GENUS231-doc/doc/genus_user/Changing_the_Instance_Library_Cell.html)
+
+### 17.
 - [IP Protection](../cadence-doc/GENUS231-doc/doc/genus_user/IP_Protection.html)
   - [Decryption and Encryption using xmprotect](../cadence-doc/GENUS231-doc/doc/genus_user/IP_Protection.html#IPProtection-DecryptionandEncryptionusingxmprotect)
   - [Supported Encryption Flows](../cadence-doc/GENUS231-doc/doc/genus_user/Supported_Encryption_Flows.html)
@@ -211,6 +232,8 @@
       - [Loading Encrypted Designs](../cadence-doc/GENUS231-doc/doc/genus_user/Details_and_Examples_of_Protection_Features.html#DetailsandExamplesofProtectionFeatures-LoadingEncryptedDesigns)
       - [Writing Encrypted Designs](../cadence-doc/GENUS231-doc/doc/genus_user/Details_and_Examples_of_Protection_Features.html#DetailsandExamplesofProtectionFeatures-WritingEncryptedDesigns)
       - [Attributes — "protected" and "encrypted"](../cadence-doc/GENUS231-doc/doc/genus_user/Details_and_Examples_of_Protection_Features.html#DetailsandExamplesofProtectionFeatures-Attributes—"protected"and"encrypted")
+
+### 18.
 - [Safety Implementation and Verification with USF](../cadence-doc/GENUS231-doc/doc/genus_user/Safety_Implementation_and_Verification_with_USF.html)
   - [Introduction to Functional Safety Analysis](../cadence-doc/GENUS231-doc/doc/genus_user/Introduction_to_Functional_Safety_Analysis.html)
     - [Safety Versus Reliability](../cadence-doc/GENUS231-doc/doc/genus_user/Safety_Versus_Reliability.html)
@@ -243,4 +266,6 @@
       - [Defining the Parity Endpoints](../cadence-doc/GENUS231-doc/doc/genus_user/Implementing_Parity.html#ImplementingParity-DefiningtheParityEndpoints)
       - [USF Physical File for Parity](../cadence-doc/GENUS231-doc/doc/genus_user/Implementing_Parity.html#ImplementingParity-USFPhysicalFileforParity)
       - [Checking the Parity Implementation](../cadence-doc/GENUS231-doc/doc/genus_user/Implementing_Parity.html#ImplementingParity-CheckingtheParityImplementation)
+
+### 19.
 - [Synthesis Template](../cadence-doc/GENUS231-doc/doc/genus_user/Synthesis_Template.html)
