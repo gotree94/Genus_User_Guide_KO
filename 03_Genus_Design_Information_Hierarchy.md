@@ -617,9 +617,9 @@ genus:library_set:slow 6> vls -l
 slow1/   (library)
 ```
 
-![](attachments/537085234/537085239.gif)
-
 그림 2.6: 라이브러리 디렉터리 예 (Library Directory Example)
+
+![](attachments/537085234/537085240.gif)
 
 `vcd` 명령을 사용하여 이 라이브러리로 디렉터리를 변경하고 `vls -long` 명령으로 내용을 나열하면 다음 내용이 나열됩니다.
 
@@ -778,9 +778,9 @@ RTL에 존재하는 모든 configuration 이름을 포함합니다.
 
 아래 그림과 같이 `hdl_libraries` 디렉터리에는 다음 개체 타입이 포함됩니다.
 
-![그림 2.7: hdl_libraries Directory](_img/ch02/fig02_07.png)
-
 그림 2.7: hdl_libraries 디렉터리 (hdl_libraries Directory)
+
+![](attachments/537085234/537085241.gif)
 
 HDL 라이브러리 디렉터리의 목록을 얻으려면 해당 디렉터리에서 `vls` 명령을 입력합니다. 예를 들어:
 
@@ -842,8 +842,11 @@ instances/      parameters/     processes/
 genus:root: 11> vls -l
 /hdl_libraries/default/architectures/test(rtl)/blocks/
 blok      (hdl_block)
-VHDL Block
 ```
+
+### VHDL Block
+
+![](attachments/537085234/537085245.gif)
 
 #### `hdl_inst`
 
@@ -916,6 +919,8 @@ VHDL Process Begin and End Block
 
 **오버로딩된 서브프로그램 (Overloaded Subprograms)**
 
+![](attachments/537085234/537085246.gif)
+
 #### 구성 요소 관련 개체 타입
 
 **`hdl_component`** — ChipWare 구성 요소를 나타내며 다음 이름의 디렉터리에 위치합니다.
@@ -941,6 +946,8 @@ VHDL Process Begin and End Block
 **`hdl_pin`** — ChipWare 구성 요소의 핀을 나열합니다.
 
 #### `hdl_configuration`
+
+![](attachments/537085234/537085242.gif)
 
 Verilog 또는 VHDL configuration을 나타냅니다.
 
@@ -1028,7 +1035,7 @@ HDL 개체에 대한 정보를 찾는 방법은 **특정 개체 및 속성 값 �
 
 `obj_types` 디렉터리에는 아래 그림과 같이 다음 개체들이 포함됩니다.
 
-![그림 2.8: obj_types Directory](_img/ch02/fig02_08.png)
+![](attachments/537085234/537085243.gif)
 
 그림 2.8: obj_types 디렉터리 (obj_types Directory)
 
@@ -1576,11 +1583,11 @@ genus:root:.designs 34> get_db design:stormy .total_area
 
 자세한 설명은 **설계 정보 계층 설명하기**를 참조하십시오.
 
-![그림 2.9: SEQ_MULT Design](_img/ch02/fig02_09.png)
+![](attachments/537085248/537085252.gif)
 
 그림 2.9: SEQ_MULT 설계 (SEQ_MULT Design)
 
-![그림 2.10: Top-Level View for SEQ_MULT Design](_img/ch02/fig02_10.png)
+![](attachments/537085234/537085244.gif)
 
 그림 2.10: SEQ_MULT 설계의 최상위 뷰 (Top-Level View for SEQ_MULT Design)
 
@@ -1642,7 +1649,7 @@ ports 디렉터리에 대한 자세한 설명은 **designs 디렉터리에서 �
 
 낮은 수준의 디렉터리 구조는 `/designs/SEQ_MULT`의 내용과 매우 유사합니다. 설계 데이터 구조는 설계 계층 수준 및 데이터의 구조 방식에 기반합니다. 설계 계층에 따라 설계 정보 수준이 생성됩니다.
 
-![그림 2.11: Low-Level for SEQ_MULT Design](_img/ch02/fig02_11.png)
+![](attachments/537085268/537085269.gif)
 
 그림 2.11: SEQ_MULT 설계의 낮은 수준 (Low-Level for SEQ_MULT Design)
 
