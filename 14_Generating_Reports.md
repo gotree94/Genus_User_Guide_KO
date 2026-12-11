@@ -1,4 +1,4 @@
-# Generating Reports (리포트 생성)
+# 13. Generating Reports (리포트 생성)
 
 > 원본: `Generating_Reports.html` 및 하위 페이지  
 > 문서: Genus User Guide / Product Version 23.1
@@ -15,7 +15,9 @@
 - [Customizing the report_* Commands](#report_-명령-커스터마이즈)
 - [Stylus Common UI Metric](#stylus-common-ui-metric)
 
+<br><br>
 ---
+[TOC](#13Generating-Reports-리포트-생성)
 
 ## 타이밍 리포트
 
@@ -47,6 +49,11 @@ genus:design:top 15> report_timing
 
 타이밍 미충족 시 `Timing Slack`이 음수(-)로 표시되고 `TIMING VIOLATION`이 출력됩니다. Genus는 gate/net 레벨까지 타이밍 정확도를 제공합니다.
 
+
+<br><br>
+---
+[TOC](#13Generating-Reports-리포트-생성)
+
 ## 면적 리포트
 
 ### `report_gates`
@@ -69,6 +76,11 @@ genus:root: 37> report_area
 
 예시 출력에는 모듈별 `Cells`, `Cell Area`, `Net Area`, `Wireload` 등이 표시됩니다.
 
+
+<br><br>
+---
+[TOC](#13Generating-Reports-리포트-생성)
+
 ## 메시지 요약
 
 `report_messages`는 세션 중 발생한 info/warning/error 메시지를 요약합니다(발생 횟수, 심각도, ID, 메시지 텍스트).
@@ -80,6 +92,11 @@ genus:root: 12> report_messages
 - 옵션 없이 실행하면 **마지막 `report_messages` 이후** 발생한 에러 메시지를 출력합니다.
 - 중간에 새 메시지가 없으면 출력이 없을 수 있습니다.
 - 상세 옵션은 *Genus Command Reference*를 참고하십시오.
+
+
+<br><br>
+---
+[TOC](#13Generating-Reports-리포트-생성)
 
 ## 리포트 리다이렉션
 
@@ -96,6 +113,11 @@ redirect -append gates.rep "report_gates"
 # 화면과 파일에 동시 출력
 redirect -tee gates.rep "report_gates"
 ```
+
+
+<br><br>
+---
+[TOC](#13Generating-Reports-리포트-생성)
 
 ## report_* 명령 커스터마이즈
 
@@ -114,6 +136,11 @@ Unified metrics는 다음 기능을 제공합니다.
 - *Innovus User Guide*의 "Stylus Common UI Metric"
 - *Genus Command Reference 231 CUI*의 Metrics 챕터
 - *Genus Attribute Reference 231 (CUI)*의 Unified Metrics 항목
+
+
+<br><br>
+---
+[TOC](#13Generating-Reports-리포트-생성)
 
 ## 실습 체크 포인트
 - `report_timing` 기본/`-lint`/`-from -to`/`-group` 활용
